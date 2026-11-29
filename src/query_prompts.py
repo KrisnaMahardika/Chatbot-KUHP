@@ -82,7 +82,7 @@ Tulis hanya satu kalimat, tanpa penjelasan dan tanpa menjawab pertanyaan.
 Pertanyaan asli: "{query}"
 """
 
-_EXPAND_V0 = """Berikan maksimal sinonim atau istilah hukum formal yang tepat untuk
+_EXPAND_V0 = """Berikan maksimal 3 sinonim atau istilah hukum formal yang tepat untuk
 menggantikan kata kunci dalam pertanyaan berikut. Jangan sebutkan jenis tindak pidana
 lain yang berbeda dari yang dimaksud pertanyaan. Jangan gunakan istilah umum seperti
 "tindak pidana" atau "hukum pidana". Jangan gunakan bahasa lain selain bahasa hukum indonesia. 
@@ -302,7 +302,7 @@ _TOKEN = re.compile(r"[a-z0-9]+")
 _ISTILAH_UMUM = {"tindak pidana", "hukum pidana", "pidana", "pasal", "kuhp", "hukum"}
 _LABEL_AWAL = re.compile(r"^\s*(kalimat formal|kalimat|jawaban|hasil|istilah)\s*:\s*", re.IGNORECASE)
 _PRESIKS = re.compile(r"^\s*(?:[-*•]+|\d+[.)])\s*")
-_BATAS_REWRITE = 600  # karakter; lebih panjang dari ini dianggap model mengoceh
+_BATAS_REWRITE = None  # karakter; lebih panjang dari ini dianggap model mengoceh
 _BATAS_KATA_ISTILAH = 8
 
 
