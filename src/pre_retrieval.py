@@ -94,29 +94,73 @@ def pesan_berhenti(query: str, pasal_index: dict | None = None) -> str:
 # LLM
 # ============================================================
 
-# @lru_cache(maxsize=1)
-def get_llm_scope() -> ChatOllama:
-    # return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0, reasoning=False)
-    return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0)
+# Mode berpikir (thinking) dipakai (BERPIKIR = True). Dengan temperature 0, proses berpikir gemma4
+# kadang berputar mengulang opsi yang sama sampai token habis, sehingga `content` kosong dan jawaban
+# akhir tidak pernah keluar. Dua pengaman:
+#   - NUM_PREDICT (termasuk token berpikir) membatasi putaran itu.
+#   - Kalau `content` kosong atau terpotong (done_reason "length"), panggilan itu diulang SEKALI
+#     tanpa berpikir, supaya pipeline tidak menerima string kosong. Galat lain (mis. server mati)
+#     tidak diulang.
+BERPIKIR = True
+NUM_PREDICT = 4096
+# Semua tahap memakai num_ctx yang sama: kalau berbeda, Ollama biasanya memuat ulang model setiap
+# berpindah tahap (lambat untuk model 26B). generation.py memakai nilai yang sama.
+NUM_CTX = 16384
+
+
+class KeluaranKosong(Exception):
+    """Model selesai tanpa jawaban yang bisa dipakai (kosong atau terpotong)."""
+
+
+def _periksa_keluaran(pesan):
+    """Lolos hanya kalau ada isi dan tidak terpotong; selain itu KeluaranKosong (memicu cadangan)."""
+    isi = pesan.content if isinstance(pesan.content, str) else str(pesan.content)
+    if not isi.strip():
+        raise KeluaranKosong("keluaran model kosong")
+    if (getattr(pesan, "response_metadata", None) or {}).get("done_reason") == "length":
+        raise KeluaranKosong("keluaran model terpotong (done_reason=length)")
+    return pesan
+
+
+def _dengan_cadangan(utama: Runnable, cadangan: Runnable) -> Runnable:
+    """utama; kalau keluarannya kosong/terpotong, jalankan cadangan dengan masukan yang sama."""
+    return (utama | RunnableLambda(_periksa_keluaran)).with_fallbacks(
+        [cadangan], exceptions_to_handle=(KeluaranKosong,)
+    )
+
+
+def buat_llm(model: str = LLM_MODEL, **opsi) -> Runnable:
+    """ChatOllama dengan mode berpikir + pengaman keluaran kosong. `opsi` menimpa nilai bawaan."""
+    dasar = {
+        "model": model,
+        "base_url": OLLAMA_BASE_URL,
+        "temperature": 0,
+        "num_ctx": NUM_CTX,
+        "num_predict": NUM_PREDICT,
+        **opsi,
+    }
+    return _dengan_cadangan(ChatOllama(**dasar, reasoning=BERPIKIR), ChatOllama(**dasar, reasoning=False))
 
 
 # @lru_cache(maxsize=1)
-def get_llm_rewrite() -> ChatOllama:
-    # return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0, reasoning=False)
-    return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0)
+def get_llm_scope() -> Runnable:
+    return buat_llm()
 
 
 # @lru_cache(maxsize=1)
-def get_llm_expand() -> ChatOllama:
-    # return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0, reasoning=False)
-    return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0)
+def get_llm_rewrite() -> Runnable:
+    return buat_llm()
 
 
 # @lru_cache(maxsize=1)
-def get_llm() -> ChatOllama:
+def get_llm_expand() -> Runnable:
+    return buat_llm()
+
+
+# @lru_cache(maxsize=1)
+def get_llm() -> Runnable:
     """LLM default (dipertahankan untuk kompatibilitas)."""
-    # return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0, reasoning=False)
-    return ChatOllama(model=LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0)
+    return buat_llm()
 
 
 # ============================================================

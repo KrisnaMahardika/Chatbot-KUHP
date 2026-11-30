@@ -47,6 +47,7 @@ VARIANTS: dict[str, dict] = {
 # Pertanyaan: "{query}"
 
 # Kalimat formal:"""
+
 # _REWRITE_V0 = """Kamu adalah pakar hukum pidana Indonesia.
 # Tulis ulang pertanyaan berikut menggunakan bahasa hukum formal KUHP Indonesia.
 # Ganti kata sehari-hari dengan istilah hukum yang tepat.
@@ -60,6 +61,7 @@ VARIANTS: dict[str, dict] = {
 # Pertanyaan asli: "{query}"
 
 # Tulis ulang pertanyaan saja, tanpa penjelasan tambahan. """
+
 _REWRITE_V0 = """Kamu adalah pakar hukum pidana Indonesia.
 Tugasmu: menulis ulang pertanyaan awam tentang hukum pidana menjadi satu kalimat berbahasa baku pasal KUHP (UU No. 1 Tahun 2023), supaya mudah dicocokkan dengan teks pasal.
 
@@ -128,6 +130,7 @@ Aturan:
 4. Pertahankan detail yang menentukan unsur atau pemberat pidana (misalnya dengan kekerasan, pada malam hari, terhadap anak, nilai barang kecil).
 5. Jangan menambahkan nomor pasal, lamanya hukuman, atau unsur yang tidak disebut atau tersirat dalam pertanyaan.
 6. Jika pertanyaan sudah berbahasa baku, pertahankan sebisa mungkin.
+7. Jika pertanyaan menanyakan apakah seseorang tetap dipidana atau dapat dimintai pertanggungjawaban padahal ada keadaan yang melekat pada pelaku atau perbuatannya (usia pelaku, disabilitas mental atau intelektual, membela diri, diperintah, dipaksa, keadaan darurat), tulis keadaan itu dan akibatnya terhadap pidana (tidak dipidana, dikurangi, tidak dapat dimintai pertanggungjawaban), bukan rumusan deliknya. Pertahankan usia atau kondisi pelaku yang disebut.
 Tulis hanya satu kalimat, tanpa penjelasan dan tanpa menjawab pertanyaan."""
 
 _ATURAN_EXPAND = """Tugasmu: memberi kata kunci tambahan untuk mencari pasal KUHP (UU No. 1 Tahun 2023) yang sesuai dengan pertanyaan.
@@ -233,6 +236,13 @@ CONTOH = [
         istilah=["penculikan", "keadaan tidak berdaya"],
         expand_dari="rewrite",
     ),
+    dict(
+        pasal=33,
+        q="saya merusak pagar tetangga buat menyelamatkan anak yang terjebak kebakaran, apa tetap bisa dipidana?",
+        rewrite="Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat",
+        istilah=["keadaan darurat", "perbuatan yang dilarang"],
+        expand_dari="rewrite",
+    ),
 ]
 
 
@@ -302,7 +312,7 @@ _TOKEN = re.compile(r"[a-z0-9]+")
 _ISTILAH_UMUM = {"tindak pidana", "hukum pidana", "pidana", "pasal", "kuhp", "hukum"}
 _LABEL_AWAL = re.compile(r"^\s*(kalimat formal|kalimat|jawaban|hasil|istilah)\s*:\s*", re.IGNORECASE)
 _PRESIKS = re.compile(r"^\s*(?:[-*•]+|\d+[.)])\s*")
-_BATAS_REWRITE = None  # karakter; lebih panjang dari ini dianggap model mengoceh
+_BATAS_REWRITE = 10000  # karakter; lebih panjang dari ini dianggap model mengoceh
 _BATAS_KATA_ISTILAH = 8
 
 

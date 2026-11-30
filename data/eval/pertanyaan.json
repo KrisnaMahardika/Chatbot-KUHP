@@ -1,904 +1,559 @@
 [
   {
-    "id": "q01",
-    "pertanyaan": "belum sempat ngambil barangnya tapi udah keburu ketangkep pas lagi bongkar pintu, tetap bisa dipidana nggak?",
-    "pasal": null,
+    "id": "g01",
+    "pertanyaan": "Apakah seseorang dapat dipidana atas perbuatan yang pada saat dilakukan belum diatur sebagai tindak pidana dalam peraturan perundang-undangan?",
+    "gaya": "formal",
     "kandidat_pasal": [
-      17
+      1
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KESATU · BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
-    "catatan": "Unsur utama: percobaan. Pasal pencurian (476/477) mungkin ikut relevan; ahli hukum menentukan.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB I - RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA",
+    "catatan": "Asas legalitas; ayat (2) melarang analogi.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q02",
-    "pertanyaan": "ada maling masuk rumah terus saya pukul sampai dia luka, saya yang bisa dipidana nggak?",
-    "pasal": null,
+    "id": "g02",
+    "pertanyaan": "Kemarin ada jambret yang mau merebut tas istri saya. Saya dorong dia sampai jatuh dan lukanya lumayan parah. Apakah saya bisa dipidana karena melawan?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       34,
       43
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KESATU · BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
-    "catatan": "34 = pembelaan terpaksa; 43 = pembelaan terpaksa yang melampaui batas. Ahli hukum menentukan salah satu atau keduanya.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "34 pembelaan terpaksa; 43 pembelaan terpaksa melampaui batas karena keguncangan jiwa.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q03",
-    "pertanyaan": "anak umur 10 tahun ketahuan nyuri di toko, bisa dipenjara nggak?",
-    "pasal": null,
+    "id": "g03",
+    "pertanyaan": "Anak umur 10 tahun ketahuan mencuri HP temannya, apa dia bisa dipenjara?",
+    "gaya": "santai",
     "kandidat_pasal": [
       40,
       41
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KESATU · BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
-    "catatan": "40 = batas usia pertanggungjawaban; 41 = penanganan anak di bawah 12 tahun.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "40 anak di bawah 12 tahun tidak dapat dimintai pertanggungjawaban; 41 tindak lanjut oleh penyidik/pembimbing kemasyarakatan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q04",
-    "pertanyaan": "Apakah suatu tindak pidana masih dapat dituntut apabila sudah lewat belasan tahun sejak perbuatan tersebut dilakukan?",
-    "pasal": null,
+    "id": "g04",
+    "pertanyaan": "Bagaimana pertanggungjawaban pidana bagi pelaku tindak pidana yang pada saat melakukan perbuatannya menyandang disabilitas mental atau intelektual?",
+    "gaya": "formal",
+    "kandidat_pasal": [
+      38
+    ],
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "Pidana dapat dikurangi dan/atau dikenai tindakan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g05",
+    "pertanyaan": "Kalau saya disuruh preman sambil diancam buat nganter barang curian, saya tetap bisa dihukum nggak?",
+    "gaya": "santai",
+    "kandidat_pasal": [
+      42
+    ],
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "Dipaksa oleh kekuatan/ancaman yang tidak dapat ditahan sebagai alasan penghapus pidana.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g06",
+    "pertanyaan": "Kalau cuma mencoba mencuri tapi belum berhasil karena keburu ketahuan, apakah tetap bisa dipidana?",
+    "gaya": "santai",
+    "kandidat_pasal": [
+      17
+    ],
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "Pengertian percobaan dan syaratnya (permulaan pelaksanaan, tidak selesai bukan karena kehendak sendiri).",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g07",
+    "pertanyaan": "Teman saya merampok toko, dan saya cuma meminjamkan motor serta memberi tahu jam toko itu sepi. Apakah saya ikut dihukum, dan apakah hukumannya lebih ringan?",
+    "gaya": "cerita",
+    "kandidat_pasal": [
+      21
+    ],
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "Pembantuan; pidana paling banyak 2/3 dari maksimum ancaman pidana pokok.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g08",
+    "pertanyaan": "Apakah korporasi dapat dimintai pertanggungjawaban pidana, dan siapa yang dianggap melakukan tindak pidana atas nama korporasi?",
+    "gaya": "formal",
+    "kandidat_pasal": [
+      45,
+      46
+    ],
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "45 korporasi sebagai subjek tindak pidana; 46 tindak pidana oleh korporasi (pengurus/pihak berhubungan kerja).",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g09",
+    "pertanyaan": "Jenis hukuman pokok di KUHP baru itu apa saja sih? Selain penjara dan denda ada yang lain?",
+    "gaya": "santai",
+    "kandidat_pasal": [
+      65
+    ],
+    "bab": "BAB III - PEMIDANAAN, PIDANA, DAN TINDAKAN",
+    "catatan": "Pidana pokok: penjara, tutupan, pengawasan, denda, kerja sosial. Pasal 64 sebagai pendukung.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g10",
+    "pertanyaan": "Bisa nggak hukuman penjara diganti dengan kerja sosial, misalnya bersih-bersih fasilitas umum?",
+    "gaya": "santai",
+    "kandidat_pasal": [
+      85
+    ],
+    "bab": "BAB III - PEMIDANAAN, PIDANA, DAN TINDAKAN",
+    "catatan": "Syarat pidana kerja sosial.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g11",
+    "pertanyaan": "Berapa lama jangka waktu kedaluwarsa penuntutan untuk tindak pidana yang diancam pidana penjara di atas tiga tahun dan paling lama tujuh tahun?",
+    "gaya": "formal",
     "kandidat_pasal": [
       136
     ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KESATU · BAB IV - GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA",
-    "catatan": "Jawaban bergantung pada ancaman pidana tindak pidananya; 136 memuat tenggang kedaluwarsa.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB IV - GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA",
+    "catatan": "Kedaluwarsa penuntutan, huruf c (12 tahun).",
     "status": "belum ditinjau"
   },
   {
-    "id": "q05",
-    "pertanyaan": "kalau ada yang berusaha ngegulingin pemerintahan yang sah, ancaman hukumannya berapa lama?",
-    "pasal": null,
-    "kandidat_pasal": [
-      193
-    ],
-    "ambigu": false,
+    "id": "g12",
+    "pertanyaan": "Kalau kejahatan yang menimpa saya termasuk delik aduan, berapa lama batas waktu buat melapor ke polisi?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB I - TINDAK PIDANA TERHADAP KEAMANAN NEGARA",
-    "catatan": "Makar punya beberapa pasal menurut sasarannya (191-194); 193 = menggulingkan pemerintah.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "kandidat_pasal": [
+      29
+    ],
+    "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
+    "catatan": "Tenggang waktu pengaduan 6/9 bulan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q06",
-    "pertanyaan": "ngatain presiden di depan umum itu bisa dipenjara nggak sih sekarang?",
-    "pasal": null,
+    "id": "g13",
+    "pertanyaan": "Kalau ngatain atau menghina presiden di depan umum, masih bisa dipidana nggak di KUHP yang baru?",
+    "gaya": "santai",
     "kandidat_pasal": [
       218
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB II - TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN",
-    "catatan": "219 mencakup penyiaran lewat media; 220 = delik aduan.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB II - TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN",
+    "catatan": "Penyerangan harkat dan martabat Presiden/Wakil Presiden; ayat (2) pengecualian kepentingan umum. 219 (lewat media) dan 220 (aduan) pendukung.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q07",
-    "pertanyaan": "mau demo tapi nggak lapor polisi dulu, itu kena pidana nggak?",
-    "pasal": null,
+    "id": "g14",
+    "pertanyaan": "Apa ancaman pidana bagi orang yang di muka umum menyatakan kebencian atau permusuhan terhadap suatu kelompok penduduk berdasarkan ras atau etnis?",
+    "gaya": "formal",
+    "kandidat_pasal": [
+      242
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Pernyataan kebencian terhadap golongan penduduk.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g15",
+    "pertanyaan": "Mau demo tapi belum kasih tahu polisi, bisa kena pidana nggak kalau sampai bikin macet dan ricuh?",
+    "gaya": "santai",
     "kandidat_pasal": [
       256
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Pawai/unjuk rasa tanpa pemberitahuan yang mengganggu kepentingan umum atau menimbulkan keonaran.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q08",
-    "pertanyaan": "kemarin ada yang nyebarin berita bohong di grup WA warga, akibatnya warga jadi rusuh. Orang itu kena pasal apa?",
-    "pasal": null,
+    "id": "g16",
+    "pertanyaan": "Ada kenalan saya yang menyebarkan kabar bohong di grup WhatsApp soal penculikan anak, sampai warga ribut dan hampir main hakim sendiri. Dia bisa dipidana apa?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       263
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
-    "catatan": "264 (berita tidak pasti/berlebihan) kemungkinan relevan; ahli hukum menentukan.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Penyebaran berita bohong yang mengakibatkan kerusuhan; ayat (2) untuk yang patut diduga bohong.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q09",
-    "pertanyaan": "Apa sanksinya jika seseorang yang dipanggil secara sah sebagai saksi sengaja tidak hadir?",
-    "pasal": null,
-    "kandidat_pasal": [
-      285
-    ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB VI - TINDAK PIDANA TERHADAP PROSES PERADILAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q10",
-    "pertanyaan": "teman saya korban pelecehan dan polisi sudah bilang identitasnya harus dirahasiakan, tapi ada orang yang tetap nyebar nama dan fotonya di medsos. Orang itu bisa dipidana?",
-    "pasal": null,
-    "kandidat_pasal": [
-      292
-    ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB VI - TINDAK PIDANA TERHADAP PROSES PERADILAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q11",
-    "pertanyaan": "ada orang sengaja bikin gaduh di dekat pura pas orang lagi sembahyang, itu pelanggaran pidana nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      303
-    ],
-    "ambigu": false,
+    "id": "g17",
+    "pertanyaan": "Merekam atau menyadap percakapan orang lain tanpa izin lewat telepon atau chat itu bisa dipidana nggak?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB VII - TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "kandidat_pasal": [
+      258
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Penyadapan transmisi informasi elektronik yang tidak bersifat publik.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q12",
-    "pertanyaan": "kalau ada yang bakar sampah sampai apinya merembet ke rumah-rumah warga, hukumannya apa?",
-    "pasal": null,
+    "id": "g18",
+    "pertanyaan": "Pakai ijazah palsu buat melamar kerja, hukumannya apa?",
+    "gaya": "santai",
+    "kandidat_pasal": [
+      272
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Ayat (2) penggunaan ijazah/gelar palsu.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g19",
+    "pertanyaan": "Tetangga saya membakar sampah di pekarangan sampai apinya merambat dan membakar beberapa rumah di sekitar. Itu bisa dipidana apa?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       308
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
+    "catatan": "Perbuatan yang mengakibatkan kebakaran yang membahayakan keamanan umum; 311 untuk versi kealpaan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q13",
-    "pertanyaan": "mabuk di pinggir jalan terus teriak-teriak ganggu orang lewat, bisa dipidana nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      316
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q14",
-    "pertanyaan": "bobol akun instagram orang lain tanpa izin itu kena pasal apa?",
-    "pasal": null,
+    "id": "g20",
+    "pertanyaan": "Apa ancaman pidana bagi orang yang mengakses komputer atau sistem elektronik milik orang lain tanpa hak, misalnya meretas akun?",
+    "gaya": "formal",
     "kandidat_pasal": [
       332
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
-    "catatan": "Konfirmasi apakah akun media sosial termasuk 'sistem elektronik' menurut pasal ini.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
+    "catatan": "Akses ilegal ke komputer/sistem elektronik.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q15",
-    "pertanyaan": "nyiksa kucing sampai mati ada pasalnya nggak?",
-    "pasal": null,
+    "id": "g21",
+    "pertanyaan": "Menyiksa kucing atau anjing peliharaan sampai mati bisa dipenjara nggak?",
+    "gaya": "santai",
     "kandidat_pasal": [
       337
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
+    "catatan": "Penganiayaan hewan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q16",
-    "pertanyaan": "waktu ditilang, bapak itu marah terus mukul petugasnya. Dia bisa kena pasal apa?",
-    "pasal": null,
-    "kandidat_pasal": [
-      348
-    ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB IX - TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q17",
-    "pertanyaan": "ngaku-ngaku sebagai polisi terus nyuruh orang ikut dia, itu bisa dipidana nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      362,
-      363
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB IX - TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN",
-    "catatan": "362 = melakukan perbuatan jabatan yang tidak dijabatnya; 363 = tanda kebesaran jabatan yang bukan haknya.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q18",
-    "pertanyaan": "Bagaimana ancaman pidana bagi saksi yang memberikan keterangan bohong di pengadilan padahal sudah disumpah?",
-    "pasal": null,
+    "id": "g22",
+    "pertanyaan": "Apa sanksi bagi orang yang memberikan keterangan palsu di atas sumpah di persidangan?",
+    "gaya": "formal",
     "kandidat_pasal": [
       373
     ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB X - TINDAK PIDANA KETERANGAN PALSU DI ATAS SUMPAH",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB X - TINDAK PIDANA KETERANGAN PALSU DI ATAS SUMPAH",
+    "catatan": "Keterangan palsu di atas sumpah.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q19",
-    "pertanyaan": "tanda tangan bapak saya dipalsuin di surat perjanjian utang, itu bisa dipidanakan nggak?",
-    "pasal": null,
+    "id": "g23",
+    "pertanyaan": "Apa hukumannya kalau memalsukan surat perjanjian atau surat utang supaya terlihat asli?",
+    "gaya": "santai",
     "kandidat_pasal": [
       391
     ],
-    "ambigu": false,
+    "bab": "BAB XIII - TINDAK PIDANA PEMALSUAN SURAT",
+    "catatan": "Pemalsuan surat yang dapat menimbulkan hak/perikatan; ayat (2) penggunaan surat palsu.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g24",
+    "pertanyaan": "Teman saya menjual video porno lewat Telegram. Dia dijerat pidana apa dan maksimal hukumannya berapa lama?",
     "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XIII - TINDAK PIDANA PEMALSUAN SURAT",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q20",
-    "pertanyaan": "dokter ngasih surat sakit padahal pasiennya sehat-sehat aja, dokternya bisa kena pidana?",
-    "pasal": null,
-    "kandidat_pasal": [
-      395
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XIII - TINDAK PIDANA PEMALSUAN SURAT",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q21",
-    "pertanyaan": "Apa ancaman pidana bagi orang yang melangsungkan perkawinan padahal masih terikat perkawinan sah dengan orang lain?",
-    "pasal": null,
-    "kandidat_pasal": [
-      402,
-      403
-    ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB XIV - TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN",
-    "catatan": "402 = menikah padahal ada penghalang perkawinan yang sah; 403 = tidak memberi tahu penghalang kepada pihak lain.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q22",
-    "pertanyaan": "nyebarin video porno di grup telegram itu kena pasal apa?",
-    "pasal": null,
     "kandidat_pasal": [
       407
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XV - TINDAK PIDANA KESUSILAAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
+    "catatan": "Produksi/penyebaran/perdagangan pornografi; ayat (2) pengecualian seni, budaya, kesehatan, ilmu pengetahuan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q23",
-    "pertanyaan": "suaminya selingkuh sampai tidur sama perempuan lain, istrinya bisa lapor pidana nggak?",
-    "pasal": null,
+    "id": "g25",
+    "pertanyaan": "Kalau orang yang sudah menikah selingkuh dan berhubungan badan dengan orang lain, bisa dipidana nggak, dan siapa yang berhak melapor?",
+    "gaya": "santai",
     "kandidat_pasal": [
       411
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XV - TINDAK PIDANA KESUSILAAN",
-    "catatan": "Delik aduan (411 ayat 2).",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
+    "catatan": "Perzinaan; delik aduan oleh suami/istri atau orang tua/anak.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q24",
-    "pertanyaan": "tinggal serumah sama pacar tanpa nikah bisa dipenjara nggak?",
-    "pasal": null,
+    "id": "g26",
+    "pertanyaan": "Apakah pasangan yang hidup bersama layaknya suami istri tanpa ikatan perkawinan dapat dipidana menurut KUHP baru, dan siapa yang dapat mengadukannya?",
+    "gaya": "formal",
     "kandidat_pasal": [
       412
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XV - TINDAK PIDANA KESUSILAAN",
-    "catatan": "Delik aduan (412 ayat 2).",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
+    "catatan": "Kohabitasi; delik aduan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q25",
-    "pertanyaan": "di angkot yang lagi rame ada orang yang megang-megang paha saya tanpa izin. Itu masuk pasal apa?",
-    "pasal": null,
+    "id": "g27",
+    "pertanyaan": "Kalau anak sengaja membiarkan orang tuanya yang sudah renta telantar tanpa dirawat, bisa dipidana nggak?",
+    "gaya": "santai",
     "kandidat_pasal": [
-      414
+      428
     ],
-    "ambigu": false,
+    "bab": "BAB XVI - TINDAK PIDANA PENELANTARAN ORANG",
+    "catatan": "Penelantaran orang yang wajib dinafkahi/dirawat.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g28",
+    "pertanyaan": "Ada orang tenggelam di sungai, saya cuma melihat dan tidak menolong karena malas basah, lalu dia meninggal. Apakah saya bisa dipidana?",
     "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XV - TINDAK PIDANA KESUSILAAN",
-    "catatan": "414 ayat 1 huruf a (di depan umum) atau huruf b (paksa); ahli hukum menentukan.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q26",
-    "pertanyaan": "ikut main judi di warung yang nggak ada izinnya, yang cuma ikut main juga bisa kena?",
-    "pasal": null,
-    "kandidat_pasal": [
-      427
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XV - TINDAK PIDANA KESUSILAAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q27",
-    "pertanyaan": "lihat orang tenggelam tapi cuma diam aja nggak nolong, terus orangnya meninggal, bisa kena pidana nggak?",
-    "pasal": null,
     "kandidat_pasal": [
       432
     ],
-    "ambigu": false,
+    "bab": "BAB XVI - TINDAK PIDANA PENELANTARAN ORANG",
+    "catatan": "Tidak memberi pertolongan kepada orang yang menghadapi bahaya maut, jika orang itu mati.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g29",
+    "pertanyaan": "Nuduh tetangga maling di depan orang banyak padahal belum tentu benar, itu masuk pencemaran nama baik nggak?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XVI - TINDAK PIDANA PENELANTARAN ORANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q28",
-    "pertanyaan": "ada tetangga yang nyebarin gosip kalau saya korupsi dana RT, padahal itu bohong, biar semua warga tahu. Saya bisa lapor pakai pasal apa?",
-    "pasal": null,
     "kandidat_pasal": [
-      433
+      433,
+      434
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XVII - TINDAK PIDANA PENGHINAAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XVII - TINDAK PIDANA PENGHINAAN",
+    "catatan": "433 pencemaran lisan/tertulis; 434 jika tidak dapat membuktikan tuduhan (fitnah).",
     "status": "belum ditinjau"
   },
   {
-    "id": "q29",
-    "pertanyaan": "dikatain bodoh dan sampah di depan teman-teman, itu termasuk pidana nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      436
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XVII - TINDAK PIDANA PENGHINAAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q30",
-    "pertanyaan": "Apakah dokter yang membocorkan penyakit pasiennya kepada pihak lain dapat dipidana?",
-    "pasal": null,
+    "id": "g30",
+    "pertanyaan": "Apakah dokter atau pengacara yang membocorkan rahasia yang wajib dijaganya karena profesi dapat dipidana?",
+    "gaya": "formal",
     "kandidat_pasal": [
       443
     ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB XVIII - TINDAK PIDANA PEMBUKAAN RAHASIA",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XVIII - TINDAK PIDANA PEMBUKAAN RAHASIA",
+    "catatan": "Pembukaan rahasia jabatan/profesi; ayat (2) delik aduan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q31",
-    "pertanyaan": "disekap dan nggak boleh keluar rumah selama seminggu, itu kena pasal apa?",
-    "pasal": null,
-    "kandidat_pasal": [
-      446
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q32",
-    "pertanyaan": "anak perempuan saya 16 tahun dibawa kawin lari sama pacarnya, anaknya sendiri mau ikut tapi kami sebagai orang tua nggak setuju. Cowoknya bisa dipidana?",
-    "pasal": null,
-    "kandidat_pasal": [
-      454
-    ],
-    "ambigu": false,
+    "id": "g31",
+    "pertanyaan": "Seorang agen menjanjikan kerja di luar negeri ke tetangga saya, tapi ternyata paspornya ditahan dan dia dipaksa bekerja tanpa gaji. Agen itu dijerat pasal apa?",
     "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
-    "catatan": "Berdekatan dengan topik pasal 450 (contoh few-shot: penculikan).",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q33",
-    "pertanyaan": "tetangga saya ditawarin kerja ke luar negeri, ternyata malah dijual dan dipaksa kerja tanpa digaji. Orang yang ngerekrutnya bisa kena pasal apa?",
-    "pasal": null,
     "kandidat_pasal": [
       455
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
+    "catatan": "Perdagangan orang: perekrutan/pengiriman dengan penipuan/jeratan utang untuk tujuan eksploitasi.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q34",
-    "pertanyaan": "hukuman buat orang yang menghilangkan nyawa orang lain, tapi nggak direncanakan sebelumnya, berapa lama?",
-    "pasal": null,
+    "id": "g32",
+    "pertanyaan": "Hukuman buat orang yang membunuh orang lain itu maksimal berapa tahun?",
+    "gaya": "santai",
     "kandidat_pasal": [
       458
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
+    "catatan": "Pembunuhan: penjara paling lama 15 tahun.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q35",
-    "pertanyaan": "Berapa ancaman pidana terhadap pembunuhan yang telah direncanakan terlebih dahulu?",
-    "pasal": null,
+    "id": "g33",
+    "pertanyaan": "Apa perbedaan ancaman pidana antara pembunuhan biasa dan pembunuhan yang dilakukan dengan rencana terlebih dahulu?",
+    "gaya": "formal",
     "kandidat_pasal": [
+      458,
       459
     ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
+    "catatan": "458 pembunuhan; 459 pembunuhan berencana (pasangan yang mudah tertukar).",
     "status": "belum ditinjau"
   },
   {
-    "id": "q36",
-    "pertanyaan": "perempuan yang gugurin kandungannya sendiri bisa dipenjara nggak?",
-    "pasal": null,
+    "id": "g34",
+    "pertanyaan": "Seorang perempuan korban perkosaan menggugurkan kandungannya saat hamil 10 minggu. Apakah dia tetap dipidana?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       463
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
-    "catatan": "463 ayat 2 memuat pengecualian.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
+    "catatan": "Aborsi; ayat (2) pengecualian korban perkosaan dengan usia kehamilan tidak melebihi 14 minggu atau kedaruratan medis.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q37",
-    "pertanyaan": "ada yang mukul saya sampai harus dirawat di rumah sakit dan nggak bisa kerja dua minggu, itu kena pasal apa?",
-    "pasal": null,
-    "kandidat_pasal": [
-      466
-    ],
-    "ambigu": false,
+    "id": "g35",
+    "pertanyaan": "Berapa hukuman maksimal buat orang yang memukul orang lain sampai tulangnya patah dan harus dirawat berbulan-bulan?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
-    "catatan": "Pasangan pembeda dengan penganiayaan ringan (471).",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q38",
-    "pertanyaan": "dipukul sampai memar doang, besoknya udah bisa kerja lagi, itu tetap dianggap penganiayaan nggak?",
-    "pasal": null,
     "kandidat_pasal": [
-      471,
-      466
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
-    "catatan": "471 = penganiayaan ringan (tidak menimbulkan penyakit/halangan). Ahli hukum menentukan apakah 466 juga dihitung.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q39",
-    "pertanyaan": "dia mukul teman saya pakai balok sampai tulangnya patah dan cacat permanen, itu kena pasal apa?",
-    "pasal": null,
-    "kandidat_pasal": [
+      466,
       468
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "466 ayat (2) penganiayaan yang mengakibatkan luka berat; 468 penganiayaan berat. Definisi Luka Berat di Pasal 155.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q40",
-    "pertanyaan": "pas tawuran antar sekolah saya cuma ikut-ikutan, nggak mukul siapa-siapa, tetap bisa dipidana nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      472
-    ],
-    "ambigu": false,
+    "id": "g36",
+    "pertanyaan": "Perkosaan itu ancaman hukumannya maksimal berapa tahun?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q41",
-    "pertanyaan": "dipaksa berhubungan badan sama pacar sendiri pakai ancaman, itu termasuk perkosaan nggak?",
-    "pasal": null,
     "kandidat_pasal": [
       473
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Perkosaan: penjara paling lama 12 tahun.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q42",
-    "pertanyaan": "Apakah pengemudi yang karena lalai menabrak pejalan kaki hingga patah kaki dapat dipidana?",
-    "pasal": null,
+    "id": "g37",
+    "pertanyaan": "Pengemudi ojek online lalai saat mengemudi sehingga menabrak pejalan kaki sampai luka dan tidak bisa bekerja beberapa minggu. Bisa dipidana?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       474
     ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB XXIII - TINDAK PIDANA YANG MENGAKIBATKAN MATI ATAU LUKA KARENA KEALPAAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXIII - TINDAK PIDANA YANG MENGAKIBATKAN MATI ATAU LUKA KARENA KEALPAAN",
+    "catatan": "Kealpaan yang mengakibatkan orang lain luka; bisa beririsan dengan UU lalu lintas.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q43",
-    "pertanyaan": "motor saya diambil orang pas lagi parkir, kena pasal apa?",
-    "pasal": null,
+    "id": "g38",
+    "pertanyaan": "Ngambil barang orang lain tanpa izin buat dimiliki sendiri, hukumannya berapa lama?",
+    "gaya": "santai",
     "kandidat_pasal": [
       476
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXIV - TINDAK PIDANA PENCURIAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian: penjara paling lama 5 tahun.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q44",
-    "pertanyaan": "maling masuk rumah malam-malam lewat jendela yang dibongkar terus ngambil laptop. Hukumannya lebih berat dari pencurian biasa nggak?",
-    "pasal": null,
+    "id": "g39",
+    "pertanyaan": "Apa saja bentuk pencurian yang diancam lebih berat, misalnya pencurian ternak atau pencurian pada waktu terjadi bencana?",
+    "gaya": "formal",
     "kandidat_pasal": [
       477
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XXIV - TINDAK PIDANA PENCURIAN",
-    "catatan": "477 ayat 1 huruf e dan f.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian dengan pemberatan (daftar huruf a dst.).",
     "status": "belum ditinjau"
   },
   {
-    "id": "q45",
-    "pertanyaan": "begal motor di jalan sambil ngancem pakai golok, ancaman hukumannya apa?",
-    "pasal": null,
+    "id": "g40",
+    "pertanyaan": "Saya dijambret di jalan, pelakunya menodongkan pisau dan mengambil tas saya. Itu pencurian biasa atau ada pasal yang lebih berat?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       479
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXIV - TINDAK PIDANA PENCURIAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian yang didahului/disertai/diikuti kekerasan atau ancaman kekerasan. 476 hanya sebagai pembanding.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q46",
-    "pertanyaan": "anak nyuri uang ibunya sendiri, bisa dituntut nggak?",
-    "pasal": null,
+    "id": "g41",
+    "pertanyaan": "Kalau yang mencuri uang itu suami atau istri sendiri, masih bisa dituntut nggak?",
+    "gaya": "santai",
     "kandidat_pasal": [
       481
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXIV - TINDAK PIDANA PENCURIAN",
-    "catatan": "Pelaku keluarga sedarah: penuntutan hanya atas pengaduan.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian dalam lingkungan keluarga: tidak dituntut atau hanya atas pengaduan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q47",
-    "pertanyaan": "preman di pasar minta uang keamanan tiap minggu, kalau nggak dikasih dipukul. Itu kena pasal apa?",
-    "pasal": null,
+    "id": "g42",
+    "pertanyaan": "Preman di pasar memaksa pedagang menyerahkan uang keamanan setiap hari sambil mengancam akan memukul. Itu pidananya apa?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       482
     ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XXV - TINDAK PIDANA PEMERASAN DAN PENGANCAMAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXV - TINDAK PIDANA PEMERASAN DAN PENGANCAMAN",
+    "catatan": "Pemerasan dengan kekerasan atau ancaman kekerasan.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q48",
-    "pertanyaan": "kasir toko nilep uang hasil jualan, itu penggelapan atau pencurian ya?",
-    "pasal": null,
-    "kandidat_pasal": [
-      488
-    ],
-    "ambigu": false,
+    "id": "g43",
+    "pertanyaan": "Barang titipan teman malah saya jual dan uangnya saya pakai sendiri, itu pidananya apa?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXVI - TINDAK PIDANA PENGGELAPAN",
-    "catatan": "Berdekatan dengan pasal 486 (contoh few-shot: penggelapan). 488 = penggelapan karena hubungan kerja.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "kandidat_pasal": [
+      486
+    ],
+    "bab": "BAB XXVI - TINDAK PIDANA PENGGELAPAN",
+    "catatan": "Penggelapan (barang dalam kekuasaan bukan karena tindak pidana).",
     "status": "belum ditinjau"
   },
   {
-    "id": "q49",
-    "pertanyaan": "udah transfer beli barang online tapi barangnya nggak dikirim dan penjualnya ngilang, bisa dipidana nggak?",
-    "pasal": null,
+    "id": "g44",
+    "pertanyaan": "Saya sudah transfer uang ke penjual online yang janji mengirim barang, tapi barangnya tidak pernah datang dan akun saya diblokir. Bisa dipidana apa?",
+    "gaya": "cerita",
     "kandidat_pasal": [
       492
     ],
-    "ambigu": false,
+    "bab": "BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
+    "catatan": "Penipuan: tipu muslihat/rangkaian kata bohong menggerakkan orang menyerahkan barang.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "g45",
+    "pertanyaan": "Merusak barang milik orang lain dengan sengaja, misalnya menggores mobil tetangga, bisa dipidana apa?",
     "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q50",
-    "pertanyaan": "ditipu beli pulsa lima puluh ribu doang, masih bisa dilaporin nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      494
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
-    "catatan": "494 = penipuan ringan (nilai tidak lebih dari Rp1.000.000). 492 kemungkinan ikut dihitung.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q51",
-    "pertanyaan": "makan di restoran terus kabur nggak bayar, itu kena pasal apa?",
-    "pasal": null,
-    "kandidat_pasal": [
-      496
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
-    "catatan": "Alternatif: 492 (penipuan). Ahli hukum menentukan.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q52",
-    "pertanyaan": "ada pabrik tahu yang pakai formalin biar awet dan dijual ke pasar, itu kena pasal apa?",
-    "pasal": null,
-    "kandidat_pasal": [
-      504
-    ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q53",
-    "pertanyaan": "pengusaha yang udah dinyatakan pailit tapi diam-diam mindahin aset perusahaan biar nggak diambil kreditur, itu bisa dipidana?",
-    "pasal": null,
-    "kandidat_pasal": [
-      512,
-      514
-    ],
-    "ambigu": false,
-    "gaya": "cerita",
-    "bab": "BUKU KEDUA · BAB XXVIII - TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA",
-    "catatan": "512 = merugikan kreditur secara curang (pengusaha pailit); 514 = penipuan hak kreditur.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q54",
-    "pertanyaan": "mobil tetangga sengaja digores pakai paku, bisa dilaporin nggak?",
-    "pasal": null,
     "kandidat_pasal": [
       521
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXIX - TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXIX - TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG",
+    "catatan": "Perusakan barang; ayat (2) kerugian tidak lebih dari Rp500.000.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q55",
-    "pertanyaan": "polisi nyiksa tersangka biar mau ngaku, itu ada pidananya nggak?",
-    "pasal": null,
+    "id": "g46",
+    "pertanyaan": "Apakah pejabat yang memaksa seseorang untuk mengaku atau memberi keterangan dalam pemeriksaan perkara pidana dapat dipidana?",
+    "gaya": "formal",
     "kandidat_pasal": [
       529
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXX - TINDAK PIDANA JABATAN",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXX - TINDAK PIDANA JABATAN",
+    "catatan": "Pejabat yang memaksa pengakuan/keterangan dalam perkara pidana.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q56",
-    "pertanyaan": "toko hp bekas yang sering banget beli barang hasil curian, kena pasal apa?",
-    "pasal": null,
+    "id": "g47",
+    "pertanyaan": "Beli HP murah yang ternyata barang curian, padahal sudah curiga, kena pidana juga nggak?",
+    "gaya": "santai",
     "kandidat_pasal": [
-      592
+      591
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXXIII - TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",
-    "catatan": "Berdekatan dengan pasal 591 (contoh few-shot: penadahan). 592 = kebiasaan membeli barang hasil tindak pidana.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXXIII - TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",
+    "catatan": "Penadahan: diketahui atau patut diduga berasal dari tindak pidana.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q57",
-    "pertanyaan": "di desa saya ada aturan adat yang ngelarang perbuatan tertentu, kalau dilanggar bisa dipidana pakai KUHP nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      597
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXXIV - TINDAK PIDANA BERDASARKAN HUKUM YANG HIDUP DALAM MASYARAKAT",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q58",
-    "pertanyaan": "Apa ancaman pidana bagi pejabat yang memperkaya diri sendiri sehingga merugikan keuangan negara?",
-    "pasal": null,
+    "id": "g48",
+    "pertanyaan": "Apa ancaman pidana bagi setiap orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara?",
+    "gaya": "formal",
     "kandidat_pasal": [
       603
     ],
-    "ambigu": false,
-    "gaya": "formal",
-    "bab": "BUKU KEDUA · BAB XXXV - TINDAK PIDANA KHUSUS",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "Tindak pidana khusus korupsi (kerugian keuangan negara).",
     "status": "belum ditinjau"
   },
   {
-    "id": "q59",
-    "pertanyaan": "ngasih amplop ke petugas biar urusan izin cepat kelar, yang ngasih bisa kena pidana nggak?",
-    "pasal": null,
+    "id": "g49",
+    "pertanyaan": "Seorang pengusaha memberi uang ke pegawai dinas supaya izin usahanya cepat keluar. Apakah pemberi dan penerimanya bisa dipidana?",
+    "gaya": "cerita",
     "kandidat_pasal": [
+      605,
       606
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXXV - TINDAK PIDANA KHUSUS",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "605 pemberian untuk berbuat/tidak berbuat bertentangan dengan kewajiban; 606 hadiah/janji karena jabatan, pemberi dan penerima.",
     "status": "belum ditinjau"
   },
   {
-    "id": "q60",
-    "pertanyaan": "ketangkep bawa sabu buat dipakai sendiri, kena pasal apa?",
-    "pasal": null,
+    "id": "g50",
+    "pertanyaan": "Kalau kedapatan menyimpan narkotika golongan I tanpa izin, ancamannya berapa tahun?",
+    "gaya": "santai",
     "kandidat_pasal": [
       609
     ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XXXV - TINDAK PIDANA KHUSUS",
-    "catatan": "609 ayat 1 huruf a (Narkotika Golongan I bukan tanaman).",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "q61",
-    "pertanyaan": "jual ginjal sendiri lewat internet itu legal nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      345
-    ],
-    "ambigu": false,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
-    "catatan": "",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "a01",
-    "pertanyaan": "aku disiul siulkan oleh orang random",
-    "pasal": null,
-    "kandidat_pasal": [],
-    "ambigu": true,
-    "gaya": "santai",
-    "bab": "(ahli hukum menentukan)",
-    "catatan": "Ambigu: bisa dibaca sebagai kesusilaan (Bab XV) atau ketertiban umum (Bab V). Ahli hukum menentukan pasalnya, atau menyatakan tidak ada.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "a02",
-    "pertanyaan": "dicolek-colek orang di bus, bisa dilaporin nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      414
-    ],
-    "ambigu": true,
-    "gaya": "santai",
-    "bab": "BUKU KEDUA · BAB XV - TINDAK PIDANA KESUSILAAN",
-    "catatan": "Ambigu: tergantung apakah dianggap perbuatan cabul (414) atau perbuatan tidak menyenangkan lainnya.",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
-    "status": "belum ditinjau"
-  },
-  {
-    "id": "a03",
-    "pertanyaan": "tetangga saya yang gangguan jiwa ngerusak pagar rumah saya, dia bisa dipidana nggak?",
-    "pasal": null,
-    "kandidat_pasal": [
-      38,
-      39,
-      521
-    ],
-    "ambigu": true,
-    "gaya": "cerita",
-    "bab": "BUKU KESATU · BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
-    "catatan": "Ambigu: perusakan barang (521) dikaitkan dengan pertanggungjawaban pelaku disabilitas mental (38, 39).",
-    "sumber": "draf-claude (pasal ke pertanyaan)",
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "Kepemilikan/penguasaan narkotika tanpa hak; ayat (1) huruf a golongan I bukan tanaman.",
     "status": "belum ditinjau"
   }
 ]

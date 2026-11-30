@@ -38,12 +38,11 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, Callable
 
 from langchain_core.documents import Document
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import Runnable, RunnableLambda
-from langchain_ollama import ChatOllama
 
 try:  # dipakai sebagai paket
     from .generation_prompts import (
@@ -55,7 +54,7 @@ try:  # dipakai sebagai paket
         generate_messages,
         verify_messages,
     )
-    from .pre_retrieval import LLM_MODEL, OLLAMA_BASE_URL
+    from .pre_retrieval import LLM_MODEL, NUM_CTX, buat_llm
 except ImportError:  # dipakai sebagai modul biasa (sys.path.append("src"))
     from generation_prompts import (
         PENANDA_KLARIFIKASI,
@@ -66,7 +65,7 @@ except ImportError:  # dipakai sebagai modul biasa (sys.path.append("src"))
         generate_messages,
         verify_messages,
     )
-    from pre_retrieval import LLM_MODEL, OLLAMA_BASE_URL
+    from pre_retrieval import LLM_MODEL, NUM_CTX, buat_llm
 
 
 # ============================================================
@@ -78,10 +77,10 @@ except ImportError:  # dipakai sebagai modul biasa (sys.path.append("src"))
 GENERATION_MODEL = LLM_MODEL
 VERIFY_MODEL = LLM_MODEL
 
-# Ollama memotong prompt DARI DEPAN secara diam-diam kalau melebihi num_ctx, sehingga aturan sistem
-# bisa hilang tanpa error. Pasal terpanjang di korpus ~25.000 karakter (kira-kira 7 ribu token) dan
-# lima pasal terpanjang ~10 ribu token, jadi default server (bisa 4096) tidak cukup.
-NUM_CTX = 16384
+# NUM_CTX (16384) berasal dari pre_retrieval, dipakai semua tahap. Ollama memotong prompt DARI DEPAN
+# secara diam-diam kalau melebihi num_ctx, sehingga aturan sistem bisa hilang tanpa error. Pasal
+# terpanjang di korpus ~25.000 karakter (kira-kira 7 ribu token) dan lima pasal terpanjang ~10 ribu
+# token, jadi default server (bisa 4096) tidak cukup.
 
 # Berapa kali generator boleh merevisi jawaban yang gagal verifikasi sebelum abstain.
 MAKS_REVISI = 1
@@ -91,24 +90,14 @@ MAKS_REVISI = 1
 # LLM INSTANCES
 # ============================================================
 
-def get_llm_generate() -> ChatOllama:
-    """LLM untuk generasi jawaban (temperature rendah, deterministik)."""
-    return ChatOllama(
-        model=GENERATION_MODEL,
-        base_url=OLLAMA_BASE_URL,
-        temperature=0,
-        num_ctx=NUM_CTX,
-    )
+def get_llm_generate() -> Runnable:
+    """LLM untuk generasi jawaban (temperature 0). Mode berpikir + pengaman keluaran kosong: lihat buat_llm."""
+    return buat_llm(model=GENERATION_MODEL, num_ctx=NUM_CTX)
 
 
-def get_llm_verify() -> ChatOllama:
+def get_llm_verify() -> Runnable:
     """LLM untuk verifikasi bukti (temperature 0, sangat ketat)."""
-    return ChatOllama(
-        model=VERIFY_MODEL,
-        base_url=OLLAMA_BASE_URL,
-        temperature=0,
-        num_ctx=NUM_CTX,
-    )
+    return buat_llm(model=VERIFY_MODEL, num_ctx=NUM_CTX)
 
 
 # ============================================================
@@ -322,6 +311,12 @@ def _bukan_jawaban(
     )
 
 
+def _langkah(on_step: Callable[[str], None] | None, nama: str) -> None:
+    """Beri tahu pemanggil (mis. UI) tahap yang akan dimulai. on_step None = tidak ada yang dilakukan."""
+    if on_step is not None:
+        on_step(nama)
+
+
 # ============================================================
 # LANGCHAIN RUNNABLES
 # ============================================================
@@ -354,6 +349,7 @@ def generate(
     *,
     verify: bool = True,
     max_revisions: int = MAKS_REVISI,
+    on_step: Callable[[str], None] | None = None,
 ) -> GenerationResult:
     """Pipeline generation lengkap: context → generate → verify → route.
 
@@ -365,6 +361,10 @@ def generate(
                 abstain/klarifikasi dari generator tetap dibaca.
         max_revisions: berapa kali jawaban yang gagal verifikasi boleh direvisi sebelum abstain.
                 0 = langsung abstain pada kegagalan pertama.
+        on_step: dipanggil dengan nama tahap SEBELUM tahap itu berjalan, untuk indikator progres di
+                UI: "generate" (menyusun jawaban), "verifikasi" (memeriksa bukti), "revisi" (jawaban
+                ditolak dan akan disusun ulang). Urutan contoh: generate, verifikasi, revisi,
+                generate, verifikasi.
 
     Returns:
         GenerationResult berisi jawaban, sitasi, status verifikasi, dsb.
@@ -377,8 +377,10 @@ def generate(
     feedback: str | None = None
     vresult = VerificationResult(supported="tidak")
 
-    for percobaan in range(1, max(0, max_revisions) + 2):
+    maks_percobaan = max(0, max_revisions) + 1
+    for percobaan in range(1, maks_percobaan + 1):
         # ----- Tahap 1: Generasi Jawaban Berbasis Bukti -----
+        _langkah(on_step, "generate")
         raw_answer = build_generate_chain().invoke(
             {"query": query, "context": context, "feedback": feedback}
         )
@@ -409,6 +411,7 @@ def generate(
             )
 
         # ----- Tahap 2: Verifikasi Bukti -----
+        _langkah(on_step, "verifikasi")
         # 2a. Sitasi deterministik: wajib bersitasi, dan hanya pasal yang ada di konteks
         cited, masalah_sitasi = _cek_sitasi(raw_answer, docs)
         if masalah_sitasi:
@@ -442,6 +445,8 @@ def generate(
         feedback = (
             f"Jawaban sebelumnya:\n{raw_answer}\n\nMasalah:\n" + "\n".join(f"- {m}" for m in masalah)
         )
+        if percobaan < maks_percobaan:
+            _langkah(on_step, "revisi")
 
     # ✗ Tetap tidak didukung setelah revisi → Abstain. Isi pesan: daftar pasal hasil retrieval,
     # bukan jawaban yang ditolak.
@@ -470,11 +475,13 @@ def ask(
     # Generation args
     verify: bool = True,
     max_revisions: int = MAKS_REVISI,
+    on_step: Callable[[str], None] | None = None,
 ) -> GenerationResult:
     """End-to-end: pertanyaan → retrieval → generation → jawaban terverifikasi.
 
     Membutuhkan Resources dari retrieval.load_resources().
     Kalau `res` None, akan dimuat dari path default.
+    on_step: callback progres, lihat generate(). ask() menambah satu tahap di depan: "cari".
 
     Contoh penggunaan:
         from retrieval import load_resources
@@ -495,6 +502,7 @@ def ask(
         res = load_resources()
 
     # Tahap retrieval
+    _langkah(on_step, "cari")
     docs = search(
         query=query,
         method=method,
@@ -513,7 +521,7 @@ def ask(
         return _bukan_jawaban(query, [], pesan_berhenti(query, res.pasal_index), "berhenti")
 
     # Tahap generation
-    return generate(query, docs, verify=verify, max_revisions=max_revisions)
+    return generate(query, docs, verify=verify, max_revisions=max_revisions, on_step=on_step)
 
 
 # ============================================================
