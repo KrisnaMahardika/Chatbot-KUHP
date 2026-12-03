@@ -1,0 +1,308 @@
+{
+  "model": "gemma4:26b",
+  "varian": {
+    "v1_fewshot": {
+      "g01": {
+        "pertanyaan": "Apakah seseorang dapat dipidana atas perbuatan yang pada saat dilakukan belum diatur sebagai tindak pidana dalam peraturan perundang-undangan?",
+        "rewrite": "Seseorang tidak dapat dipidana atas suatu perbuatan yang pada saat dilakukan belum diatur sebagai tindak pidana dalam peraturan perundang-undangan.",
+        "expand": "Apakah seseorang dapat dipidana atas perbuatan yang pada saat dilakukan belum diatur sebagai tindak pidana dalam peraturan perundang-undangan? asas legalitas, kekuatan ketentuan, tidak berlaku surut",
+        "rewrite_expand": "Seseorang tidak dapat dipidana atas suatu perbuatan yang pada saat dilakukan belum diatur sebagai tindak pidana dalam peraturan perundang-undangan. asas legalitas, tidak ada tindak pidana"
+      },
+      "g02": {
+        "pertanyaan": "Kemarin ada jambret yang mau merebut tas istri saya. Saya dorong dia sampai jatuh dan lukanya lumayan parah. Apakah saya bisa dipidana karena melawan?",
+        "rewrite": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan dalam rangka membela diri atau membela orang lain",
+        "expand": "Kemarin ada jambret yang mau merebut tas istri saya. Saya dorong dia sampai jatuh dan lukanya lumayan parah. Apakah saya bisa dipidana karena melawan? pembelaan terpaksa, serangan yang seketika, melampaui batas",
+        "rewrite_expand": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan dalam rangka membela diri atau membela orang lain pembelaan terpaksa, alasan pembenar, serangan seketika"
+      },
+      "g03": {
+        "pertanyaan": "Anak umur 10 tahun ketahuan mencuri HP temannya, apa dia bisa dipenjara?",
+        "rewrite": "Anak yang berusia 10 tahun tidak dapat dimintai pertanggungjawaban pidana.",
+        "expand": "Anak umur 10 tahun ketahuan mencuri HP temannya, apa dia bisa dipenjara? pertanggungjawaban pidana, usia di bawah umur",
+        "rewrite_expand": "Anak yang berusia 10 tahun tidak dapat dimintai pertanggungjawaban pidana. usia anak, belum mampu bertanggung jawab"
+      },
+      "g04": {
+        "pertanyaan": "Bagaimana pertanggungjawaban pidana bagi pelaku tindak pidana yang pada saat melakukan perbuatannya menyandang disabilitas mental atau intelektual?",
+        "rewrite": "Setiap Orang yang melakukan Tindak Pidana tidak dapat dimintai pertanggungjawaban pidana, jika pada saat melakukan perbuatan tersebut menyandang disabilitas mental atau intelektual.",
+        "expand": "Bagaimana pertanggungjawaban pidana bagi pelaku tindak pidana yang pada saat melakukan perbuatannya menyandang disabilitas mental atau intelektual? tidak mampu bertanggung jawab",
+        "rewrite_expand": "Setiap Orang yang melakukan Tindak Pidana tidak dapat dimintai pertanggungjawaban pidana, jika pada saat melakukan perbuatan tersebut menyandang disabilitas mental atau intelektual. gangguan jiwa"
+      },
+      "g05": {
+        "pertanyaan": "Kalau saya disuruh preman sambil diancam buat nganter barang curian, saya tetap bisa dihukum nggak?",
+        "rewrite": "Seseorang yang melakukan Tindak Pidana tidak dapat dimintai pertanggungjawaban pidana jika melakukannya karena dipaksa atau di bawah ancaman.",
+        "expand": "Kalau saya disuruh preman sambil diancam buat nganter barang curian, saya tetap bisa dihukum nggak? daya paksa, pengaruh daya paksa, tidak dipidana",
+        "rewrite_expand": "Seseorang yang melakukan Tindak Pidana tidak dapat dimintai pertanggungjawaban pidana jika melakukannya karena dipaksa atau di bawah ancaman. daya paksa, keadaan darurat"
+      },
+      "g06": {
+        "pertanyaan": "Kalau cuma mencoba mencuri tapi belum berhasil karena keburu ketahuan, apakah tetap bisa dipidana?",
+        "rewrite": "Setiap Orang yang melakukan Percobaan untuk melakukan Tindak Pidana",
+        "expand": "Kalau cuma mencoba mencuri tapi belum berhasil karena keburu ketahuan, apakah tetap bisa dipidana? percobaan, niat dan permulaan pelaksanaan, tidak selesai",
+        "rewrite_expand": "Setiap Orang yang melakukan Percobaan untuk melakukan Tindak Pidana niat untuk melakukan, telah mulai melaksanakan"
+      },
+      "g07": {
+        "pertanyaan": "Teman saya merampok toko, dan saya cuma meminjamkan motor serta memberi tahu jam toko itu sepi. Apakah saya ikut dihukum, dan apakah hukumannya lebih ringan?",
+        "rewrite": "Setiap Orang yang membantu melakukan Tindak Pidana dengan menyediakan sarana atau memberikan informasi untuk mempermudah pelaksanaan Tindak Pidana tersebut",
+        "expand": "Teman saya merampok toko, dan saya cuma meminjamkan motor serta memberi tahu jam toko itu sepi. Apakah saya ikut dihukum, dan apakah hukumannya lebih ringan? pembantuan, memberi kesempatan, memberi sarana",
+        "rewrite_expand": "Setiap Orang yang membantu melakukan Tindak Pidana dengan menyediakan sarana atau memberikan informasi untuk mempermudah pelaksanaan Tindak Pidana tersebut pembantuan"
+      },
+      "g08": {
+        "pertanyaan": "Apakah korporasi dapat dimintai pertanggungjawaban pidana, dan siapa yang dianggap melakukan tindak pidana atas nama korporasi?",
+        "rewrite": "Korporasi dapat dimintai pertanggungjawaban pidana atas Tindak Pidana yang dilakukan oleh orang yang memiliki kedudukan fungsional dalam struktur organisasi Korporasi atau orang yang bertindak untuk dan atas nama Korporasi.",
+        "expand": "Apakah korporasi dapat dimintai pertanggungjawaban pidana, dan siapa yang dianggap melakukan tindak pidana atas nama korporasi? pengurus korporasi, bertindak untuk kepentingan korporasi",
+        "rewrite_expand": "Korporasi dapat dimintai pertanggungjawaban pidana atas Tindak Pidana yang dilakukan oleh orang yang memiliki kedudukan fungsional dalam struktur organisasi Korporasi atau orang yang bertindak untuk dan atas nama Korporasi."
+      },
+      "g09": {
+        "pertanyaan": "Jenis hukuman pokok di KUHP baru itu apa saja sih? Selain penjara dan denda ada yang lain?",
+        "rewrite": "Setiap Orang yang melakukan Tindak Pidana dapat dijatuhi pidana pokok berupa pidana mati, pidana penjara, pidana tutupan, pidana pengawasan, pidana denda, atau pidana kerja sosial.",
+        "expand": "Jenis hukuman pokok di KUHP baru itu apa saja sih? Selain penjara dan denda ada yang lain? pidana pokok, pengawasan, kerja sosial",
+        "rewrite_expand": "Setiap Orang yang melakukan Tindak Pidana dapat dijatuhi pidana pokok berupa pidana mati, pidana penjara, pidana tutupan, pidana pengawasan, pidana denda, atau pidana kerja sosial. jenis pidana"
+      },
+      "g10": {
+        "pertanyaan": "Bisa nggak hukuman penjara diganti dengan kerja sosial, misalnya bersih-bersih fasilitas umum?",
+        "rewrite": "Pidana penjara dapat diganti dengan pidana kerja sosial",
+        "expand": "Bisa nggak hukuman penjara diganti dengan kerja sosial, misalnya bersih-bersih fasilitas umum? pidana kerja sosial, pidana pengawasan, pidana pengganti",
+        "rewrite_expand": "Pidana penjara dapat diganti dengan pidana kerja sosial pidana pengganti, pidana penjara singkat"
+      },
+      "g11": {
+        "pertanyaan": "Berapa lama jangka waktu kedaluwarsa penuntutan untuk tindak pidana yang diancam pidana penjara di atas tiga tahun dan paling lama tujuh tahun?",
+        "rewrite": "Jangka waktu kedaluwarsa penuntutan untuk Tindak Pidana yang diancam dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 7 (tujuh) tahun",
+        "expand": "Berapa lama jangka waktu kedaluwarsa penuntutan untuk tindak pidana yang diancam pidana penjara di atas tiga tahun dan paling lama tujuh tahun?",
+        "rewrite_expand": "Jangka waktu kedaluwarsa penuntutan untuk Tindak Pidana yang diancam dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 7 (tujuh) tahun"
+      },
+      "g12": {
+        "pertanyaan": "Kalau kejahatan yang menimpa saya termasuk delik aduan, berapa lama batas waktu buat melapor ke polisi?",
+        "rewrite": "Tindak Pidana yang merupakan delik aduan tidak dapat diproses tanpa adanya pengaduan dari orang yang menjadi korban atau pihak yang berwenang.",
+        "expand": "Kalau kejahatan yang menimpa saya termasuk delik aduan, berapa lama batas waktu buat melapor ke polisi? tenggang waktu pengaduan, melaporkan tindak pidana",
+        "rewrite_expand": "Tindak Pidana yang merupakan delik aduan tidak dapat diproses tanpa adanya pengaduan dari orang yang menjadi korban atau pihak yang berwenang. hanya dapat dituntut, syarat penuntutan"
+      },
+      "g13": {
+        "pertanyaan": "Kalau ngatain atau menghina presiden di depan umum, masih bisa dipidana nggak di KUHP yang baru?",
+        "rewrite": "Setiap Orang yang melakukan penghinaan terhadap Presiden di muka umum",
+        "expand": "Kalau ngatain atau menghina presiden di depan umum, masih bisa dipidana nggak di KUHP yang baru? penghinaan terhadap kekuasaan umum, pernyataan di muka umum",
+        "rewrite_expand": "Setiap Orang yang melakukan penghinaan terhadap Presiden di muka umum"
+      },
+      "g14": {
+        "pertanyaan": "Apa ancaman pidana bagi orang yang di muka umum menyatakan kebencian atau permusuhan terhadap suatu kelompok penduduk berdasarkan ras atau etnis?",
+        "rewrite": "Setiap Orang yang di muka umum menyatakan kebencian atau permusuhan terhadap suatu kelompok penduduk berdasarkan ras atau etnis",
+        "expand": "Apa ancaman pidana bagi orang yang di muka umum menyatakan kebencian atau permusuhan terhadap suatu kelompok penduduk berdasarkan ras atau etnis? ujaran kebencian",
+        "rewrite_expand": "Setiap Orang yang di muka umum menyatakan kebencian atau permusuhan terhadap suatu kelompok penduduk berdasarkan ras atau etnis ujaran kebencian"
+      },
+      "g15": {
+        "pertanyaan": "Mau demo tapi belum kasih tahu polisi, bisa kena pidana nggak kalau sampai bikin macet dan ricuh?",
+        "rewrite": "Setiap Orang yang melakukan unjuk rasa tanpa pemberitahuan kepada pihak berwenang yang mengakibatkan terganggunya kelancaran lalu lintas dan kerusuhan",
+        "expand": "Mau demo tapi belum kasih tahu polisi, bisa kena pidana nggak kalau sampai bikin macet dan ricuh? gangguan ketertiban umum, tanpa pemberitahuan tertulis, mengganggu kelancaran lalu lintas",
+        "rewrite_expand": "Setiap Orang yang melakukan unjuk rasa tanpa pemberitahuan kepada pihak berwenang yang mengakibatkan terganggunya kelancaran lalu lintas dan kerusuhan gangguan ketertiban umum, mengganggu kelancaran lalu lintas"
+      },
+      "g16": {
+        "pertanyaan": "Ada kenalan saya yang menyebarkan kabar bohong di grup WhatsApp soal penculikan anak, sampai warga ribut dan hampir main hakim sendiri. Dia bisa dipidana apa?",
+        "rewrite": "Setiap Orang yang menyebarkan berita bohong yang mengakibatkan kerusuhan di masyarakat",
+        "expand": "Ada kenalan saya yang menyebarkan kabar bohong di grup WhatsApp soal penculikan anak, sampai warga ribut dan hampir main hakim sendiri. Dia bisa dipidana apa? penyebaran berita bohong, menimbulkan kerusuhan, kabar yang tidak benar",
+        "rewrite_expand": "Setiap Orang yang menyebarkan berita bohong yang mengakibatkan kerusuhan di masyarakat penyebaran berita bohong, menimbulkan kerusuhan, mengganggu ketertiban umum"
+      },
+      "g17": {
+        "pertanyaan": "Merekam atau menyadap percakapan orang lain tanpa izin lewat telepon atau chat itu bisa dipidana nggak?",
+        "rewrite": "Setiap Orang yang tanpa hak melakukan intersepsi atau penyadapan terhadap komunikasi elektronik",
+        "expand": "Merekam atau menyadap percakapan orang lain tanpa izin lewat telepon atau chat itu bisa dipidana nggak? penyadapan, intersepsi, komunikasi elektronik",
+        "rewrite_expand": "Setiap Orang yang tanpa hak melakukan intersepsi atau penyadapan terhadap komunikasi elektronik"
+      },
+      "g18": {
+        "pertanyaan": "Pakai ijazah palsu buat melamar kerja, hukumannya apa?",
+        "rewrite": "Setiap Orang yang menggunakan surat palsu atau yang dipalsukan",
+        "expand": "Pakai ijazah palsu buat melamar kerja, hukumannya apa? pemalsuan surat, menggunakan surat palsu, keterangan palsu dalam akta autentik",
+        "rewrite_expand": "Setiap Orang yang menggunakan surat palsu atau yang dipalsukan pemalsuan surat, membuat surat palsu"
+      },
+      "g19": {
+        "pertanyaan": "Tetangga saya membakar sampah di pekarangan sampai apinya merambat dan membakar beberapa rumah di sekitar. Itu bisa dipidana apa?",
+        "rewrite": "Setiap Orang yang dengan sengaja menimbulkan kebakaran yang mendatangkan bahaya bagi nyawa, kesehatan, atau harta benda orang lain",
+        "expand": "Tetangga saya membakar sampah di pekarangan sampai apinya merambat dan membakar beberapa rumah di sekitar. Itu bisa dipidana apa? pembakaran, menyebabkan kebakaran, menimbulkan bahaya umum",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja menimbulkan kebakaran yang mendatangkan bahaya bagi nyawa, kesehatan, atau harta benda orang lain pembakaran, membahayakan nyawa atau harta benda"
+      },
+      "g20": {
+        "pertanyaan": "Apa ancaman pidana bagi orang yang mengakses komputer atau sistem elektronik milik orang lain tanpa hak, misalnya meretas akun?",
+        "rewrite": "Setiap Orang yang tanpa hak atau melawan hukum mengakses Komputer atau Sistem Elektronik milik orang lain",
+        "expand": "Apa ancaman pidana bagi orang yang mengakses komputer atau sistem elektronik milik orang lain tanpa hak, misalnya meretas akun? akses ilegal",
+        "rewrite_expand": "Setiap Orang yang tanpa hak atau melawan hukum mengakses Komputer atau Sistem Elektronik milik orang lain akses ilegal"
+      },
+      "g21": {
+        "pertanyaan": "Menyiksa kucing atau anjing peliharaan sampai mati bisa dipenjara nggak?",
+        "rewrite": "Setiap Orang yang melakukan penganiayaan terhadap hewan yang mengakibatkan kematian hewan tersebut",
+        "expand": "Menyiksa kucing atau anjing peliharaan sampai mati bisa dipenjara nggak? penganiayaan hewan, menyakiti hewan, mengakibatkan kematian",
+        "rewrite_expand": "Setiap Orang yang melakukan penganiayaan terhadap hewan yang mengakibatkan kematian hewan tersebut"
+      },
+      "g22": {
+        "pertanyaan": "Apa sanksi bagi orang yang memberikan keterangan palsu di atas sumpah di persidangan?",
+        "rewrite": "Setiap Orang yang memberikan keterangan palsu di atas sumpah dalam persidangan",
+        "expand": "Apa sanksi bagi orang yang memberikan keterangan palsu di atas sumpah di persidangan?",
+        "rewrite_expand": "Setiap Orang yang memberikan keterangan palsu di atas sumpah dalam persidangan di bawah sumpah"
+      },
+      "g23": {
+        "pertanyaan": "Apa hukumannya kalau memalsukan surat perjanjian atau surat utang supaya terlihat asli?",
+        "rewrite": "Setiap Orang yang membuat surat palsu atau memalsukan surat yang dapat menimbulkan sesuatu hak, perikatan, atau pembebasan utang",
+        "expand": "Apa hukumannya kalau memalsukan surat perjanjian atau surat utang supaya terlihat asli? pemalsuan surat, membuat surat palsu",
+        "rewrite_expand": "Setiap Orang yang membuat surat palsu atau memalsukan surat yang dapat menimbulkan sesuatu hak, perikatan, atau pembebasan utang pemalsuan surat"
+      },
+      "g24": {
+        "pertanyaan": "Teman saya menjual video porno lewat Telegram. Dia dijerat pidana apa dan maksimal hukumannya berapa lama?",
+        "rewrite": "Setiap Orang yang mendistribusikan atau memperdagangkan konten pornografi",
+        "expand": "Teman saya menjual video porno lewat Telegram. Dia dijerat pidana apa dan maksimal hukumannya berapa lama? kesusilaan, menyiarkan atau mempertontonkan, sarana teknologi informasi",
+        "rewrite_expand": "Setiap Orang yang mendistribusikan atau memperdagangkan konten pornografi"
+      },
+      "g25": {
+        "pertanyaan": "Kalau orang yang sudah menikah selingkuh dan berhubungan badan dengan orang lain, bisa dipidana nggak, dan siapa yang berhak melapor?",
+        "rewrite": "Setiap Orang yang melakukan persetubuhan dengan orang lain yang bukan suami atau istrinya, dalam keadaan perkawinan yang masih ada, tidak dipidana kecuali ada pengaduan dari suami atau istri.",
+        "expand": "Kalau orang yang sudah menikah selingkuh dan berhubungan badan dengan orang lain, bisa dipidana nggak, dan siapa yang berhak melapor? perzinaan, melakukan persetubuhan, suami atau istri",
+        "rewrite_expand": "Setiap Orang yang melakukan persetubuhan dengan orang lain yang bukan suami atau istrinya, dalam keadaan perkawinan yang masih ada, tidak dipidana kecuali ada pengaduan dari suami atau istri. perzinaan"
+      },
+      "g26": {
+        "pertanyaan": "Apakah pasangan yang hidup bersama layaknya suami istri tanpa ikatan perkawinan dapat dipidana menurut KUHP baru, dan siapa yang dapat mengadukannya?",
+        "rewrite": "Setiap Orang yang hidup bersama sebagai suami istri di luar perkawinan",
+        "expand": "Apakah pasangan yang hidup bersama layaknya suami istri tanpa ikatan perkawinan dapat dipidana menurut KUHP baru, dan siapa yang dapat mengadukannya? kohabitasi, aduan korban atau orang tua/anak",
+        "rewrite_expand": "Setiap Orang yang hidup bersama sebagai suami istri di luar perkawinan kohabitasi, tanpa ikatan perkawinan"
+      },
+      "g27": {
+        "pertanyaan": "Kalau anak sengaja membiarkan orang tuanya yang sudah renta telantar tanpa dirawat, bisa dipidana nggak?",
+        "rewrite": "Setiap Orang yang dengan sengaja menelantarkan orang tua yang sudah lanjut usia",
+        "expand": "Kalau anak sengaja membiarkan orang tuanya yang sudah renta telantar tanpa dirawat, bisa dipidana nggak? penelantaran, orang yang membutuhkan pertolongan, tidak memberikan bantuan",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja menelantarkan orang tua yang sudah lanjut usia penelantaran, kewajiban merawat"
+      },
+      "g28": {
+        "pertanyaan": "Ada orang tenggelam di sungai, saya cuma melihat dan tidak menolong karena malas basah, lalu dia meninggal. Apakah saya bisa dipidana?",
+        "rewrite": "Setiap Orang yang tidak memberikan pertolongan kepada orang yang sedang dalam keadaan bahaya maut yang dapat dilakukan tanpa membahayakan diri sendiri atau orang lain, yang mengakibatkan kematian orang tersebut, tidak dipidana.",
+        "expand": "Ada orang tenggelam di sungai, saya cuma melihat dan tidak menolong karena malas basah, lalu dia meninggal. Apakah saya bisa dipidana? penelantaran, tidak memberikan pertolongan, dalam keadaan bahaya",
+        "rewrite_expand": "Setiap Orang yang tidak memberikan pertolongan kepada orang yang sedang dalam keadaan bahaya maut yang dapat dilakukan tanpa membahayakan diri sendiri atau orang lain, yang mengakibatkan kematian orang tersebut, tidak dipidana."
+      },
+      "g29": {
+        "pertanyaan": "Nuduh tetangga maling di depan orang banyak padahal belum tentu benar, itu masuk pencemaran nama baik nggak?",
+        "rewrite": "Setiap Orang yang dengan maksud untuk diketahui umum menyerang kehormatan atau nama baik seseorang dengan menuduhkan suatu hal",
+        "expand": "Nuduh tetangga maling di depan orang banyak padahal belum tentu benar, itu masuk pencemaran nama baik nggak? menyerang kehormatan, menuduhkan suatu hal",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk diketahui umum menyerang kehormatan atau nama baik seseorang dengan menuduhkan suatu hal pencemaran"
+      },
+      "g30": {
+        "pertanyaan": "Apakah dokter atau pengacara yang membocorkan rahasia yang wajib dijaganya karena profesi dapat dipidana?",
+        "rewrite": "Setiap Orang yang karena jabatan atau profesinya wajib menjaga rahasia, dengan sengaja mengungkapkan rahasia tersebut",
+        "expand": "Apakah dokter atau pengacara yang membocorkan rahasia yang wajib dijaganya karena profesi dapat dipidana? pembocoran rahasia, rahasia jabatan",
+        "rewrite_expand": "Setiap Orang yang karena jabatan atau profesinya wajib menjaga rahasia, dengan sengaja mengungkapkan rahasia tersebut pembocoran rahasia"
+      },
+      "g31": {
+        "pertanyaan": "Seorang agen menjanjikan kerja di luar negeri ke tetangga saya, tapi ternyata paspornya ditahan dan dia dipaksa bekerja tanpa gaji. Agen itu dijerat pasal apa?",
+        "rewrite": "Setiap Orang yang dengan maksud untuk mengeksploitasi seseorang, memberikan janji pekerjaan di luar negeri dan menahan dokumen perjalanan serta memaksa orang tersebut bekerja tanpa upah.",
+        "expand": "Seorang agen menjanjikan kerja di luar negeri ke tetangga saya, tapi ternyata paspornya ditahan dan dia dipaksa bekerja tanpa gaji. Agen itu dijerat pasal apa? perdagangan orang, mengambil orang, menempatkan di bawah kekuasaan",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk mengeksploitasi seseorang, memberikan janji pekerjaan di luar negeri dan menahan dokumen perjalanan serta memaksa orang tersebut bekerja tanpa upah. perdagangan orang, eksploitasi"
+      },
+      "g32": {
+        "pertanyaan": "Hukuman buat orang yang membunuh orang lain itu maksimal berapa tahun?",
+        "rewrite": "Setiap Orang yang merampas nyawa orang lain",
+        "expand": "Hukuman buat orang yang membunuh orang lain itu maksimal berapa tahun? pembunuhan, merampas nyawa, dengan sengaja",
+        "rewrite_expand": "Setiap Orang yang merampas nyawa orang lain pembunuhan, dengan sengaja"
+      },
+      "g33": {
+        "pertanyaan": "Apa perbedaan ancaman pidana antara pembunuhan biasa dan pembunuhan yang dilakukan dengan rencana terlebih dahulu?",
+        "rewrite": "Setiap Orang yang merampas nyawa orang lain dengan rencana terlebih dahulu",
+        "expand": "Apa perbedaan ancaman pidana antara pembunuhan biasa dan pembunuhan yang dilakukan dengan rencana terlebih dahulu? pembunuhan berencana",
+        "rewrite_expand": "Setiap Orang yang merampas nyawa orang lain dengan rencana terlebih dahulu pembunuhan berencana, niat membunuh"
+      },
+      "g34": {
+        "pertanyaan": "Seorang perempuan korban perkosaan menggugurkan kandungannya saat hamil 10 minggu. Apakah dia tetap dipidana?",
+        "rewrite": "Perempuan yang menggugurkan kandungan saat hamil 10 minggu karena merupakan korban perkosaan tidak dipidana.",
+        "expand": "Seorang perempuan korban perkosaan menggugurkan kandungannya saat hamil 10 minggu. Apakah dia tetap dipidana? aborsi, kekerasan seksual, janin",
+        "rewrite_expand": "Perempuan yang menggugurkan kandungan saat hamil 10 minggu karena merupakan korban perkosaan tidak dipidana. aborsi"
+      },
+      "g35": {
+        "pertanyaan": "Berapa hukuman maksimal buat orang yang memukul orang lain sampai tulangnya patah dan harus dirawat berbulan-bulan?",
+        "rewrite": "Setiap Orang yang melakukan penganiayaan yang mengakibatkan luka berat",
+        "expand": "Berapa hukuman maksimal buat orang yang memukul orang lain sampai tulangnya patah dan harus dirawat berbulan-bulan? penganiayaan berat, luka berat, menyebabkan luka berat",
+        "rewrite_expand": "Setiap Orang yang melakukan penganiayaan yang mengakibatkan luka berat"
+      },
+      "g36": {
+        "pertanyaan": "Perkosaan itu ancaman hukumannya maksimal berapa tahun?",
+        "rewrite": "Setiap Orang yang melakukan persetubuhan dengan orang lain dengan menggunakan kekerasan atau ancaman kekerasan",
+        "expand": "Perkosaan itu ancaman hukumannya maksimal berapa tahun? pemerkosaan, kekerasan atau ancaman kekerasan, melakukan persetubuhan",
+        "rewrite_expand": "Setiap Orang yang melakukan persetubuhan dengan orang lain dengan menggunakan kekerasan atau ancaman kekerasan pemerkosaan"
+      },
+      "g37": {
+        "pertanyaan": "Pengemudi ojek online lalai saat mengemudi sehingga menabrak pejalan kaki sampai luka dan tidak bisa bekerja beberapa minggu. Bisa dipidana?",
+        "rewrite": "Setiap Orang yang karena kealpaannya menyebabkan orang lain luka",
+        "expand": "Pengemudi ojek online lalai saat mengemudi sehingga menabrak pejalan kaki sampai luka dan tidak bisa bekerja beberapa minggu. Bisa dipidana? kelalaian, menyebabkan orang lain luka berat, karena kesalahan",
+        "rewrite_expand": "Setiap Orang yang karena kealpaannya menyebabkan orang lain luka penganiayaan"
+      },
+      "g38": {
+        "pertanyaan": "Ngambil barang orang lain tanpa izin buat dimiliki sendiri, hukumannya berapa lama?",
+        "rewrite": "Setiap Orang yang mengambil suatu Barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+        "expand": "Ngambil barang orang lain tanpa izin buat dimiliki sendiri, hukumannya berapa lama? pencurian, mengambil barang milik orang lain, maksud untuk memiliki secara melawan hukum",
+        "rewrite_expand": "Setiap Orang yang mengambil suatu Barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hukum pencurian"
+      },
+      "g39": {
+        "pertanyaan": "Apa saja bentuk pencurian yang diancam lebih berat, misalnya pencurian ternak atau pencurian pada waktu terjadi bencana?",
+        "rewrite": "Setiap Orang yang melakukan Pencurian terhadap hewan ternak atau melakukan Pencurian pada waktu terjadi bencana",
+        "expand": "Apa saja bentuk pencurian yang diancam lebih berat, misalnya pencurian ternak atau pencurian pada waktu terjadi bencana? pencurian dengan pemberatan, mengambil barang, milik orang lain",
+        "rewrite_expand": "Setiap Orang yang melakukan Pencurian terhadap hewan ternak atau melakukan Pencurian pada waktu terjadi bencana"
+      },
+      "g40": {
+        "pertanyaan": "Saya dijambret di jalan, pelakunya menodongkan pisau dan mengambil tas saya. Itu pencurian biasa atau ada pasal yang lebih berat?",
+        "rewrite": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk dimiliki secara melawan hukum, yang didahului, disertai, atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang.",
+        "expand": "Saya dijambret di jalan, pelakunya menodongkan pisau dan mengambil tas saya. Itu pencurian biasa atau ada pasal yang lebih berat? pencurian dengan kekerasan, ancaman kekerasan, menggunakan kekerasan",
+        "rewrite_expand": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk dimiliki secara melawan hukum, yang didahului, disertai, atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang. pencurian dengan kekerasan"
+      },
+      "g41": {
+        "pertanyaan": "Kalau yang mencuri uang itu suami atau istri sendiri, masih bisa dituntut nggak?",
+        "rewrite": "Setiap Orang yang melakukan pencurian terhadap suami atau istrinya tidak dapat dituntut",
+        "expand": "Kalau yang mencuri uang itu suami atau istri sendiri, masih bisa dituntut nggak? pencurian, dalam lingkup keluarga, delik aduan",
+        "rewrite_expand": "Setiap Orang yang melakukan pencurian terhadap suami atau istrinya tidak dapat dituntut dalam keluarga"
+      },
+      "g42": {
+        "pertanyaan": "Preman di pasar memaksa pedagang menyerahkan uang keamanan setiap hari sambil mengancam akan memukul. Itu pidananya apa?",
+        "rewrite": "Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang lain dengan kekerasan atau ancaman kekerasan untuk menyerahkan suatu Barang",
+        "expand": "Preman di pasar memaksa pedagang menyerahkan uang keamanan setiap hari sambil mengancam akan memukul. Itu pidananya apa? pemerasan, dengan kekerasan, memberikan sesuatu barang",
+        "rewrite_expand": "Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang lain dengan kekerasan atau ancaman kekerasan untuk menyerahkan suatu Barang pemerasan"
+      },
+      "g43": {
+        "pertanyaan": "Tetangga saya sedang dicari polisi karena kasus penipuan, lalu minta disembunyikan di rumah saya beberapa hari dan saya mengiyakan. Apakah saya bisa ikut dipidana?",
+        "rewrite": "Setiap Orang yang menyembunyikan orang yang hendak ditangkap atau diproses hukum",
+        "expand": "Tetangga saya sedang dicari polisi karena kasus penipuan, lalu minta disembunyikan di rumah saya beberapa hari dan saya mengiyakan. Apakah saya bisa ikut dipidana? menyembunyikan pelaku tindak pidana, membantu melarikan diri, menghalang-halangi penegakan hukum",
+        "rewrite_expand": "Setiap Orang yang menyembunyikan orang yang hendak ditangkap atau diproses hukum penyembunyian, menghalang-halangi proses hukum"
+      },
+      "g44": {
+        "pertanyaan": "Saya sudah transfer uang ke penjual online yang janji mengirim barang, tapi barangnya tidak pernah datang dan akun saya diblokir. Bisa dipidana apa?",
+        "rewrite": "Setiap Orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan menggunakan tipu muslihat atau rangkaian kebohongan, menggerakkan orang lain untuk menyerahkan suatu Barang",
+        "expand": "Saya sudah transfer uang ke penjual online yang janji mengirim barang, tapi barangnya tidak pernah datang dan akun saya diblokir. Bisa dipidana apa? penipuan, tipu muslihat, rangkaian kebohongan",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan menggunakan tipu muslihat atau rangkaian kebohongan, menggerakkan orang lain untuk menyerahkan suatu Barang penipuan"
+      },
+      "g45": {
+        "pertanyaan": "Merusak barang milik orang lain dengan sengaja, misalnya menggores mobil tetangga, bisa dipidana apa?",
+        "rewrite": "Setiap Orang yang dengan sengaja merusak Barang milik orang lain",
+        "expand": "Merusak barang milik orang lain dengan sengaja, misalnya menggores mobil tetangga, bisa dipidana apa? perusakan barang, merusak atau menghancurkan barang",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja merusak Barang milik orang lain perusakan barang"
+      },
+      "g46": {
+        "pertanyaan": "Apakah pejabat yang memaksa seseorang untuk mengaku atau memberi keterangan dalam pemeriksaan perkara pidana dapat dipidana?",
+        "rewrite": "Setiap Orang yang memaksa seseorang untuk mengaku atau memberikan keterangan dalam pemeriksaan perkara pidana",
+        "expand": "Apakah pejabat yang memaksa seseorang untuk mengaku atau memberi keterangan dalam pemeriksaan perkara pidana dapat dipidana? penyiksaan, menggunakan kekerasan atau ancaman, memberikan keterangan secara paksa",
+        "rewrite_expand": "Setiap Orang yang memaksa seseorang untuk mengaku atau memberikan keterangan dalam pemeriksaan perkara pidana pemaksaan pengakuan"
+      },
+      "g47": {
+        "pertanyaan": "Menikah lagi padahal belum bercerai dari istri pertama, bisa dipidana nggak?",
+        "rewrite": "Setiap Orang yang melangsungkan perkawinan padahal diketahui bahwa perkawinan yang ada masih sah",
+        "expand": "Menikah lagi padahal belum bercerai dari istri pertama, bisa dipidana nggak? perzinaan, perkawinan yang masih terikat, melangsungkan perkawinan",
+        "rewrite_expand": "Setiap Orang yang melangsungkan perkawinan padahal diketahui bahwa perkawinan yang ada masih sah"
+      },
+      "g48": {
+        "pertanyaan": "Apa ancaman pidana bagi setiap orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara?",
+        "rewrite": "Setiap Orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara",
+        "expand": "Apa ancaman pidana bagi setiap orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara? korupsi, menyalahgunakan wewenang, penyalahgunaan kekuasaan",
+        "rewrite_expand": "Setiap Orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara korupsi"
+      },
+      "g49": {
+        "pertanyaan": "Seorang pengusaha memberi uang ke pegawai dinas supaya izin usahanya cepat keluar. Apakah pemberi dan penerimanya bisa dipidana?",
+        "rewrite": "Setiap Orang yang memberi atau menjanjikan sesuatu kepada Pegawai atau Penyelenggara Negara dengan maksud agar pegawai atau penyelenggara negara tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya yang bertentangan dengan kewajibannya.",
+        "expand": "Seorang pengusaha memberi uang ke pegawai dinas supaya izin usahanya cepat keluar. Apakah pemberi dan penerimanya bisa dipidana? suap, memberi atau menjanjikan sesuatu, menyuap pegawai negeri",
+        "rewrite_expand": "Setiap Orang yang memberi atau menjanjikan sesuatu kepada Pegawai atau Penyelenggara Negara dengan maksud agar pegawai atau penyelenggara negara tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya yang bertentangan dengan kewajibannya. suap"
+      },
+      "g50": {
+        "pertanyaan": "Kalau kedapatan menyimpan narkotika golongan I tanpa izin, ancamannya berapa tahun?",
+        "rewrite": "Setiap Orang yang menyimpan Narkotika Golongan I tanpa izin",
+        "expand": "Kalau kedapatan menyimpan narkotika golongan I tanpa izin, ancamannya berapa tahun? kepemilikan narkotika, tanpa hak atau melawan hukum, memiliki narkotika golongan I",
+        "rewrite_expand": "Setiap Orang yang menyimpan Narkotika Golongan I tanpa izin kepemilikan narkotika, tanpa hak atau melawan hukum"
+      }
+    }
+  },
+  "diperbarui": "2026-11-30T16:41:21"
+}

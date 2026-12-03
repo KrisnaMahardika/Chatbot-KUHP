@@ -1,0 +1,977 @@
+[
+  {
+    "id": "g01",
+    "question": "Apakah seseorang dapat dipidana atas perbuatan yang pada saat dilakukan belum diatur sebagai tindak pidana dalam peraturan perundang-undangan?",
+    "answer": "Tidak, seseorang tidak dapat dikenai sanksi pidana dan/atau tindakan atas suatu perbuatan, kecuali jika terdapat peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan tersebut dilakukan [Pasal 1 ayat (1)]. Selain itu, dalam menetapkan adanya Tindak Pidana, dilarang menggunakan analogi [Pasal 1 ayat (2)].",
+    "contexts": [
+      "Pasal 31\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "Pasal 1\n(1) Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.\n(2) Dalam menetapkan adanya Tindak Pidana dilarang digunakan analogi.",
+      "Pasal 33\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "Pasal 42\nSetiap Orang yang melakukan Tindak Pidana tidak dipidana karena:\na. dipaksa oleh kekuatan yang tidak dapat ditahan; atau\nb. dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari.",
+      "Pasal 34\n\nSetiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      1
+    ],
+    "gt_pasal": [
+      1
+    ]
+  },
+  {
+    "id": "g02",
+    "question": "Kemarin ada jambret yang mau merebut tas istri saya. Saya dorong dia sampai jatuh dan lukanya lumayan parah. Apakah saya bisa dipidana karena melawan?",
+    "answer": "Berdasarkan ketentuan hukum yang diberikan, Anda tidak dapat dipidana jika:\n\n1. Perbuatan tersebut dilakukan sebagai bentuk pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri, orang lain, atau harta benda [Pasal 34].\n2. Jika tindakan pembelaan tersebut dianggap melampaui batas, Anda tidak dipidana apabila hal tersebut disebabkan langsung oleh keguncangan jiwa yang hebat akibat adanya serangan atau ancaman serangan seketika yang melawan hukum [Pasal 43].",
+    "contexts": [
+      "Pasal 34\n\nSetiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.",
+      "Pasal 31\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "Pasal 33\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "Pasal 32\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.",
+      "Pasal 43\nSetiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      34,
+      43
+    ],
+    "gt_pasal": [
+      34,
+      43
+    ]
+  },
+  {
+    "id": "g03",
+    "question": "Anak umur 10 tahun ketahuan mencuri HP temannya, apa dia bisa dipenjara?",
+    "answer": "Tidak, anak tersebut tidak dapat dipenjara. Berikut adalah penjelasannya:\n\n1. **Pertanggungjawaban Pidana**: Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada saat melakukan Tindak Pidana belum berumur 12 (dua belas) tahun [Pasal 40].\n2. **Larangan Pidana bagi Anak**: Anak di bawah umur 14 (empat belas) tahun tidak dapat dijatuhi pidana dan hanya dapat dikenai tindakan [Pasal 113 ayat (3)].\n3. **Bentuk Tindakan**: Sebagai pengganti pidana, anak dapat dikenai tindakan berupa [Pasal 113 ayat (1)]:\n    * Pengembalian kepada Orang Tua/wali;\n    * Penyerahan kepada seseorang;\n    * Perawatan di rumah sakit jiwa;\n    * Perawatan di lembaga;\n    * Kewajiban mengikuti pendidikan formal dan/atau pelatihan yang diadakan oleh pemerintah atau badan swasta;\n    * Pencabutan Surat izin mengemudi; dan/atau\n    * Perbaikan akibat Tindak Pidana.",
+    "contexts": [
+      "Pasal 40\nPertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun.",
+      "Pasal 150\n\nAnak adalah seseorang yang belum berumur 18 (delapan belas) tahun.",
+      "Pasal 112\nAnak yang melakukan Tindak Pidana yang diancam dengan pidana penjara di bawah 7 (tujuh) tahun dan bukan merupakan pengulangan Tindak Pidana wajib diupayakan diversi.",
+      "Pasal 113\n(1) Setiap Anak dapat dikenai tindakan berupa:\na. pengembalian kepada Orang Tua/wali;\nb. penyerahan kepada seseorang;\nc. perawatan di rumah sakit jiwa;\nd. perawatan di lembaga;\ne. kewajiban mengikuti pendidikan formal dan/atau pelatihan yang diadakan oleh pemerintah atau badan swasta;\nf. pencabutan Surat izin mengemudi; dan/atau\ng. perbaikan akibat Tindak Pidana.\n\n(2) Tindakan sebagaimana dimaksud pada ayat (1) huruf d, huruf e, dan huruf f dikenakan paling lama 1 (satu) tahun.\n\n(3) Anak di bawah umur 14 (empat belas) tahun tidak dapat dijatuhi pidana dan hanya dapat dikenai tindakan.",
+      "Pasal 25\n\n(1) Dalam hal Korban Tindak Pidana aduan belum berumur 16 (enam belas) tahun, yang berhak mengadu merupakan Orang Tua atau walinya.\n\n(2) Dalam hal Orang Tua atau wali sebagaimana dimaksud pada ayat (1) tidak ada atau Orang Tua atau wali itu sendiri yang harus diadukan, pengaduan dilakukan oleh keluarga sedarah dalam garis lurus.\n\n(3) Dalam hal keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.\n\n(4) Dalam hal Korban Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak memiliki Orang Tua, wali, atau keluarga sedarah dalam garis lurus ke atas ataupun menyamping sampai derajat ketiga, pengaduan dilakukan oleh diri sendiri dan/atau pendamping."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      40,
+      113
+    ],
+    "gt_pasal": [
+      40,
+      41
+    ]
+  },
+  {
+    "id": "g04",
+    "question": "Bagaimana pertanggungjawaban pidana bagi pelaku tindak pidana yang pada saat melakukan perbuatannya menyandang disabilitas mental atau intelektual?",
+    "answer": "Pertanggungjawaban pidana bagi pelaku yang menyandang disabilitas mental atau intelektual bergantung pada kondisi disabilitasnya sebagai berikut:\n\n1. **Pengurangan Pidana atau Tindakan**: Setiap orang yang pada saat melakukan Tindak Pidana menyandang disabilitas mental dan/atau disabilitas intelektual dapat dikurangi pidananya dan/atau dikenai tindakan [Pasal 38].\n2. **Tidak Dapat Dijatuhi Pidana**: Jika pelaku pada saat melakukan Tindak Pidana menyandang disabilitas mental dalam keadaan kekambuhan akut yang disertai gambaran psikotik dan/atau disabilitas intelektual derajat sedang atau berat, maka pelaku tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan [Pasal 39].\n\nTerkait dengan tindakan berupa rehabilitasi bagi terdakwa yang menyandang disabilitas mental dan/atau disabilitas intelektual [Pasal 105 ayat (1) huruf b], rehabilitasi tersebut terdiri atas:\n*   Rehabilitasi medis [Pasal 105 ayat (2) huruf a];\n*   Rehabilitasi sosial [Pasal 105 ayat (2) huruf b]; dan\n*   Rehabilitasi psikososial [Pasal 105 ayat (2) huruf c].",
+    "contexts": [
+      "Pasal 39\n\nSetiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
+      "Pasal 38\n\nSetiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental dan/atau disabilitas intelektual dapat dikurangi pidananya dan/atau dikenai tindakan.",
+      "Pasal 42\nSetiap Orang yang melakukan Tindak Pidana tidak dipidana karena:\na. dipaksa oleh kekuatan yang tidak dapat ditahan; atau\nb. dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari.",
+      "Pasal 40\nPertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun.",
+      "Pasal 105\n(1) Tindakan rehabilitasi dikenakan kepada terdakwa yang:\n a. kecanduan alkohol, narkotika, psikotropika, dan zat adiktif lainnya; dan/atau\n b. menyandang disabilitas mental dan/atau disabilitas intelektual.\n\n(2) Rehabilitasi sebagaimana dimaksud pada ayat (1) terdiri atas:\n a. rehabilitasi medis;\n b. rehabilitasi sosial; dan\n c. rehabilitasi psikososial."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      38,
+      39,
+      105
+    ],
+    "gt_pasal": [
+      38
+    ]
+  },
+  {
+    "id": "g05",
+    "question": "Kalau saya disuruh preman sambil diancam buat nganter barang curian, saya tetap bisa dihukum nggak?",
+    "answer": "Berdasarkan pasal-pasal yang tersedia, Anda tidak dipidana jika:\n\n1. Melakukan perbuatan tersebut karena dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari [Pasal 42 huruf b].\n2. Terpaksa melakukan perbuatan yang dilarang karena dilakukan sebagai pembelaan terhadap ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain [Pasal 34].",
+    "contexts": [
+      "Pasal 42\nSetiap Orang yang melakukan Tindak Pidana tidak dipidana karena:\na. dipaksa oleh kekuatan yang tidak dapat ditahan; atau\nb. dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari.",
+      "Pasal 1\n(1) Tidak ada satu perbuatan pun yang dapat dikenai sanksi pidana dan/atau tindakan, kecuali atas kekuatan peraturan pidana dalam peraturan perundang-undangan yang telah ada sebelum perbuatan dilakukan.\n(2) Dalam menetapkan adanya Tindak Pidana dilarang digunakan analogi.",
+      "Pasal 34\n\nSetiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.",
+      "Pasal 43\nSetiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana.",
+      "Pasal 20\n\nSetiap Orang dipidana sebagai pelaku Tindak Pidana jika:\n\na. melakukan sendiri Tindak Pidana;\n\nb. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat dipertanggungjawabkan;\n\nc. turut serta melakukan Tindak Pidana; atau\n\nd. menggerakkan orang lain supaya melakukan Tindak Pidana dengan cara memberi atau menjanjikan sesuatu, menyalahgunakan kekuasaan atau martabat, melakukan Kekerasan, menggunakan Ancaman Kekerasan, melakukan penyesatan, atau dengan memberi kesempatan, sarana, atau keterangan."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      34,
+      42
+    ],
+    "gt_pasal": [
+      42
+    ]
+  },
+  {
+    "id": "g06",
+    "question": "Kalau cuma mencoba mencuri tapi belum berhasil karena keburu ketahuan, apakah tetap bisa dipidana?",
+    "answer": "Ya, perbuatan tersebut dapat dipidana sebagai percobaan melakukan Tindak Pidana.\n\nBerikut adalah penjelasannya berdasarkan ketentuan yang berlaku:\n\n1.  **Percobaan Tindak Pidana**: Percobaan terjadi jika niat pelaku sudah nyata melalui adanya permulaan pelaksanaan, namun pelaksanaannya tidak selesai, tidak mencapai hasil, atau tidak menimbulkan akibat yang dilarang, dan hal tersebut bukan semata-mata karena kehendak pelaku sendiri [Pasal 17 ayat (1)].\n2.  **Permulaan Pelaksanaan**: Perbuatan tersebut dianggap sebagai permulaan pelaksanaan jika perbuatan yang dilakukan memang diniatkan atau ditujukan untuk terjadinya Tindak Pidana [Pasal 17 ayat (2) huruf a] dan perbuatan tersebut langsung berpotensi menimbulkan Tindak Pidana yang dituju [Pasal 17 ayat (2) huruf b].\n3.  **Ancaman Pidana**: Pidana untuk percobaan melakukan Tindak Pidana paling banyak adalah 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan [Pasal 17 ayat (3)].",
+    "contexts": [
+      "Pasal 17\n\n(1) Percobaan melakukan Tindak Pidana terjadi jika niat pelaku telah nyata dari adanya permulaan pelaksanaan dari Tindak Pidana yang dituju, tetapi pelaksanaannya tidak selesai, tidak mencapai hasil, atau tidak menimbulkan akibat yang dilarang, bukan karena semata-mata atas kehendaknya sendiri.\n\n(2) Permulaan pelaksanaan sebagaimana dimaksud pada ayat (1) terjadi jika:\n\na. perbuatan yang dilakukan itu diniatkan atau ditujukan untuk terjadinya Tindak Pidana; dan\n\nb. perbuatan yang dilakukan langsung berpotensi menimbulkan Tindak Pidana yang dituju.\n\n(3) Pidana untuk percobaan melakukan Tindak Pidana paling banyak 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n\n(4) Percobaan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(5) Pidana tambahan untuk percobaan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "Pasal 309\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 308 dipidana.",
+      "Pasal 20\n\nSetiap Orang dipidana sebagai pelaku Tindak Pidana jika:\n\na. melakukan sendiri Tindak Pidana;\n\nb. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat dipertanggungjawabkan;\n\nc. turut serta melakukan Tindak Pidana; atau\n\nd. menggerakkan orang lain supaya melakukan Tindak Pidana dengan cara memberi atau menjanjikan sesuatu, menyalahgunakan kekuasaan atau martabat, melakukan Kekerasan, menggunakan Ancaman Kekerasan, melakukan penyesatan, atau dengan memberi kesempatan, sarana, atau keterangan.",
+      "Pasal 223\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 221 dan Pasal 222 dipidana.",
+      "Pasal 36\n\n(1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan.\n\n(2) Perbuatan yang dapat dipidana merupakan Tindak Pidana yang dilakukan dengan sengaja, sedangkan Tindak Pidana yang dilakukan karena kealpaan dapat dipidana jika secara tegas ditentukan dalam peraturan perundang-undangan."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      17
+    ],
+    "gt_pasal": [
+      17
+    ]
+  },
+  {
+    "id": "g07",
+    "question": "Teman saya merampok toko, dan saya cuma meminjamkan motor serta memberi tahu jam toko itu sepi. Apakah saya ikut dihukum, dan apakah hukumannya lebih ringan?",
+    "answer": "Anda dapat dipidana sebagai pembantu Tindak Pidana karena dengan sengaja memberikan sarana (meminjamkan motor) atau keterangan (memberi tahu jam toko sepi) untuk melakukan Tindak Pidana [Pasal 21 ayat (1) huruf a].\n\nMengenai ketentuan hukumannya:\n1. Pidana untuk pembantu Tindak Pidana paling banyak 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan [Pasal 21 ayat (3)].\n2. Jika Tindak Pidana yang dilakukan teman Anda diancam dengan pidana mati atau pidana penjara seumur hidup, maka Anda dipidana dengan pidana penjara paling lama 15 (lima belas) tahun [Pasal 21 ayat (4)].",
+    "contexts": [
+      "Pasal 21\n\n(1) Setiap Orang dipidana sebagai pembantu Tindak Pidana jika dengan sengaja:\n a. memberi kesempatan, sarana, atau keterangan untuk melakukan Tindak Pidana; atau\n b. memberi bantuan pada waktu Tindak Pidana dilakukan.\n\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk pembantuan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II.\n\n(3) Pidana untuk pembantuan melakukan Tindak Pidana paling banyak 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n\n(4) Pembantuan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(5) Pidana tambahan untuk pembantuan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "Pasal 38\n\nSetiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental dan/atau disabilitas intelektual dapat dikurangi pidananya dan/atau dikenai tindakan.",
+      "Pasal 249\n\nSetiap Orang yang Di Muka Umum dengan lisan atau tulisan menawarkan untuk memberi keterangan, kesempatan, atau sarana untuk melakukan Tindak Pidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "Pasal 216\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 210 atau Pasal 212 dipidana.",
+      "Pasal 20\n\nSetiap Orang dipidana sebagai pelaku Tindak Pidana jika:\n\na. melakukan sendiri Tindak Pidana;\n\nb. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat dipertanggungjawabkan;\n\nc. turut serta melakukan Tindak Pidana; atau\n\nd. menggerakkan orang lain supaya melakukan Tindak Pidana dengan cara memberi atau menjanjikan sesuatu, menyalahgunakan kekuasaan atau martabat, melakukan Kekerasan, menggunakan Ancaman Kekerasan, melakukan penyesatan, atau dengan memberi kesempatan, sarana, atau keterangan."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      21
+    ],
+    "gt_pasal": [
+      21
+    ]
+  },
+  {
+    "id": "g08",
+    "question": "Apakah korporasi dapat dimintai pertanggungjawaban pidana, dan siapa yang dianggap melakukan tindak pidana atas nama korporasi?",
+    "answer": "Korporasi dapat dimintai pertanggungjawaban atas tindak pidana [Pasal 49].\n\nPihak yang dianggap melakukan tindak pidana atas nama korporasi adalah:\n1. Pengurus yang mempunyai kedudukan fungsional dalam struktur organisasi Korporasi [Pasal 46].\n2. Orang yang berdasarkan hubungan kerja atau berdasarkan hubungan lain yang bertindak untuk dan atas nama Korporasi atau bertindak demi kepentingan Korporasi, dalam lingkup usaha atau kegiatan Korporasi tersebut, baik secara sendiri-sendiri maupun bersama-sama [Pasal 46].\n3. Pemberi perintah, pemegang kendali, atau pemilik manfaat Korporasi yang berada di luar struktur organisasi, tetapi dapat mengendalikan Korporasi [Pasal 47].",
+    "contexts": [
+      "Pasal 46\nTindak Pidana oleh Korporasi merupakan Tindak Pidana yang dilakukan oleh pengurus yang mempunyai kedudukan fungsional dalam struktur organisasi Korporasi atau orang yang berdasarkan hubungan kerja atau berdasarkan hubungan lain yang bertindak untuk dan atas nama Korporasi atau bertindak demi kepentingan Korporasi, dalam lingkup usaha atau kegiatan Korporasi tersebut, baik secara sendiri-sendiri maupun bersama-sama.",
+      "Pasal 49\nPertanggungjawaban atas Tindak Pidana oleh Korporasi sebagaimana dimaksud dalam Pasal 48 dikenakan terhadap Korporasi, pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi.",
+      "Pasal 47\nSelain ketentuan sebagaimana dimaksud dalam Pasal 46, Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi perintah, pemegang kendali, atau pemilik manfaat Korporasi yang berada di luar struktur organisasi, tetapi dapat mengendalikan Korporasi.",
+      "Pasal 50\nAlasan pembenar dan alasan pemaaf yang dapat diajukan oleh pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi dapat juga diajukan oleh Korporasi sepanjang alasan tersebut berhubungan langsung dengan Tindak Pidana yang didakwakan kepada Korporasi.",
+      "Pasal 48\nTindak Pidana oleh Korporasi sebagaimana dimaksud dalam Pasal 46 dan Pasal 47 dapat dipertanggungjawabkan, jika:\na. termasuk dalam lingkup usaha atau kegiatan sebagaimana ditentukan dalam anggaran dasar atau ketentuan lain yang berlaku bagi Korporasi;\nb. menguntungkan Korporasi secara melawan hukum;\n\nc. diterima sebagai kebijakan Korporasi;\nd. Korporasi tidak melakukan langkah-langkah yang diperlukan untuk melakukan pencegahan, mencegah dampak yang lebih besar dan memastikan kepatuhan terhadap ketentuan hukum yang berlaku guna menghindari terjadinya tindak pidana; dan/atau\ne. Korporasi membiarkan terjadinya tindak pidana."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      46,
+      47,
+      49
+    ],
+    "gt_pasal": [
+      45,
+      46
+    ]
+  },
+  {
+    "id": "g10",
+    "question": "Bisa nggak hukuman penjara diganti dengan kerja sosial, misalnya bersih-bersih fasilitas umum?",
+    "answer": "Bisa. Pidana kerja sosial dapat dijatuhkan dengan ketentuan sebagai berikut:\n\n1.  **Syarat Penjatuhan**: Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan tindak pidana dengan ancaman pidana penjara kurang dari 5 tahun, dan hakim menjatuhkan pidana penjara paling lama 6 bulan atau pidana denda paling banyak kategori II [Pasal 85 ayat (1)].\n2.  **Durasi Kerja Sosial**: Pidana kerja sosial dijatuhkan paling singkat 8 jam dan paling lama 240 jam [Pasal 85 ayat (4)].\n3.  **Ketentuan Pelaksanaan**:\n    *   Pelaksanaan dilakukan paling lama 8 jam dalam 1 hari [Pasal 85 ayat (5)].\n    *   Dapat diangsur dalam waktu paling lama 6 bulan dengan memperhatikan kegiatan mata pencaharian terpidana dan/atau kegiatan lain yang bermanfaat [Pasal 85 ayat (5)].\n    *   Pelaksanaan tidak boleh dikomersialkan [Pasal 85 ayat (3)].\n4.  **Sanksi Jika Tidak Melaksanakan**: Jika terpidana tidak melaksanakan seluruh atau sebagian pidana kerja sosial tanpa alasan yang sah, maka terpidana wajib:\n    *   Mengulangi seluruh atau sebagian pidana kerja sosial tersebut [Pasal 85 ayat (7) huruf a];\n    *   Menjalani seluruh atau sebagian pidana penjara yang diganti dengan pidana kerja sosial tersebut [Pasal 85 ayat (7) huruf b]; atau\n    *   Membayar seluruh atau sebagian pidana denda yang diganti dengan pidana kerja sosial atau menjalani pidana penjara sebagai pengganti pidana denda yang tidak dibayar [Pasal 85 ayat (7) huruf c].",
+    "contexts": [
+      "Pasal 82\n\n(1) Jika penyitaan dan pelelangan kekayaan atau pendapatan sebagaimana dimaksud dalam Pasal 81 ayat (3) tidak cukup atau tidak memungkinkan untuk dilaksanakan, pidana denda yang tidak dibayar tersebut diganti dengan pidana penjara, pidana pengawasan, atau pidana kerja sosial dengan ketentuan pidana denda tersebut tidak melebihi pidana denda kategori II.\n\n(2) Lama pidana pengganti sebagaimana dimaksud pada ayat (1) meliputi:\na. untuk pidana penjara pengganti, paling singkat 1 (satu) Bulan dan paling lama 1 (satu) tahun yang dapat diperberat paling lama 1 (satu) tahun 4 (empat) Bulan jika ada perbarengan;\nb. untuk pidana pengawasan pengganti, paling singkat 1 (satu) Bulan dan paling lama 1 (satu) tahun, berlaku syarat-syarat sebagaimana dimaksud dalam Pasal 76 ayat (2) dan ayat (3); atau\nc. untuk pidana kerja sosial pengganti paling singkat 8 (delapan) jam dan paling lama 240 (dua ratus empat puluh) jam.\n\n(3) Jika pada saat menjalani pidana pengganti sebagian pidana denda dibayar, lama pidana pengganti dikurangi menurut ukuran yang sepadan.\n\n(4) Perhitungan lama pidana pengganti sebagaimana dimaksud pada ayat (3) didasarkan pada ukuran untuk setiap pidana denda Rp50.000,00 (lima puluh ribu rupiah) atau kurang yang disepadankan dengan:\na. 1 (satu) jam pidana kerja sosial pengganti; atau\nb. 1 (satu) Hari pidana pengawasan atau pidana penjara pengganti.",
+      "Pasal 85\n\n(1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n\n(2) Dalam menjatuhkan pidana kerja sosial sebagaimana dimaksud pada ayat (1), hakim wajib mempertimbangkan:\na. pengakuan terdakwa terhadap Tindak Pidana yang dilakukan;\nb. kemampuan kerja terdakwa;\n\nc. persetujuan terdakwa sesudah dijelaskan mengenai tujuan dan segala hal yang berhubungan dengan pidana kerja sosial;\nd. riwayat sosial terdakwa;\ne. pelindungan keselamatan kerja terdakwa;\nf. agama, kepercayaan, dan keyakinan politik terdakwa; dan\ng. kemampuan terdakwa membayar pidana denda.\n\n(3) Pelaksanaan pidana kerja sosial tidak boleh dikomersialkan.\n(4) Pidana kerja sosial dijatuhkan paling singkat 8 (delapan) jam dan paling lama 240 (dua ratus empat puluh) jam.\n(5) Pidana kerja sosial dilaksanakan paling lama 8 (delapan) jam dalam 1 (satu) Hari dan dapat diangsur dalam waktu paling lama 6 (enam) Bulan dengan memperhatikan kegiatan terpidana dalam menjalankan mata pencahariannya dan/atau kegiatan lain yang bermanfaat.\n(6) Pelaksanaan pidana kerja sosial sebagaimana dimaksud pada ayat (5) dimuat dalam putusan pengadilan.\n(7) Putusan pengadilan sebagaimana dimaksud pada ayat (6) juga memuat perintah jika terpidana tanpa alasan yang sah tidak melaksanakan seluruh atau sebagian pidana kerja sosial, terpidana wajib:\n a. mengulangi seluruh atau sebagian pidana kerja sosial tersebut;\n b. menjalani seluruh atau sebagian pidana penjara yang diganti dengan pidana kerja sosial tersebut; atau\n c. membayar seluruh atau sebagian pidana denda yang diganti dengan pidana kerja sosial atau menjalani pidana penjara sebagai pengganti pidana denda yang tidak dibayar.\n(8) Pengawasan terhadap pelaksanaan pidana kerja sosial dilakukan oleh jaksa dan pembimbing kemasyarakatan.\n\n(9) Putusan pengadilan mengenai pidana kerja sosial juga harus memuat:\na. lama pidana penjara atau besarnya denda yang sesungguhnya dijatuhkan oleh hakim;\nb. lama pidana kerja sosial harus dijalani, dengan mencantumkan jumlah jam per Hari dan jangka waktu penyelesaian pidana kerja sosial; dan\nc. sanksi jika terpidana tidak menjalani pidana kerja sosial yang dijatuhkan.",
+      "Pasal 83\n\n(1) Jika penyitaan dan pelelangan kekayaan atau pendapatan sebagaimana dimaksud dalam Pasal 81 ayat (3) tidak dapat dilakukan, pidana denda di atas kategori II yang tidak dibayar diganti dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama sebagaimana diancamkan untuk Tindak Pidana yang bersangkutan.\n\n(2) Ketentuan sebagaimana dimaksud dalam Pasal 82 ayat (3) berlaku juga untuk ketentuan sebagaimana dimaksud pada ayat (1) sepanjang mengenai pidana penjara pengganti.",
+      "Pasal 61\n\n(1) Pidana penjara untuk waktu tertentu atau pidana denda yang dijatuhkan dikurangi seluruh atau sebagian masa penangkapan dan/atau penahanan yang telah dijalani terdakwa sebelum putusan pengadilan memperoleh kekuatan hukum tetap.\n\n(2) Pengurangan pidana denda sebagaimana dimaksud pada ayat (1) disepadankan dengan penghitungan pidana penjara pengganti denda.",
+      "Pasal 615\n\n(1) Pada saat Undang-Undang ini mulai berlaku, pidana kurungan dalam Undang-Undang lain di luar Undang-Undang ini dan Peraturan Daerah diganti menjadi pidana denda dengan ketentuan:\n\na. pidana kurungan kurang dari 6 (enam) Bulan diganti dengan pidana denda paling banyak kategori I; dan\n\nb. pidana kurungan 6 (enam) Bulan atau lebih diganti dengan pidana denda paling banyak kategori II.\n\n(2) Dalam hal pidana denda yang diancamkan secara alternatif dengan pidana kurungan sebagaimana dimaksud pada ayat (1) melebihi kategori II, tetap berlaku ketentuan dalam peraturan perundang-undangan tersebut."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      85
+    ],
+    "gt_pasal": [
+      85
+    ]
+  },
+  {
+    "id": "g11",
+    "question": "Berapa lama jangka waktu kedaluwarsa penuntutan untuk tindak pidana yang diancam pidana penjara di atas tiga tahun dan paling lama tujuh tahun?",
+    "answer": "Jangka waktu kedaluwarsa penuntutan untuk tindak pidana yang diancam dengan pidana penjara di atas 3 (tiga) tahun dan paling lama 7 (tujuh) tahun adalah 12 (dua belas) tahun [Pasal 136 ayat (1) huruf c].\n\nNamun, apabila tindak pidana tersebut dilakukan oleh Anak, tenggang waktu kedaluwarsa tersebut dikurangi menjadi 1/3 (satu per tiga) [Pasal 136 ayat (2)].",
+    "contexts": [
+      "Pasal 136\n(1) Kewenangan penuntutan dinyatakan gugur karena kedaluwarsa apabila:\na. setelah melampaui waktu 3 (tiga) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 1 (satu) tahun dan/atau hanya denda paling banyak kategori III;\nb. setelah melampaui waktu 6 (enam) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 1 (satu) tahun dan paling lama 3 (tiga) tahun;\nc. setelah melampaui waktu 12 (dua belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 3 (tiga) tahun dan paling lama 7 (tujuh) tahun;\nd. setelah melampaui waktu 18 (delapan belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 7 (tujuh) tahun dan paling lama 15 (lima belas) tahun; dan\n\ne. setelah melampaui waktu 20 (dua puluh) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati.\n\n(2) Dalam hal Tindak Pidana dilakukan oleh Anak, tenggang waktu gugurnya kewenangan untuk menuntut karena kedaluwarsa sebagaimana dimaksud pada ayat (1) dikurangi menjadi 1/3 (satu per tiga).",
+      "Pasal 449\n\n(1) Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang mengancam dengan:\n\na. Kekerasan secara terang terangan dengan tenaga bersama yang dilakukan terhadap orang atau Barang;\n\nb. suatu Tindak Pidana yang mengakibatkan bahaya bagi keamanan umum terhadap orang atau Barang;\n\nc. perkosaan atau dengan perbuatan cabul;\n\nd. suatu Tindak Pidana terhadap nyawa orang;\n\ne. penganiayaan berat; atau\n\nf. pembakaran.\n\n(2) Jika ancaman sebagaimana dimaksud pada ayat (1) dilakukan secara tertulis dan dengan syarat tertentu, dipidana dengan pidana penjara paling lama 3 (tiga) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV.",
+      "Pasal 68\n\n(1) Pidana penjara dijatuhkan untuk seumur hidup atau untuk waktu tertentu.\n\n(2) Pidana penjara untuk waktu tertentu dijatuhkan paling lama 15 (lima belas) tahun berturut turut atau paling singkat 1 (satu) Hari, kecuali ditentukan minimum khusus.\n\n(3) Dalam hal terdapat pilihan antara pidana mati dan pidana penjara seumur hidup atau terdapat pemberatan pidana atas Tindak Pidana yang dijatuhi pidana penjara 15 (lima belas) tahun, pidana penjara untuk waktu tertentu dapat dijatuhkan untuk waktu 20 (dua puluh) tahun berturut turut.\n\n(4) Pidana penjara untuk waktu tertentu tidak boleh dijatuhkan lebih dari 20 (dua puluh) tahun.",
+      "Pasal 282\n(1) Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III, Setiap Orang yang:\na. menyembunyikan orang yang melakukan Tindak Pidana atau orang yang dituntut atau dijatuhi pidana; atau\nb. memberikan pertolongan kepada orang yang melakukan Tindak Pidana untuk melarikan diri dari penyidikan, penuntutan, atau pelaksanaan putusan pidana oleh Pejabat yang berwenang.\n(2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) adalah Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda kategori IV.\n\n(3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku jika perbuatan tersebut dilakukan dengan maksud untuk menghindarkan dari penuntutan terhadap keluarga sedarah atau semenda dalam garis lurus derajat kedua atau dalam garis menyamping derajat ketiga, terhadap istri atau suami, atau terhadap mantan istri atau suaminya.",
+      "Pasal 75\n\nTerdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara paling lama 5 (lima) tahun dapat dijatuhi pidana pengawasan dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54 dan Pasal 70.\n\n(1) Pidana pengawasan sebagaimana dimaksud dalam Pasal 75 dijatuhkan paling lama sama dengan pidana penjara yang diancamkan yang tidak lebih dari 3 (tiga) tahun.\n\n(2) Dalam putusan pidana pengawasan ditetapkan syarat umum, berupa terpidana tidak akan melakukan Tindak Pidana lagi.\n\n(3) Selain syarat umum sebagaimana dimaksud pada ayat (2), dalam putusan juga dapat ditetapkan syarat khusus, berupa:\n\n a. terpidana dalam waktu tertentu yang lebih pendek dari masa pidana pengawasan harus mengganti seluruh atau sebagian kerugian yang timbul akibat Tindak Pidana yang dilakukan; dan/atau\n\n b. terpidana harus melakukan atau tidak melakukan sesuatu tanpa mengurangi kemerdekaan beragama, kemerdekaan menganut kepercayaan, dan/atau kemerdekaan berpolitik.\n\n(4) Dalam hal terpidana melanggar syarat umum sebagaimana dimaksud pada ayat (2), terpidana wajib menjalani pidana penjara yang lamanya tidak lebih dari ancaman pidana penjara bagi Tindak Pidana itu.\n\n(5) Dalam hal terpidana melanggar syarat khusus tanpa alasan yang sah, jaksa berdasarkan pertimbangan pembimbing kemasyarakatan mengusulkan kepada hakim agar terpidana menjalani pidana penjara atau memperpanjang masa pengawasan yang ditentukan oleh hakim yang lamanya tidak lebih dari pidana pengawasan yang dijatuhkan.\n\n(6) Jaksa dapat mengusulkan pengurangan masa pengawasan kepada hakim jika selama dalam pengawasan terpidana menunjukkankelakuan yang baik, berdasarkan pertimbangan pembimbing kemasyarakatan.\n\n(7) Ketentuan lebih lanjut tentang tata cara dan batas pengurangan dan perpanjangan masa pengawasan diatur dengan Peraturan Pemerintah."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      136
+    ],
+    "gt_pasal": [
+      136
+    ]
+  },
+  {
+    "id": "g12",
+    "question": "Kalau kejahatan yang menimpa saya termasuk delik aduan, berapa lama batas waktu buat melapor ke polisi?",
+    "answer": "Mohon maaf, berdasarkan pasal-pasal KUHP (UU No. 1 Tahun 2023) yang ditemukan, bukti belum cukup untuk menjawab pertanyaan ini secara meyakinkan.\n\nPasal yang ditemukan dan mungkin terkait (belum tentu menjawab pertanyaan):\n- Pasal 24: (1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan. (2) Tindak Pidana aduan harus ditentuk secara tegas...\n- Pasal 27: Dalam hal Korban Tindak Pidana aduan meninggal dunia, pengaduan dapat dilakukan oleh Orang Tua, anak, suami, atau istri Korban, kecuali...\n- Pasal 26: (1) Dalam hal Korban Tindak Pidana aduan berada di bawah pengampuan, yang berhak mengadu merupakan pengampunya, kecuali bagi Korban Tindak...\n- Pasal 440: Tindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada...\n- Pasal 25: (1) Dalam hal Korban Tindak Pidana aduan belum berumur 16 (enam belas) tahun, yang berhak mengadu merupakan Orang Tua atau walinya. (2)...\n\nUntuk jawaban yang lebih tepat, disarankan berkonsultasi dengan praktisi hukum.",
+    "contexts": [
+      "Pasal 24\n\n(1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan.\n\n(2) Tindak Pidana aduan harus ditentuk secara tegas dalam Undang-Undang.",
+      "Pasal 27\n\nDalam hal Korban Tindak Pidana aduan meninggal dunia, pengaduan dapat dilakukan oleh Orang Tua, anak, suami, atau istri Korban, kecuali jika Korban sebelumnya secara tegas tidak menghendaki adanya penuntut.",
+      "Pasal 26\n\n(1) Dalam hal Korban Tindak Pidana aduan berada di bawah pengampuan, yang berhak mengadu merupakan pengampunya, kecuali bagi Korban Tindak Pidana aduan yang berada dalam pengampuan karena boros.\n\n(2) Dalam hal pengampu sebagaimana dimaksud pada ayat (1) tidak ada atau pengampu itu sendiri yang harus diadukan, pengaduan dilakukan oleh suami atau istri Korban atau keluarga sedarah dalam garis lurus.\n\n(3) Dalam hal suami atau istri Korban atau keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.",
+      "Pasal 440\n\nTindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.",
+      "Pasal 25\n\n(1) Dalam hal Korban Tindak Pidana aduan belum berumur 16 (enam belas) tahun, yang berhak mengadu merupakan Orang Tua atau walinya.\n\n(2) Dalam hal Orang Tua atau wali sebagaimana dimaksud pada ayat (1) tidak ada atau Orang Tua atau wali itu sendiri yang harus diadukan, pengaduan dilakukan oleh keluarga sedarah dalam garis lurus.\n\n(3) Dalam hal keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.\n\n(4) Dalam hal Korban Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak memiliki Orang Tua, wali, atau keluarga sedarah dalam garis lurus ke atas ataupun menyamping sampai derajat ketiga, pengaduan dilakukan oleh diri sendiri dan/atau pendamping."
+    ],
+    "status": "abstain",
+    "cited_pasal": [],
+    "gt_pasal": [
+      29
+    ]
+  },
+  {
+    "id": "g13",
+    "question": "Kalau ngatain atau menghina presiden di depan umum, masih bisa dipidana nggak di KUHP yang baru?",
+    "answer": "Ya, tindakan menyerang kehormatan atau harkat dan martabat Presiden di muka umum dapat dipidana dengan ketentuan sebagai berikut:\n\n1. **Penyerangan di Muka Umum**: Setiap orang yang menyerang kehormatan atau harkat dan martabat Presiden di muka umum dipidana dengan pidana penjara paling lama 3 tahun atau pidana denda paling banyak kategori IV [Pasal 218 ayat (1)].\n2. **Pengecualian**: Perbuatan tersebut tidak dianggap sebagai penyerangan kehormatan atau harkat dan martabat jika dilakukan untuk kepentingan umum atau pembelaan diri [Pasal 218 ayat (2)].\n3. **Penyebarluasan melalui Media**: Jika penyerangan dilakukan dengan menyiarkan, mempertunjukkan, menempelkan tulisan atau gambar, memperdengarkan rekaman, atau menyebarluaskan melalui sarana teknologi informasi agar isinya diketahui atau lebih diketahui umum, dipidana dengan pidana penjara paling lama 4 tahun atau pidana denda paling banyak kategori IV [Pasal 219].\n4. **Ketentuan Lain**: Setiap orang yang menyerang Presiden yang tidak termasuk dalam ketentuan pidana yang lebih berat, dipidana dengan pidana penjara paling lama 5 tahun [Pasal 217].",
+    "contexts": [
+      "Pasal 218\n\n(1) Setiap Orang yang Di Muka Umum menyerang kehormatan atau harkat dan martabat diri Presiden dan/atau Wakil Presiden, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.\n\n(2) Tidak merupakan penyerangan kehormatan atau harkat dan martabat sebagaimana dimaksud pada ayat (1), jika perbuatan dilakukan untuk kepentingan umum atau pembelaan diri.",
+      "Pasal 226\nSetiap Orang yang Di Muka Umum menyerang kehormatan atau harkat dan martabat diri kepala negara sahabat yang sedang menjalankan tugas kenegaraan di Negara Kesatuan Republik Indonesia, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "Pasal 219\n\nSetiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum, memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi penyerangan kehormatan atau harkat dan martabat terhadap Presiden dan/atau Wakil Presiden dengan maksud agar isinya diketahui atau lebih diketahui umum, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 227\nSetiap Orang yang Di Muka Umum menyerang kehormatan atau harkat dan martabat diri wakil dari negara sahabat yang bertugas di Negara Kesatuan Republik Indonesia, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "Pasal 217\n\nSetiap Orang yang menyerang diri Presiden dan/atau Wakil Presiden yang tidak termasuk dalam ketentuan pidana yang lebih berat, dipidana dengan pidana penjara paling lama 5 (lima) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      217,
+      218,
+      219
+    ],
+    "gt_pasal": [
+      218
+    ]
+  },
+  {
+    "id": "g14",
+    "question": "Apa ancaman pidana bagi orang yang di muka umum menyatakan kebencian atau permusuhan terhadap suatu kelompok penduduk berdasarkan ras atau etnis?",
+    "answer": "Setiap orang yang di muka umum menyatakan perasaan permusuhan, kebencian, atau penghinaan terhadap satu atau beberapa golongan atau kelompok penduduk Indonesia berdasarkan ras, kebangsaan, etnis, warna kulit, jenis kelamin, disabilitas mental, atau disabilitas fisik, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV [Pasal 242].\n\nApabila pernyataan perasaan permusuhan tersebut dilakukan dengan cara menyiarkan, mempertunjukkan, menempelkan tulisan atau gambar sehingga terlihat oleh umum, memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi pernyataan perasaan permusuhan dengan maksud agar isinya diketahui atau lebih diketahui oleh umum, terhadap satu atau beberapa golongan atau kelompok penduduk Indonesia berdasarkan ras, kebangsaan, etnis, warna kulit, agama, kepercayaan, jenis kelamin, disabilitas mental, atau disabilitas fisik yang berakibat timbulnya Kekerasan terhadap orang atau Barang, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV [Pasal 243 ayat (1)].",
+    "contexts": [
+      "Pasal 242\nSetiap Orang yang Di Muka Umum menyatakan perasaan permusuhan, kebencian, atau penghinaan terhadap satu atau beberapa golongan atau kelompok penduduk Indonesia berdasarkan ras, kebangsaan, etnis, warna kulit, jenis kelamin, disabilitas mental, atau disabilitas fisik, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 300\n\nSetiap Orang Di Muka Umum yang:\n\na. melakukan perbuatan yang bersifat permusuhan;\nb. menyatakan kebencian atau permusuhan; atau\nc. menghasut untuk melakukan permusuhan, Kekerasan, atau diskriminasi,\n\nterhadap agama, kepercayaan orang lain, golongan, atau kelompok atas dasar agama atau kepercayaan di Indonesia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 243\n(1) Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum atau memperdengarkan rekaman sehingga terdengar oleh umum atau menyebarluaskan dengan sarana teknologi informasi, yang berisi pernyataan perasaan permusuhan dengan maksud agar isinya diketahui atau lebih diketahui oleh umum, terhadap satu atau beberapa golongan atau kelompok penduduk Indonesia berdasarkan ras, kebangsaan, etnis, warna kulit, agama, kepercayaan, jenis kelamin, disabilitas mental, atau disabilitas fisik yang berakibat timbulnya Kekerasan terhadap orang atau Barang, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.\n\n(2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1) melakukan Tindak Pidana tersebut dalam menjalankan profesinya dan pada waktu itu belum lewat 2 (dua) tahun sejak adanya putusan pemidanaan yang telah memperoleh kekuatan hukum tetap karena melakukan Tindak Pidana yang sama, pelaku dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.",
+      "Pasal 249\n\nSetiap Orang yang Di Muka Umum dengan lisan atau tulisan menawarkan untuk memberi keterangan, kesempatan, atau sarana untuk melakukan Tindak Pidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "Pasal 304\n\nSetiap Orang yang Di Muka Umum melakukan penghinaan terhadap orang yang sedang menjalankan atau memimpin penyelenggaraan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      242,
+      243
+    ],
+    "gt_pasal": [
+      242
+    ]
+  },
+  {
+    "id": "g15",
+    "question": "Mau demo tapi belum kasih tahu polisi, bisa kena pidana nggak kalau sampai bikin macet dan ricuh?",
+    "answer": "Bisa. Berdasarkan pasal-pasal yang tersedia, tindakan tersebut dapat dikenakan pidana sebagai berikut:\n\n1. **Demonstrasi tanpa pemberitahuan**: Setiap orang yang mengadakan unjuk rasa atau demonstrasi di jalan atau tempat umum tanpa pemberitahuan terlebih dahulu kepada pihak yang berwenang, yang mengakibatkan terganggunya kepentingan umum atau menimbulkan keonaran/huru-hara dalam masyarakat, dapat dipidana dengan penjara paling lama 6 bulan atau denda paling banyak kategori II [Pasal 256].\n2. **Merintangi kebebasan bergerak**: Tindakan melawan hukum yang merintangi kebebasan bergerak orang lain di jalan umum dapat dipidana dengan denda paling banyak kategori II [Pasal 317].\n3. **Mengabaikan perintah pejabat**: Jika dalam kegiatan tersebut terdapat perintah atau petunjuk dari Pejabat yang berwenang untuk mencegah kemacetan lalu lintas umum namun diabaikan, dapat dipidana dengan denda paling banyak kategori II [Pasal 351].",
+    "contexts": [
+      "Pasal 256\n\nSetiap Orang yang tanpa pemberitahuan terlebih dahulu kepada yang berwenang mengadakan pawai, unjuk rasa, atau demonstrasi di jalan umum atau tempat umum yang mengakibatkan terganggunya kepentingan umum, menimbulkan keonaran, atau huru-hara dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 266\nSetiap Orang yang membuat kekacauan sehingga mengganggu rapat umum yang sah, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 274\n\n(1) Setiap Orang yang tanpa izin mengadakan pesta atau keramaian untuk umum di jalan umum atau di tempat umum, dipidana dengan pidana denda paling banyak kategori II.\n\n(2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan terganggunya kepentingan umum, menimbulkan keonaran, atau huru-hara dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 317\n\nSetiap Orang yang secara melawan hukum merintangi kebebasan bergerak orang lain di jalan umum, atau mengikuti orang lain secara mengganggu, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 351\n\nSetiap Orang yang mengabaikan perintah atau petunjuk Pejabat yang berwenang yang diberikan untuk mencegah terjadinya kecelakaan dan menghindarkan kemacetan lalu lintas umum sewaktu ada pesta, pawai, atau keramaian semacam itu, dipidana dengan pidana denda paling banyak kategori II."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      256,
+      317,
+      351
+    ],
+    "gt_pasal": [
+      256
+    ]
+  },
+  {
+    "id": "g16",
+    "question": "Ada kenalan saya yang menyebarkan kabar bohong di grup WhatsApp soal penculikan anak, sampai warga ribut dan hampir main hakim sendiri. Dia bisa dipidana apa?",
+    "answer": "Berdasarkan pasal-pasal yang tersedia, orang tersebut dapat dikenakan sanksi pidana sebagai berikut:\n\n1. **Menyebarkan berita bohong yang diketahui bohong:** Jika ia menyiarkan atau menyebarluaskan berita yang ia ketahui bohong dan mengakibatkan kerusuhan dalam masyarakat, ia dapat dipidana penjara paling lama 6 tahun atau denda paling banyak kategori V [Pasal 263 ayat (1)].\n2. **Menyebarkan berita yang patut diduga bohong:** Jika ia menyiarkan atau menyebarluaskan berita yang patut diduga bohong dan dapat mengakibatkan kerusuhan dalam masyarakat, ia dapat dipidana penjara paling lama 4 tahun atau denda paling banyak kategori IV [Pasal 263 ayat (2)].\n3. **Menyebarkan berita tidak pasti atau berlebih-lebihan:** Jika ia menyiarkan berita yang tidak pasti, berlebih-lebihan, atau tidak lengkap yang ia ketahui atau patut diduga dapat mengakibatkan kerusuhan di masyarakat, ia dapat dipidana penjara paling lama 2 tahun atau denda paling banyak kategori III [Pasal 264].",
+    "contexts": [
+      "Pasal 263\n(1) Setiap Orang yang menyiarkan atau menyebarluaskan berita atau pemberitahuan padahal diketahuinya bahwa berita atau pemberitahuan tersebut bohong yang mengakibatkan kerusuhan dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.\n\n(2) Setiap Orang yang menyiarkan atau menyebarluaskan berita atau pemberitahuan padahal patut diduga bahwa berita atau pemberitahuan tersebut adalah bohong yang dapat mengakibatkan kerusuhan dalam masyarakat, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 264\nSetiap Orang yang menyiarkan berita yang tidak pasti, berlebih-lebihan, atau yang tidak lengkap sedangkan diketahuinya atau patut diduga, bahwa berita demikian dapat mengakibatkan kerusuhan di masyarakat, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "Pasal 266\nSetiap Orang yang membuat kekacauan sehingga mengganggu rapat umum yang sah, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 274\n\n(1) Setiap Orang yang tanpa izin mengadakan pesta atau keramaian untuk umum di jalan umum atau di tempat umum, dipidana dengan pidana denda paling banyak kategori II.\n\n(2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan terganggunya kepentingan umum, menimbulkan keonaran, atau huru-hara dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 506\n\nSetiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, menyiarkan kabar bohong yang mengakibatkan naik atau turunnya harga Barang dagangan, dana, transaksi keuangan, atau Surat berharga dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      263,
+      264
+    ],
+    "gt_pasal": [
+      263
+    ]
+  },
+  {
+    "id": "g17",
+    "question": "Merekam atau menyadap percakapan orang lain tanpa izin lewat telepon atau chat itu bisa dipidana nggak?",
+    "answer": "Ya, tindakan merekam atau menyadap percakapan melalui telepon atau chat dapat dipidana. Berdasarkan pasal-pasal yang tersedia, berikut adalah penjelasannya:\n\n1.  **Perekaman dan Penyadapan:** Setiap orang yang secara melawan hukum mendengarkan, merekam, membelokkan, mengubah, menghambat, dan/atau mencatat transmisi Informasi Elektronik dan/atau Dokumen Elektronik yang tidak bersifat publik, baik menggunakan jaringan kabel komunikasi maupun jaringan nirkabel, dipidana dengan pidana penjara paling lama 10 tahun atau denda paling banyak kategori VI [Pasal 258 ayat (1)].\n2.  **Penyebarluasan Hasil:** Setiap orang yang menyiarkan atau menyebarluaskan hasil pembicaraan atau perekaman tersebut dipidana dengan pidana penjara paling lama 10 tahun atau denda paling banyak kategori VI [Pasal 258 ayat (2)].\n3.  **Akses Sistem Elektronik:**\n    *   Mengakses komputer dan/atau sistem elektronik milik orang lain secara melawan hukum dapat dipidana dengan pidana penjara paling lama 6 tahun atau denda paling banyak kategori V [Pasal 332 ayat (1)].\n    *   Jika akses tersebut dilakukan dengan tujuan untuk memperoleh Informasi Elektronik dan/atau dokumen elektronik, dapat dipidana dengan pidana penjara paling lama 7 tahun atau denda paling banyak kategori V [Pasal 332 ayat (2)].\n    *   Jika akses dilakukan dengan cara melanggar, menerobos, melampaui, atau menjebol sistem pengamanan, dapat dipidana dengan pidana penjara paling lama 8 tahun atau denda paling banyak kategori VI [Pasal 332 ayat (3)].",
+    "contexts": [
+      "Pasal 258\n\n(1) Setiap Orang yang secara melawan hukum mendengarkan, merekam, membelokkan, mengubah, menghambat, dan/atau mencatat transmisi Informasi Elektronik dan/atau Dokumen Elektronik yang tidak bersifat publik, baik menggunakan jaringan kabel komunikasi maupun jaringan nirkabel, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI.\n\n(2) Setiap Orang yang menyiarkan atau menyebarluaskan hasil pembicaraan atau perekaman sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI.\n\n(3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi Setiap Orang yang melaksanakan ketentuan peraturan perundang-undangan atau melaksanakan perintah jabatan sebagaimana dimaksud dalam Pasal 31 dan Pasal 32.",
+      "Pasal 335\n\nSetiap Orang yang tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik dengan cara apa pun, dengan maksud memperoleh, mengubah, merusak, atau menghilangkan informasi milik pemerintah yang karena statusnya harus dirahasiakan atau dilindungi, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun atau pidana denda paling banyak kategori VII.",
+      "Pasal 360\nSetiap Orang yang secara melawan hukum merobek, membuat tidak dapat dibaca, atau merusak maklumat yang diumumkan atas nama Pejabat yang berwenang atau berdasarkan ketentuan peraturan perundang-undangan dengan maksud untuk mencegah atau menyulitkan orang mengetahui isi maklumat tersebut, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 332\n\n(1) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik milik Orang lain dengan cara apa pun, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.\n\n(2) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik dengan cara apa pun dengan tujuan untuk memperoleh Informasi Elektronik dan/atau dokumen elektronik, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V.\n\n(3) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik dengan cara apa pun dengan melanggar, menerobos, melampaui, atau menjebol sistem pengamanan, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori VI.",
+      "Pasal 486\nSetiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana, dipidana karena penggelapan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      258,
+      332
+    ],
+    "gt_pasal": [
+      258
+    ]
+  },
+  {
+    "id": "g18",
+    "question": "Pakai ijazah palsu buat melamar kerja, hukumannya apa?",
+    "answer": "Tindakan menggunakan ijazah palsu (surat yang isinya tidak benar atau yang dipalsu) seolah-olah benar atau tidak dipalsu, jika penggunaan tersebut dapat menimbulkan kerugian, dipidana dengan:\n\n*   Pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI [Pasal 391 ayat (2)].\n\nKetentuan ini berlaku bagi surat yang dibuat secara tidak benar atau dipalsukan yang diperuntukkan sebagai bukti dari suatu hal [Pasal 391 ayat (1)].",
+    "contexts": [
+      "Pasal 391\n(1) Setiap Orang yang membuat secara tidak benar atau memalsu Surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana karena pemalsuan Surat, dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI.\n\n(2) Setiap Orang yang menggunakan Surat yang isinya tidak benar atau yang dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian dipidana dengan pidana yang sama dengan ayat (1).",
+      "Pasal 392\n\n(1) Dipidana dengan pidana penjara paling lama 8 (delapan) tahun, Setiap Orang yang melakukan pemalsuan Surat terhadap:\na. akta autentik;\nb. Surat utang atau sertifikat utang dari suatu negara atau bagiannya atau dari suatu lembaga umum;\nc. saham, Surat utang, sertifikat saham, sertifikat utang dari suatu perkumpulan, yayasan, perseroan atau persekutuan;\nd. talon, tanda bukti dividen atau tanda bukti bunga salah satu Surat sebagaimana dimaksud dalam huruf b dan huruf c atau tanda bukti yang dikeluarkan sebagai pengganti Surat tersebut;\ne. Surat kredit atau Surat dagang yang diperuntukkan guna diedarkan;\nf. Surat keterangan mengenai hak atas tanah; atau\ng. Surat berharga lainnya yang ditentukan dalam peraturan perundang-undangan.\n\n(2) Setiap Orang yang menggunakan Surat sebagaimana dimaksud pada ayat (1) yang isinya tidak benar atau dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana dengan pidana yang sama sebagaimana dimaksud pada ayat (1).",
+      "Pasal 374\n\nSetiap Orang yang memalsu mata uang atau uang kertas yang dikeluarkan oleh negara, dengan maksud untuk mengedarkan atau meminta mengedarkan sebagai uang asli dan tidak dipalsu, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VII.",
+      "Pasal 394\nSetiap Orang yang meminta untuk dimasukkan keterangan palsu ke dalam suatu akta autentik mengenai suatu hal yang kebenarannya seharusnya dinyatakan oleh akta tersebut, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah keterangan tersebut sesuai dengan yang sebenarnya, jika penggunaan tersebut dapat menimbulkan kerugian, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI.",
+      "Pasal 287\n\nSetiap Orang yang tidak memenuhi perintah Pejabat yang berwenang dalam proses peradilan untuk menyerahkan Surat yang dianggap palsu atau dipalsukan atau yang harus dipakai untuk dibandingkan dengan Surat lain yang diduga palsu atau dipalsukan atau yang kebenarannya disangkal atau tidak diakui, dipidana dengan:\n\na. pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II, bagi perkara pidana; atau\n\nb. pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, bagi perkara lain."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      391
+    ],
+    "gt_pasal": [
+      272
+    ]
+  },
+  {
+    "id": "g19",
+    "question": "Tetangga saya membakar sampah di pekarangan sampai apinya merambat dan membakar beberapa rumah di sekitar. Itu bisa dipidana apa?",
+    "answer": "Berdasarkan pasal-pasal yang tersedia, tindakan tersebut dapat dikategorikan sebagai berikut:\n\n1. **Karena Kealpaan (Kelalaian):** Jika kebakaran tersebut terjadi karena kealpaan dan mengakibatkan bahaya umum bagi barang (rumah-rumah di sekitar), pelaku dapat dipidana dengan pidana penjara paling lama 5 tahun atau pidana denda paling banyak kategori V [Pasal 311].\n2. **Membakar Benda Milik Sendiri:** Jika pelaku membakar benda miliknya sendiri (sampah) tanpa izin Pejabat yang berwenang dan mengakibatkan bahaya umum, pelaku dapat dipidana dengan pidana denda paling banyak kategori II [Pasal 314].",
+    "contexts": [
+      "Pasal 314\n\nSetiap Orang yang tanpa izin Pejabat yang berwenang membakar benda milik sendiri yang dapat mengakibatkan bahaya umum, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 311\n\nSetiap Orang yang karena kealpaannya mengakibatkan terjadinya kebakaran, ledakan, atau banjir yang mengakibatkan bahaya umum bagi Barang, bahaya bagi nyawa orang lain, atau mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 331\n\nSetiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 312\n\nSetiap Orang yang pada waktu terjadi kebakaran atau akan terjadi kebakaran, menyembunyikan atau membuat tidak dapat dipakai perkakas atau alat pemadam kebakaran atau dengan cara apa pun merintangi atau menghalangi pekerjaan memadamkan kebakaran, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 459\n\nSetiap Orang yang dengan rencana terlebih dahulu merampas nyawa orang lain, dipidana karena pembunuhan berencana, dengan pidana mati atau pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      311,
+      314
+    ],
+    "gt_pasal": [
+      308
+    ]
+  },
+  {
+    "id": "g20",
+    "question": "Apa ancaman pidana bagi orang yang mengakses komputer atau sistem elektronik milik orang lain tanpa hak, misalnya meretas akun?",
+    "answer": "Ancaman pidana bagi orang yang mengakses komputer atau sistem elektronik milik orang lain tanpa hak bergantung pada tujuan dan cara akses tersebut dilakukan:\n\n1.  **Akses Tanpa Hak Secara Umum**: Dipidana dengan pidana penjara paling lama 6 tahun atau pidana denda paling banyak kategori V [Pasal 332 ayat (1)].\n2.  **Akses untuk Memperoleh Informasi atau Dokumen**: Jika dilakukan dengan tujuan untuk memperoleh Informasi Elektronik dan/atau dokumen elektronik, dipidana dengan pidana penjara paling lama 7 tahun atau pidana denda paling banyak kategori V [Pasal 332 ayat (2)].\n3.  **Akses dengan Menjebol Sistem Pengamanan**: Jika dilakukan dengan cara melanggar, menerobos, melampaui, atau menjebol sistem pengamanan, dipidana dengan pidana penjara paling lama 8 tahun atau pidana denda paling banyak kategori VI [Pasal 332 ayat (3)].\n4.  **Akses Informasi Pemerintah yang Dirahasiakan**: Jika bertujuan memperoleh, mengubah, merusak, atau menghilangkan informasi milik pemerintah yang karena statusnya harus dirahasiakan atau dilindungi, dipidana dengan pidana penjara paling lama 12 tahun atau pidana denda paling banyak kategori VII [Pasal 335].\n5.  **Akses Terkait Pertahanan Nasional atau Sistem yang Dilindungi Negara**: Untuk berbagai tindakan tanpa hak terkait informasi pertahanan nasional, sistem yang dilindungi negara, atau sistem milik pemerintah, dipidana dengan pidana penjara paling lama 7 tahun atau pidana denda paling banyak kategori VI [Pasal 333].\n6.  **Akses Terkait Keuangan atau Perbankan**: Jika dilakukan dengan maksud memperoleh keuntungan atau informasi keuangan dari bank sentral, lembaga perbankan, lembaga keuangan, penerbit kartu kredit, atau kartu pembayaran, dipidana dengan pidana penjara paling lama 10 tahun atau pidana denda paling banyak kategori VI [Pasal 334].",
+    "contexts": [
+      "Pasal 332\n\n(1) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik milik Orang lain dengan cara apa pun, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.\n\n(2) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik dengan cara apa pun dengan tujuan untuk memperoleh Informasi Elektronik dan/atau dokumen elektronik, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V.\n\n(3) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik dengan cara apa pun dengan melanggar, menerobos, melampaui, atau menjebol sistem pengamanan, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori VI.",
+      "Pasal 335\n\nSetiap Orang yang tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik dengan cara apa pun, dengan maksud memperoleh, mengubah, merusak, atau menghilangkan informasi milik pemerintah yang karena statusnya harus dirahasiakan atau dilindungi, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun atau pidana denda paling banyak kategori VII.",
+      "Pasal 333\nDipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang:\n\na. tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik dengan cara apa pun, dengan maksud memperoleh, mengubah, merusak, atau menghilangkan informasi pertahanan nasional atau hubungan internasional yang dapat menyebabkan gangguan atau bahaya terhadap negara atau hubungan dengan subjek hukum internasional;\n\nb. tanpa hak melakukan tindakan yang menyebabkan transmisi dari program, informasi, kode atau perintah Komputer atau sistem elektronik yang dilindungi negara menjadi rusak;\n\nc. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik, baik dari dalam maupun luar negeri untuk memperoleh informasi dari Komputer atau sistem elektronik yang dilindungi oleh negara;\n\nd. tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik milik pemerintah;\n\ne. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik yang dilindungi oleh negara, yang mengakibatkan Komputer atau sistem elektronik tersebut menjadi rusak;\n\nf. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik yang dilindungi oleh masyarakat, yang mengakibatkan Komputer atau sistem elektronik tersebut menjadi rusak;\n\ng. memengaruhi atau mengakibatkan terganggunya Komputer atau sistem elektronik yang digunakan oleh pemerintah;\nh. menyebarkan, memperdagangkan, atau memanfaatkan Kode Akses atau informasi yang serupa dengan hal tersebut, yang dapat digunakan menerobos Komputer atau sistem elektronik dengan tujuan menyalahgunakan Komputer atau sistem elektronik yang digunakan atau dilindungi oleh pemerintah; atau\ni. melakukan perbuatan dalam rangka hubungan internasional dengan maksud merusak Komputer atau sistem elektronik lainnya yang dilindungi negara dan berada di wilayah yurisdiksi Indonesia dan ditujukan kepada siapa pun.",
+      "Pasal 334\n\nDipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang:\n\na. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik dengan maksud memperoleh keuntungan atau memperoleh informasi keuangan dari bank sentral, lembaga perbankan atau lembaga keuangan, penerbit kartu kredit, atau kartu pembayaran atau yang mengandung data laporan nasabahnya;\nb. tanpa hak menggunakan data atau mengakses dengan cara apa pun kartu kredit atau kartu pembayaran milik orang lain dalam transaksi elektronik untuk memperoleh keuntungan;\nc. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan yang dilindungi, dengan maksud menyalahgunakan, atau untuk mendapatkan keuntungan daripadanya; atau\nd. menyebarkan, memperdagangkan, atau memanfaatkan Kode Akses atau informasi yang serupa dengan hal tersebut yang dapat digunakan menerobos Komputer atau sistem elektronik dengan maksud menyalahgunakan yang akibatnya dapat memengaruhi sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan, serta perniagaan di dalam dan luar negeri.",
+      "Pasal 360\nSetiap Orang yang secara melawan hukum merobek, membuat tidak dapat dibaca, atau merusak maklumat yang diumumkan atas nama Pejabat yang berwenang atau berdasarkan ketentuan peraturan perundang-undangan dengan maksud untuk mencegah atau menyulitkan orang mengetahui isi maklumat tersebut, dipidana dengan pidana denda paling banyak kategori II."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      332,
+      333,
+      334,
+      335
+    ],
+    "gt_pasal": [
+      332
+    ]
+  },
+  {
+    "id": "g21",
+    "question": "Menyiksa kucing atau anjing peliharaan sampai mati bisa dipenjara nggak?",
+    "answer": "Ya, tindakan menyiksa hewan dapat dikenakan pidana penjara.\n\nBerdasarkan ketentuan hukum:\n1. Seseorang yang menyakiti atau melukai hewan atau merugikan kesehatannya dengan melampaui batas atau tanpa tujuan yang patut dapat dipidana karena melakukan penganiayaan hewan [Pasal 337 ayat (1) huruf a].\n2. Jika penganiayaan tersebut mengakibatkan hewan mati, pelaku dapat dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan atau pidana denda paling banyak kategori III [Pasal 337 ayat (2)].\n3. Dalam hal hewan tersebut adalah milik pelaku, hewan tersebut dapat dirampas dan ditempatkan ke tempat yang layak bagi hewan [Pasal 337 ayat (3)].",
+    "contexts": [
+      "Pasal 337\n\n(1) Dipidana karena melakukan penganiayaan hewan dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, Setiap Orang yang:\n\na. menyakiti atau melukai hewan atau merugikan kesehatannya dengan melampaui batas atau tanpa tujuan yang patut; atau\nb. melakukan hubungan seksual dengan hewan.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan hewan sakit lebih dari 1 (satu) minggu, cacat, Luka Berat, atau mati, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III.\n\n(3) Dalam hal hewan sebagaimana dimaksud pada ayat (1) milik pelaku Tindak Pidana, hewan tersebut dapat dirampas dan ditempatkan ke tempat yang layak bagi hewan.",
+      "Pasal 370\nSetiap Orang yang dalam pengangkutan Ternak diwajibkan memakai Surat jalan dengan memakai Surat jalan yang diberikan untuk Ternak lain, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 336\n\nDipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang:\n\na. mengusik hewan sehingga membahayakan orang;\nb. mengusik hewan yang sedang ditunggangi atau hewan yang sedang menarik kereta, gerobak, atau yang dibebani Barang;\nc. tidak mencegah hewan yang ada dalam penjagaannya yang menyerang orang atau hewan;\nd. tidak menjaga secara patut hewan buas yang ada dalam penjagaannya; atau\ne. memelihara hewan buas yang berbahaya tidak melaporkan kepada Pejabat yang berwenang.",
+      "Pasal 344\n\nSetiap Orang yang menjual, menawarkan, menyerahkan, mendistribusikan, atau mempunyai persediaan untuk dijual atau didistribusikan makanan atau minuman yang palsu atau yang busuk, atau air susu hewan yang sakit atau yang dapat merugikan kesehatan, atau daging hewan yang dipotong karena sakit atau mati bukan karena disembelih, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 461\n\nSetiap Orang yang merampas nyawa orang lain atas permintaan orang itu sendiri yang jelas dinyatakan dengan kesungguhan hati, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      337
+    ],
+    "gt_pasal": [
+      337
+    ]
+  },
+  {
+    "id": "g22",
+    "question": "Apa sanksi bagi orang yang memberikan keterangan palsu di atas sumpah di persidangan?",
+    "answer": "Sanksi bagi orang yang memberikan keterangan palsu di atas sumpah dalam pemeriksaan perkara dalam proses peradilan adalah:\n\n*   Pidana penjara paling lama 7 (tujuh) tahun [Pasal 291 ayat (1)].\n*   Jika perbuatan tersebut merugikan tersangka, terdakwa, atau pihak lawan, pidananya dapat ditambah 1/3 (satu per tiga) [Pasal 291 ayat (2)].\n\nSelain itu, berdasarkan ketentuan mengenai pemberian keterangan palsu di atas sumpah, pelaku juga dapat dijatuhi:\n\n*   Pidana penjara paling lama 7 (tujuh) tahun [Pasal 373 ayat (1)].\n*   Pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d [Pasal 373 ayat (3)].",
+    "contexts": [
+      "Pasal 291\n\n(1) Setiap Orang yang berdasarkan ketentuan peraturan perundang-undangan harus memberikan keterangan di atas sumpah atau keterangan tersebut menimbulkan akibat hukum, memberikan keterangan palsu di atas sumpah, baik dengan lisan maupun tulisan, yang dilakukan sendiri atau oleh kuasanya yang khusus ditunjuk untuk itu yang diberikan dalam pemeriksaan perkara dalam proses peradilan, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) merugikan tersangka, terdakwa, atau pihak lawan, pidananya dapat ditambah 1/3 (satu per tiga).",
+      "Pasal 373\n\n(1) Setiap Orang yang berdasarkan ketentuan peraturan perundang-undangan harus memberikan keterangan di atas sumpah atau keterangan tersebut menimbulkan akibat hukum, memberikan keterangan palsu di atas sumpah, baik dengan lisan maupun tulisan, yang dilakukan sendiri atau oleh kuasanya yang khusus ditunjuk untuk itu, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n\n(2) Disamakan dengan sumpah sebagaimana dimaksud pada ayat (1) adalah janji atau pernyataan yang menguatkan yang diharuskan berdasarkan ketentuan peraturan perundang-undangan atau yang menjadi pengganti sumpah.\n\n(3) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.",
+      "Pasal 309\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 308 dipidana.",
+      "Pasal 394\nSetiap Orang yang meminta untuk dimasukkan keterangan palsu ke dalam suatu akta autentik mengenai suatu hal yang kebenarannya seharusnya dinyatakan oleh akta tersebut, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah keterangan tersebut sesuai dengan yang sebenarnya, jika penggunaan tersebut dapat menimbulkan kerugian, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI.",
+      "Pasal 492\nSetiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat pengakuan utang, atau menghapus piutang, dipidana karena penipuan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      291,
+      373
+    ],
+    "gt_pasal": [
+      373
+    ]
+  },
+  {
+    "id": "g23",
+    "question": "Apa hukumannya kalau memalsukan surat perjanjian atau surat utang supaya terlihat asli?",
+    "answer": "Hukuman bagi pelaku pemalsuan surat bergantung pada jenis surat yang dipalsukan:\n\n1. **Pemalsuan Surat yang Menimbulkan Hak, Perikatan (Perjanjian), atau Pembebasan Utang**\n   Setiap orang yang membuat secara tidak benar atau memalsu surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan surat tersebut dapat menimbulkan kerugian, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI [Pasal 391 ayat (1)]. Jika menggunakan surat yang isinya tidak benar atau yang dipalsu seolah-olah benar atau tidak dipalsu dan dapat menimbulkan kerugian, dipidana dengan pidana yang sama [Pasal 391 ayat (2)].\n\n2. **Pemalsuan Surat Utang atau Dokumen Tertentu**\n   Dipidana dengan pidana penjara paling lama 8 (delapan) tahun jika melakukan pemalsuan surat terhadap:\n   * Akta autentik [Pasal 392 ayat (1) huruf a].\n   * Surat utang atau sertifikat utang dari suatu negara atau bagiannya atau dari suatu lembaga umum [Pasal 392 ayat (1) huruf b].\n   * Saham, surat utang, sertifikat saham, sertifikat utang dari suatu perkumpulan, yayasan, perseroan atau persekutuan [Pasal 392 ayat (1) huruf c].\n   * Talon, tanda bukti dividen atau tanda bukti bunga salah satu surat sebagaimana dimaksud pada huruf b dan huruf c atau tanda bukti yang dikeluarkan sebagai pengganti surat tersebut [Pasal 392 ayat (1) huruf d].\n   * Surat kredit atau surat dagang yang diperuntukkan guna diedarkan [Pasal 392 ayat (1) huruf e].\n   * Surat keterangan mengenai hak atas tanah [Pasal 392 ayat (1) huruf f].\n   * Surat berharga lainnya yang ditentukan dalam peraturan perundang-undangan [Pasal 392 ayat (1) huruf g].\n\n   Jika menggunakan surat sebagaimana dimaksud pada ayat (1) yang isinya tidak benar atau dipalsu seolah-olah benar atau tidak dipalsu dan dapat menimbulkan kerugian, dipidana dengan pidana yang sama [Pasal 392 ayat (2)].",
+    "contexts": [
+      "Pasal 391\n(1) Setiap Orang yang membuat secara tidak benar atau memalsu Surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana karena pemalsuan Surat, dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI.\n\n(2) Setiap Orang yang menggunakan Surat yang isinya tidak benar atau yang dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian dipidana dengan pidana yang sama dengan ayat (1).",
+      "Pasal 392\n\n(1) Dipidana dengan pidana penjara paling lama 8 (delapan) tahun, Setiap Orang yang melakukan pemalsuan Surat terhadap:\na. akta autentik;\nb. Surat utang atau sertifikat utang dari suatu negara atau bagiannya atau dari suatu lembaga umum;\nc. saham, Surat utang, sertifikat saham, sertifikat utang dari suatu perkumpulan, yayasan, perseroan atau persekutuan;\nd. talon, tanda bukti dividen atau tanda bukti bunga salah satu Surat sebagaimana dimaksud dalam huruf b dan huruf c atau tanda bukti yang dikeluarkan sebagai pengganti Surat tersebut;\ne. Surat kredit atau Surat dagang yang diperuntukkan guna diedarkan;\nf. Surat keterangan mengenai hak atas tanah; atau\ng. Surat berharga lainnya yang ditentukan dalam peraturan perundang-undangan.\n\n(2) Setiap Orang yang menggunakan Surat sebagaimana dimaksud pada ayat (1) yang isinya tidak benar atau dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana dengan pidana yang sama sebagaimana dimaksud pada ayat (1).",
+      "Pasal 507\n\nSetiap Orang yang dalam menjualkan atau menolong menjualkan Surat utang suatu negara atau bagian dari negara tersebut, saham atau Surat utang dari suatu perkumpulan, yayasan, atau perseroan, memengaruhi supaya membeli atau ikut mengambil bagian, menyembunyikan atau menutupi keadaan atau hal yang sebenarnya, atau memberikan harapan palsu, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 379\n\nSetiap Orang yang menjual, membeli, mendistribusikan, membuat, atau mempunyai persediaan bahan atau benda yang diketahuinya digunakan atau akan digunakan untuk memalsu atau mengurangi nilai mata uang atau untuk memalsu uang kertas yang dikeluarkan oleh negara, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 381\n\n(1) Setiap Orang sebagaimana dimaksud dalam Pasal 374 sampai dengan Pasal 377 dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.\n\n(2) Mata uang yang palsu, dipalsu atau dirusak, uang kertas negara yang palsu atau dipalsu, bahan atau benda yang menurut sifatnya digunakan untuk meniru, memalsu, atau mengurangi nilai mata uang atau uang kertas yang digunakan untuk melakukan Tindak Pidana atau menjadi pokok dalam Tindak Pidana sebagaimana dimaksud pada ayat (1), dirampas untuk negara atau dirampas untuk dimusnahkan."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      391,
+      392
+    ],
+    "gt_pasal": [
+      391
+    ]
+  },
+  {
+    "id": "g24",
+    "question": "Teman saya menjual video porno lewat Telegram. Dia dijerat pidana apa dan maksimal hukumannya berapa lama?",
+    "answer": "Teman Anda dapat dijerat pidana karena memperjualbelikan pornografi [Pasal 407 ayat (1)]. Pornografi adalah gambar bergerak, animasi, atau media komunikasi lainnya yang memuat kecabulan atau eksploitasi seksual yang melanggar norma kesusilaan dalam masyarakat [Pasal 172].\n\nHukuman maksimal yang dapat dijatuhkan adalah:\n1. Pidana penjara paling lama 10 (sepuluh) tahun [Pasal 407 ayat (1)].\n2. Pidana denda paling banyak kategori VI [Pasal 407 ayat (1)].\n\nNamun, perbuatan tersebut tidak dipidana jika merupakan karya seni, budaya, olahraga, kesehatan, dan/atau ilmu pengetahuan [Pasal 407 ayat (2)].",
+    "contexts": [
+      "Pasal 407\n\n(1) Setiap Orang yang memproduksi, membuat, memperbanyak, menggandakan, menyebarluaskan, menyiarkan, mengimpor, mengekspor, menawarkan, memperjualbelikan, menyewakan, atau menyediakan Pornografi, dipidana dengan pidana penjara paling singkat 6 (enam) Bulan dan pidana penjara lama 10 (sepuluh) tahun atau pidana denda paling sedikit kategori IV dan pidana denda paling banyak kategori VI.\n\n(2) Perbuatan sebagaimana dimaksud pada ayat (1) tidak dipidana jika merupakan karya seni, budaya, olahraga, kesehatan, dan/atau ilmu pengetahuan.",
+      "Pasal 408\n\nSetiap Orang yang secara terang-terangan mempertunjukkan, menawarkan, menyiarkan tulisan, atau menunjukkan untuk dapat memperoleh alat pencegah kehamilan kepada Anak, dipidana dengan pidana denda paling banyak kategori I.",
+      "Pasal 250\n\n(1) Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum, atau memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi penawaran untuk memberi keterangan, kesempatan, atau sarana guna melakukan Tindak Pidana dengan maksud agar penawaran tersebut diketahui atau lebih diketahui oleh umum, dipidana dengan pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II.\n\n(2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1) melakukan perbuatan tersebut dalam menjalankan profesinya dan pada waktu itu belum lewat 2 (dua) tahun sejak adanya putusan pemidanaan yang telah memperoleh kekuatan hukum tetap karena melakukan Tindak Pidana yang sama, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.",
+      "Pasal 172\nPornografi adalah gambar, sketsa, ilustrasi, foto, suara, bunyi, gambar bergerak, animasi, kartun, percakapan, gerak tubuh, atau bunyi pesan lainnya melalui berbagai bentuk media komunikasi dan/atau pertunjukan Di Muka Umum, yang memuat kecabulan atau eksploitasi seksual yang melanggar norma kesusilaan dalam masyarakat.",
+      "Pasal 219\n\nSetiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum, memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi penyerangan kehormatan atau harkat dan martabat terhadap Presiden dan/atau Wakil Presiden dengan maksud agar isinya diketahui atau lebih diketahui umum, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      172,
+      407
+    ],
+    "gt_pasal": [
+      407
+    ]
+  },
+  {
+    "id": "g25",
+    "question": "Kalau orang yang sudah menikah selingkuh dan berhubungan badan dengan orang lain, bisa dipidana nggak, dan siapa yang berhak melapor?",
+    "answer": "Orang yang sudah menikah dan melakukan persetubuhan dengan orang yang bukan suami atau istrinya dapat dipidana karena perzinaan [Pasal 411 ayat (1)]. Ancaman pidananya adalah penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II [Pasal 411 ayat (1)].\n\nTindak pidana tersebut hanya dapat dilakukan penuntutan jika ada pengaduan dari:\n* Suami atau istri bagi orang yang terikat dalam perkawinan [Pasal 411 ayat (2) huruf a].\n\nPengaduan tersebut dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai [Pasal 411 ayat (4)].",
+    "contexts": [
+      "Pasal 411\n\n(1) Setiap Orang yang melakukan persetubuhan dengan orang yang bukan suami atau istrinya, dipidana karena perzinaan, dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.\n\n(2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan:\na. suami atau istri bagi orang yang terikat perkawinan.\nb. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan.\n\n(3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan sebagaimana dimaksud dalam Pasal 25, Pasal 26, dan Pasal 30.\n\n(4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.",
+      "Pasal 413\n\nSetiap Orang yang melakukan persetubuhan dengan seseorang yang diketahuinya bahwa orang tersebut merupakan anggota keluarga batihnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+      "Pasal 403\n\nSetiap Orang yang melangsungkan perkawinan dan tidak memberitahukan kepada pihak lain bahwa baginya ada penghalang yang sah, dan berdasarkan penghalang tersebut perkawinan kemudian dinyatakan tidak sah, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 412\n\n(1) Setiap Orang yang melakukan hidup bersama sebagai suami istri di luar perkawinan dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n\n(2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan:\na. suami atau istri bagi orang yang terikat perkawinan; atau\nb. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan.\n\n(3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan Pasal 25, Pasal 26, dan Pasal 30.\n\n(4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.",
+      "Pasal 473\n\n(1) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang bersetubuh dengannya, dipidana karena melakukan perkosaan, dengan pidana penjara paling lama 12 (dua belas) tahun.\n\n(2) Termasuk Tindak Pidana perkosaan dan dipidana sebagaimana dimaksud pada ayat (1) meliputi perbuatan:\n a. persetubuhan dengan seseorang dengan persetujuannya, karena orang tersebut percaya bahwa orang itu merupakan suami/istrinya yang sah;\n b. persetubuhan dengan Anak;\n c. persetubuhan dengan seseorang, padahal diketahui bahwa orang lain tersebut dalam keadaan pingsan atau tidak berdaya; atau\n d. persetubuhan dengan penyandang disabilitas mental dan/atau disabilitas intelektual dengan memberi atau menjanjikan uang atau Barang, menyalahgunakan wibawa yang timbul dari hubungan keadaan, atau dengan penyesatan menggerakkannya untuk melakukan atau membiarkan dilakukan persetubuhan dengannya, padahal tentang keadaan disabilitas itu diketahui.\n\n(3) Dianggap juga melakukan Tindak Pidana perkosaan, jika dalam keadaan sebagaimana dimaksud pada ayat (1) dan ayat (2) dengan cara:\n a. memasukkan alat kelamin ke dalam anus atau mulut orang lain;\n b. memasukkan alat kelamin orang lain ke dalam anus atau mulutnya sendiri; atau\n c. memasukkan bagian tubuhnya yang bukan alat kelamin atau suatu benda ke dalam alat kelamin atau anus orang lain.\n\n(4) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1), ayat (2) huruf c, ayat (2) huruf d, dan ayat (3) dilakukan terhadap Anak, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VII.\n\n(5) Ketentuan sebagaimana dimaksud pada ayat (4) berlaku juga bagi Setiap Orang yang memaksa Anak untuk melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1), ayat (2) huruf c, ayat (2) huruf d, dan ayat (3) dengan orang lain.\n\n(6) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam ikatan perkawinan, tidak dilakukan penuntutan kecuali atas pengaduan Korban.\n\n(7) Jika salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(8) Jika salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) mengakibatkan matinya orang, pidananya dapat ditambah 1/3 (satu per tiga) dari ancaman pidana sebagaimana dimaksud pada ayat (1).\n\n(9) Jika Korban sebagaimana dimaksud pada ayat (4) adalah Anak kandung, Anak tiri, atau Anak dibawah perwaliannya, pidananya dapat ditambah 1/3 (satu per tiga) dari ancaman pidana sebagaimana dimaksud pada ayat (4).\n\n(10) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (9) dilakukan secara bersama-sama dan bersekutu, atau dilakukan terhadap seseorang dalam keadaan bahaya, keadaan darurat, situasi konflik, bencana, atau perang, pidananya dapat ditambah 1/3 (satu per tiga).\n\n(11) Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (10) merupakan Tindak Pidana kekerasan seksual."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      411
+    ],
+    "gt_pasal": [
+      411
+    ]
+  },
+  {
+    "id": "g26",
+    "question": "Apakah pasangan yang hidup bersama layaknya suami istri tanpa ikatan perkawinan dapat dipidana menurut KUHP baru, dan siapa yang dapat mengadukannya?",
+    "answer": "Ya, setiap orang yang melakukan hidup bersama sebagai suami istri di luar perkawinan dapat dipidana dengan pidana penjara paling lama 6 (enam) bulan atau pidana denda paling banyak kategori II [Pasal 412 ayat (1)].\n\nTindak pidana tersebut hanya dapat dilakukan penuntutan jika ada pengaduan dari:\n1. Suami atau istri bagi orang yang terikat perkawinan [Pasal 412 ayat (2) huruf a].\n2. Orang tua atau anaknya bagi orang yang tidak terikat perkawinan [Pasal 412 ayat (2) huruf b].\n\nPengaduan tersebut dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai [Pasal 412 ayat (4)].",
+    "contexts": [
+      "Pasal 412\n\n(1) Setiap Orang yang melakukan hidup bersama sebagai suami istri di luar perkawinan dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n\n(2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan:\na. suami atau istri bagi orang yang terikat perkawinan; atau\nb. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan.\n\n(3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan Pasal 25, Pasal 26, dan Pasal 30.\n\n(4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.",
+      "Pasal 31\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "Pasal 33\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "Pasal 145\nSetiap Orang adalah orang perseorangan, termasuk Korporasi.",
+      "Pasal 403\n\nSetiap Orang yang melangsungkan perkawinan dan tidak memberitahukan kepada pihak lain bahwa baginya ada penghalang yang sah, dan berdasarkan penghalang tersebut perkawinan kemudian dinyatakan tidak sah, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      412
+    ],
+    "gt_pasal": [
+      412
+    ]
+  },
+  {
+    "id": "g27",
+    "question": "Kalau anak sengaja membiarkan orang tuanya yang sudah renta telantar tanpa dirawat, bisa dipidana nggak?",
+    "answer": "Bisa. Setiap orang yang menempatkan atau membiarkan orang dalam keadaan terlantar, padahal menurut hukum yang berlaku baginya atau karena persetujuan wajib memberi nafkah, merawat, atau memelihara orang tersebut, dapat dipidana dengan pidana penjara paling lama 2 (dua) tahun 6 (enam) bulan atau pidana denda paling banyak kategori III [Pasal 428 ayat (1)].\n\nKetentuan pidana tersebut dapat diperberat jika perbuatan tersebut mengakibatkan:\n1. Luka Berat: pidana penjara paling lama 5 (lima) tahun [Pasal 428 ayat (3) huruf a].\n2. Mati: pidana penjara paling lama 7 (tujuh) tahun [Pasal 428 ayat (3) huruf b].",
+    "contexts": [
+      "Pasal 428\n\n(1) Setiap Orang yang menempatkan atau membiarkan orang dalam keadaan terlantar, sedangkan menurut hukum yang berlaku baginya atau karena persetujuan wajib memberi nafkah, merawat, atau memelihara orang tersebut, dipidana dengan pidana penjara paling lama 2 (dua) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) dilakukan oleh seorang Pejabat yang mempunyai kewajiban untuk merawat atau memelihara orang terlantar, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori III.\n\n(3) Setiap Orang sebagaimana dimaksud pada ayat (1) dan ayat (2) dipidana dengan:\na. pidana penjara paling lama 5 (lima) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau\nb. pidana penjara paling lama 7 (tujuh) tahun, jika perbuatan tersebut mengakibatkan mati.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 341\n\nSetiap Orang yang diwajibkan menjaga anak, membiarkan tanpa pengawasan, atau meninggalkan anak tersebut tanpa dijaga sehingga dapat menimbulkan bahaya bagi anak tersebut atau orang lain, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 451\nSetiap Orang yang menahan orang dengan Kekerasan atau Ancaman Kekerasan dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penyanderaan, dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 156\n\nKekerasan adalah setiap perbuatan dengan atau tanpa menggunakan kekuatan fisik yang menimbulkan bahaya bagi badan atau nyawa, mengakibatkan penderitaan fisik, seksual, atau psikologis, dan merampas kemerdekaan, termasuk menjadikan orang pingsan atau tidak berdaya."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      428
+    ],
+    "gt_pasal": [
+      428
+    ]
+  },
+  {
+    "id": "g28",
+    "question": "Ada orang tenggelam di sungai, saya cuma melihat dan tidak menolong karena malas basah, lalu dia meninggal. Apakah saya bisa dipidana?",
+    "answer": "Anda dapat dipidana berdasarkan ketentuan berikut:\n\nSetiap orang yang menyaksikan orang lain sedang menghadapi bahaya maut (ancaman kematian) namun tidak memberikan pertolongan yang dapat diberikan tanpa menimbulkan bahaya bagi dirinya sendiri atau orang lain, dan orang tersebut akhirnya meninggal dunia, dapat dipidana [Pasal 432].\n\nAncaman pidana untuk perbuatan tersebut adalah pidana penjara paling lama 6 (enam) bulan atau pidana denda paling banyak kategori II [Pasal 432].",
+    "contexts": [
+      "Pasal 432\n\nSetiap Orang yang ketika menyaksikan ada orang yang sedang menghadapi bahaya maut tidak memberi pertolongan yang dapat diberikan kepadanya tanpa menimbulkan bahaya bagi dirinya atau orang lain, jika orang tersebut mati, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 462\n\nSetiap Orang yang mendorong, membantu, atau memberi sarana kepada orang lain untuk bunuh diri dan orang tersebut mati karena bunuh diri, dipidana dengan pidana penjara paling lama 4 (empat) tahun.",
+      "Pasal 34\n\nSetiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.",
+      "Pasal 358\n\n(1) Setiap Orang yang pada waktu ada bahaya bagi keamanan umum terhadap orang atau Barang atau pada waktu orang tertangkap tangan melakukan Tindak Pidana, menolak memberikan pertolongan yang diminta oleh Pejabat yang berwenang, padahal pertolongan tersebut dapat diberikan tanpa membahayakan dirinya secara langsung, dipidana dengan pidana denda paling banyak kategori II.\n\n(2) Ketentuan pidana sebagaimana dimaksud pada ayat (1) tidak berlaku bagi orang yang menolak permintaan pertolongan pada saat orang tertangkap tangan melakukan Tindak Pidana karena hendak menghindarkan dirinya dari bahaya penuntutan merupakan salah seorang keluarga sedarah atau semenda dalam garis lurus atau derajat kedua atau ketiga garis lurus ke samping atau dari suami atau istri, atau mantan suami atau istrinya.",
+      "Pasal 43\nSetiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      432
+    ],
+    "gt_pasal": [
+      432
+    ]
+  },
+  {
+    "id": "g29",
+    "question": "Nuduh tetangga maling di depan orang banyak padahal belum tentu benar, itu masuk pencemaran nama baik nggak?",
+    "answer": "Berdasarkan pasal-pasal yang tersedia, tindakan menuduh seseorang di depan umum dapat dikategorikan sebagai berikut:\n\n1.  **Pencemaran**: Menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal melalui lisan, dengan maksud agar hal tersebut diketahui umum, merupakan tindak pidana pencemaran [Pasal 433 ayat (1)].\n2.  **Fitnah**: Jika orang yang menuduh diberi kesempatan untuk membuktikan kebenaran tuduhannya tetapi tidak dapat membuktikannya, dan tuduhan tersebut bertentangan dengan apa yang diketahuinya, maka perbuatan tersebut dipidana karena fitnah [Pasal 434 ayat (1)].\n3.  **Pengecualian**: Perbuatan pencemaran tersebut tidak dipidana jika dilakukan untuk kepentingan umum atau karena terpaksa untuk membela diri [Pasal 433 ayat (3)].",
+    "contexts": [
+      "Pasal 434\n\n(1) Jika Setiap Orang sebagaimana dimaksud dalam Pasal 433 diberi kesempatan membuktikan kebenaran hal yang dituduhkan tetapi tidak dapat membuktikannya, dan tuduhan tersebut bertentangan dengan yang diketahuinya, dipidana karena fitnah, dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.\n\n(2) Pembuktian kebenaran tuduhan sebagaimana dimaksud pada ayat (1), hanya dapat dilakukan dalam hal:\n\na. hakim memandang perlu untuk memeriksa kebenaran tuduhan tersebut guna mempertimbangkan keterangan terdakwa bahwa terdakwa melakukan perbuatan tersebut untuk kepentingan umum atau karena terpaksa untuk membela diri; atau\n\nb. Pejabat dituduh melakukan suatu hal dalam menjalankan tugas jabatannya.\n\n(3) Pembuktian sebagaimana dimaksud pada ayat (2) tidak dapat dilakukan jika hal yang dituduhkan tersebut hanya dapat dituntut atas pengaduan, sedangkan pengaduan tidak diajukan.",
+      "Pasal 249\n\nSetiap Orang yang Di Muka Umum dengan lisan atau tulisan menawarkan untuk memberi keterangan, kesempatan, atau sarana untuk melakukan Tindak Pidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "Pasal 433\n\n(1) Setiap Orang yang dengan lisan menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum, dipidana karena pencemaran, dengan pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) dilakukan dengan tulisan atau gambar yang disiarkan, dipertunjukkan, atau ditempelkan di tempat umum, dipidana karena pencemaran tertulis, dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III.\n\n(3) Perbuatan sebagaimana dimaksud pada ayat (1) dan ayat (2) tidak dipidana jika dilakukan untuk kepentingan umum atau karena terpaksa membela diri.",
+      "Pasal 226\nSetiap Orang yang Di Muka Umum menyerang kehormatan atau harkat dan martabat diri kepala negara sahabat yang sedang menjalankan tugas kenegaraan di Negara Kesatuan Republik Indonesia, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "Pasal 304\n\nSetiap Orang yang Di Muka Umum melakukan penghinaan terhadap orang yang sedang menjalankan atau memimpin penyelenggaraan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      433,
+      434
+    ],
+    "gt_pasal": [
+      433,
+      434
+    ]
+  },
+  {
+    "id": "g30",
+    "question": "Apakah dokter atau pengacara yang membocorkan rahasia yang wajib dijaganya karena profesi dapat dipidana?",
+    "answer": "Ya, setiap orang yang membuka rahasia yang wajib disimpannya karena profesi dapat dipidana [Pasal 443 ayat (1)].\n\nBerikut adalah ketentuan terkait hal tersebut:\n1. **Sanksi Pidana:** Pelaku dapat dijatuhi pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III [Pasal 443 ayat (1)].\n2. **Syarat Penuntutan:** Jika pembocoran rahasia tersebut mengenai rahasia orang lain, maka tindak pidana tersebut hanya dapat dituntut atas pengaduan dari orang yang bersangkutan [Pasal 443 ayat (2)].",
+    "contexts": [
+      "Pasal 443\n\n(1) Setiap Orang yang membuka rahasia yang wajib disimpannya karena jabatan, profesi, atau tugas yang diberikan oleh instansi pemerintah baik rahasia yang sekarang maupun yang dahulu, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.\n\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan mengenai rahasia orang lain, hanya dapat dituntut atas pengaduan orang tersebut.",
+      "Pasal 204\n\nSetiap Orang yang mengumumkan, memberitahukan, atau memberikan Surat, berita, atau keterangan mengenai suatu hal kepada negara asing atau organisasi asing, padahal orang tersebut mengetahui bahwa hal tersebut harus dirahasiakan untuk kepentingan negara, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.",
+      "Pasal 207\n\nSetiap Orang yang karena tugasnya wajib menyimpan Surat, peta bumi, rencana, gambar, atau Barang yang bersifat rahasia negara sebagaimana dimaksud dalam Pasal 205, karena kealpaannya menyebabkan isi, bentuk, atau cara membuatnya, seluruh atau sebagian diketahui oleh orang lain yang tidak berhak mengetahuinya, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan.",
+      "Pasal 444\n\n(1) Setiap Orang yang memberitahukan hal khusus tentang suatu perusahaan tempatnya bekerja atau pernah bekerja yang harus dirahasiakannya, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.\n\n(2) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut atas pengaduan pengurus perusahaan tersebut.",
+      "Pasal 360\nSetiap Orang yang secara melawan hukum merobek, membuat tidak dapat dibaca, atau merusak maklumat yang diumumkan atas nama Pejabat yang berwenang atau berdasarkan ketentuan peraturan perundang-undangan dengan maksud untuk mencegah atau menyulitkan orang mengetahui isi maklumat tersebut, dipidana dengan pidana denda paling banyak kategori II."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      443
+    ],
+    "gt_pasal": [
+      443
+    ]
+  },
+  {
+    "id": "g31",
+    "question": "Seorang agen menjanjikan kerja di luar negeri ke tetangga saya, tapi ternyata paspornya ditahan dan dia dipaksa bekerja tanpa gaji. Agen itu dijerat pasal apa?",
+    "answer": "Berdasarkan konteks pasal yang diberikan, agen tersebut dapat dijerat dengan pasal-pasal berikut:\n\n1. **Tindak Pidana Perdagangan Orang**: Jika agen melakukan perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan seseorang dengan menggunakan penipuan atau penyalahgunaan kekuasaan atau posisi rentan, dengan tujuan untuk mengeksploitasi orang tersebut di wilayah Negara Kesatuan Republik Indonesia, maka pelaku dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun serta pidana denda paling sedikit kategori IV dan paling banyak kategori VII [Pasal 455 ayat (1)]. Jika perbuatan tersebut mengakibatkan orang tersebut tereksploitasi, pelaku dipidana dengan pidana yang sama [Pasal 455 ayat (2)].\n\n2. **Penyanderaan**: Jika agen menahan orang tersebut dengan Kekerasan atau Ancaman Kekerasan dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, maka pelaku dipidana dengan pidana penjara paling lama 12 (dua belas) tahun [Pasal 451].\n\n3. **Penculikan**: Jika agen membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, maka pelaku dipidana dengan pidana penjara paling lama 12 (dua belas) tahun [Pasal 450].",
+    "contexts": [
+      "Pasal 455\n\n(1) Setiap Orang yang melakukan perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan seseorang dengan Ancaman Kekerasan, penggunaan Kekerasan, penculikan, penyekapan, pemalsuan, penipuan, penyalahgunaan kekuasaan atau posisi rentan, penjeratan utang, atau memberi bayaran atau manfaat walaupun memperoleh persetujuan dari orang yang memegang kendali atas orang lain, untuk tujuan mengeksploitasi orang tersebut di wilayah Negara Kesatuan Republik Indonesia, dipidana karena melakukan Tindak Pidana perdagangan orang, dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VII.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan orang tereksploitasi, pelaku dipidana dengan pidana yang sama.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 457\n\nSetiap Orang yang melakukan perbuatan yang bertujuan mencari keuntungan, baik secara langsung maupun tidak langsung, untuk diri sendiri atau untuk orang lain dengan membawa seseorang atau kelompok orang, baik secara terorganisasi maupun tidak terorganisasi, atau memerintahkan orang lain untuk membawa seseorang atau kelompok orang, baik secara terorganisasi maupun tidak terorganisasi, yang tidak memiliki hak secara sah untuk memasuki Wilayah Indonesia atau keluar dari Wilayah Indonesia dan/atau masuk wilayah negara lain, yang orang tersebut tidak memiliki hak untuk memasuki wilayah tersebut secara sah, baik dengan menggunakan dokumen sah maupun dokumen palsu, atau tanpa menggunakan dokumen perjalanan, baik melalui pemeriksaan imigrasi maupun tidak, dipidana karena penyelundupan manusia dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun atau pidana denda paling sedikit kategori V dan paling banyak kategori VII.",
+      "Pasal 451\nSetiap Orang yang menahan orang dengan Kekerasan atau Ancaman Kekerasan dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penyanderaan, dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 204\n\nSetiap Orang yang mengumumkan, memberitahukan, atau memberikan Surat, berita, atau keterangan mengenai suatu hal kepada negara asing atau organisasi asing, padahal orang tersebut mengetahui bahwa hal tersebut harus dirahasiakan untuk kepentingan negara, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      450,
+      451,
+      455
+    ],
+    "gt_pasal": [
+      455
+    ]
+  },
+  {
+    "id": "g32",
+    "question": "Hukuman buat orang yang membunuh orang lain itu maksimal berapa tahun?",
+    "answer": "Hukuman bagi orang yang merampas nyawa orang lain bergantung pada keadaan tindak pidananya sebagai berikut:\n\n* **Pembunuhan biasa**: Pidana penjara paling lama 15 tahun [Pasal 458 ayat (1)]. Pidana dapat ditambah 1/3 jika dilakukan terhadap ibu, ayah, istri, suami, atau anak [Pasal 458 ayat (2)], atau jika dilakukan berdasarkan diskriminasi ras dan etnis [Pasal 245].\n* **Pembunuhan berencana**: Pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 tahun [Pasal 459].\n* **Pembunuhan yang disertai atau didahului tindak pidana lain** (untuk mempersiapkan, mempermudah, melepaskan diri dari pidana, atau memastikan penguasaan barang): Pidana penjara seumur hidup atau pidana penjara paling lama 20 tahun [Pasal 458 ayat (3)].\n* **Pembunuhan atas permintaan korban sendiri**: Pidana penjara paling lama 9 tahun [Pasal 461].\n* **Makar dengan maksud membunuh kepala negara sahabat**: Pidana penjara paling lama 12 tahun [Pasal 224].",
+    "contexts": [
+      "Pasal 461\n\nSetiap Orang yang merampas nyawa orang lain atas permintaan orang itu sendiri yang jelas dinyatakan dengan kesungguhan hati, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.",
+      "Pasal 459\n\nSetiap Orang yang dengan rencana terlebih dahulu merampas nyawa orang lain, dipidana karena pembunuhan berencana, dengan pidana mati atau pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "Pasal 458\n\n(1) Setiap Orang yang merampas nyawa orang lain, dipidana karena pembunuhan, dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan terhadap ibu, Ayah, istri, suami, atau anaknya, pidananya dapat ditambah 1/3 (satu per tiga).\n\n(3) Pembunuhan yang diikuti, disertai, atau didahului oleh suatu Tindak Pidana yang dilakukan dengan maksud untuk mempersiapkan atau mempermudah pelaksanaannya, atau untuk melepaskan diri sendiri atau peserta lainnya dari pidana dalam hal tertangkap tangan, atau untuk memastikan penguasaan Barang yang diperolehnya secara melawan hukum, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "Pasal 224\nSetiap Orang yang melakukan Makar dengan maksud membunuh atau merampas kemerdekaan kepala negara sahabat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 245\nSetiap Orang yang melakukan perampasan nyawa orang, penganiayaan, perkosaan, perbuatan cabul, pencurian dengan Kekerasan, atau perampasan kemerdekaan berdasarkan diskriminasi ras dan etnis, pidananya dapat ditambah 1/3 (satu per tiga)."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      224,
+      245,
+      458,
+      459,
+      461
+    ],
+    "gt_pasal": [
+      458
+    ]
+  },
+  {
+    "id": "g33",
+    "question": "Apa perbedaan ancaman pidana antara pembunuhan biasa dan pembunuhan yang dilakukan dengan rencana terlebih dahulu?",
+    "answer": "Mohon maaf, berdasarkan pasal-pasal KUHP (UU No. 1 Tahun 2023) yang ditemukan, bukti belum cukup untuk menjawab pertanyaan ini secara meyakinkan.\n\nPasal yang ditemukan dan mungkin terkait (belum tentu menjawab pertanyaan):\n- Pasal 459: Setiap Orang yang dengan rencana terlebih dahulu merampas nyawa orang lain, dipidana karena pembunuhan berencana, dengan pidana mati atau...\n- Pasal 461: Setiap Orang yang merampas nyawa orang lain atas permintaan orang itu sendiri yang jelas dinyatakan dengan kesungguhan hati, dipidana...\n- Pasal 309: Setiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 308 dipidana.\n- Pasal 223: Setiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 221 dan Pasal...\n- Pasal 216: Setiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 210 atau Pasal...\n\nUntuk jawaban yang lebih tepat, disarankan berkonsultasi dengan praktisi hukum.",
+    "contexts": [
+      "Pasal 459\n\nSetiap Orang yang dengan rencana terlebih dahulu merampas nyawa orang lain, dipidana karena pembunuhan berencana, dengan pidana mati atau pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "Pasal 461\n\nSetiap Orang yang merampas nyawa orang lain atas permintaan orang itu sendiri yang jelas dinyatakan dengan kesungguhan hati, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.",
+      "Pasal 309\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 308 dipidana.",
+      "Pasal 223\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 221 dan Pasal 222 dipidana.",
+      "Pasal 216\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 210 atau Pasal 212 dipidana."
+    ],
+    "status": "abstain",
+    "cited_pasal": [],
+    "gt_pasal": [
+      458,
+      459
+    ]
+  },
+  {
+    "id": "g34",
+    "question": "Seorang perempuan korban perkosaan menggugurkan kandungannya saat hamil 10 minggu. Apakah dia tetap dipidana?",
+    "answer": "Perempuan tersebut tidak dipidana.\n\nBerdasarkan [Pasal 463] ayat (1), setiap perempuan yang melakukan aborsi dapat dipidana dengan pidana penjara paling lama 4 tahun. Namun, ketentuan pidana tersebut tidak berlaku jika perempuan tersebut merupakan korban tindak pidana perkosaan atau tindak pidana kekerasan seksual lain yang menyebabkan kehamilan dengan usia kehamilan tidak melebihi 14 minggu [Pasal 463] ayat (2).\n\nKarena perempuan dalam pertanyaan merupakan korban perkosaan dan usia kehamilannya adalah 10 minggu (tidak melebihi 14 minggu), maka ia termasuk dalam pengecualian yang tidak dipidana [Pasal 463] ayat (2).",
+    "contexts": [
+      "Pasal 463\n\n(1) Setiap perempuan yang melakukan aborsi, dipidana dengan pidana penjara paling lama 4 (empat) tahun.\n\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku dalam hal perempuan merupakan Korban Tindak Pidana perkosaan atau Tindak Pidana kekerasan seksual lain yang menyebabkan kehamilan yang umur kehamilannya tidak melebihi 14 (empat belas) minggu atau memiliki indikasi kedaruratan medis.",
+      "Pasal 31\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "Pasal 33\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "Pasal 52\nPemidanaan tidak dimaksudkan untuk merendahkan martabat manusia.",
+      "Pasal 19\n\nPercobaan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II, tidak dipidana."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      463
+    ],
+    "gt_pasal": [
+      463
+    ]
+  },
+  {
+    "id": "g35",
+    "question": "Berapa hukuman maksimal buat orang yang memukul orang lain sampai tulangnya patah dan harus dirawat berbulan-bulan?",
+    "answer": "Apakah tindakan memukul tersebut dilakukan dengan rencana terlebih dahulu atau tanpa rencana terlebih dahulu?\n\nBerdasarkan konteks pasal yang tersedia, berikut adalah kemungkinan hukuman maksimalnya:\n\n*   Jika dilakukan tanpa rencana terlebih dahulu:\n    *   Penganiayaan yang mengakibatkan luka berat dipidana penjara paling lama 5 (lima) tahun [Pasal 466 ayat (2)].\n    *   Penganiayaan berat dipidana penjara paling lama 8 (delapan) tahun [Pasal 468 ayat (1)].\n*   Jika dilakukan dengan rencana terlebih dahulu:\n    *   Penganiayaan dengan rencana terlebih dahulu yang mengakibatkan luka berat dipidana penjara paling lama 7 (tujuh) tahun [Pasal 467 ayat (2)].\n    *   Penganiayaan berat dengan rencana lebih dahulu dipidana penjara paling lama 12 (dua belas) tahun [Pasal 469 ayat (1)].",
+    "contexts": [
+      "Pasal 468\n\n(1) Setiap Orang yang melukai berat orang lain, dipidana karena penganiayaan berat, dengan pidana penjara paling lama 8 (delapan) tahun.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan mati, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+      "Pasal 469\n\n(1) Setiap Orang yang melakukan penganiayaan berat dengan rencana lebih dahulu, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "Pasal 43\nSetiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana.",
+      "Pasal 467\n\n(1) Setiap Orang yang melakukan penganiayaan dengan rencana lebih dahulu, dipidana dengan pidana penjara paling lama 4 (empat) tahun.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n\n(3) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.",
+      "Pasal 466\n\n(1) Setiap Orang yang melakukan penganiayaan, dipidana dengan pidana penjara paling lama 2 (dua) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III.\n\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 5 (lima) tahun.\n\n(3) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n\n(4) Termasuk dalam penganiayaan sebagaimana dimaksud pada ayat (1) adalah perbuatan yang merusak kesehatan.\n\n(5) Percobaan melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1), tidak dipidana."
+    ],
+    "status": "klarifikasi",
+    "cited_pasal": [],
+    "gt_pasal": [
+      466,
+      468
+    ]
+  },
+  {
+    "id": "g36",
+    "question": "Perkosaan itu ancaman hukumannya maksimal berapa tahun?",
+    "answer": "Ancaman pidana maksimal untuk tindak pidana perkosaan bervariasi tergantung pada kondisi dan dampaknya:\n\n*   **Secara umum**: Pidana penjara paling lama 12 tahun [Pasal 473 ayat (1)].\n*   **Jika dilakukan terhadap Anak**: Pidana penjara paling lama 15 tahun [Pasal 473 ayat (4)].\n*   **Jika mengakibatkan Luka Berat**: Pidana penjara paling lama 15 tahun [Pasal 473 ayat (7)].\n*   **Jika mengakibatkan matinya orang**: Pidana dapat ditambah 1/3 dari ancaman pidana sebagaimana dimaksud pada ayat (1) [Pasal 473 ayat (8)].\n*   **Jika korban adalah Anak kandung, Anak tiri, atau Anak di bawah perwaliannya**: Pidana dapat ditambah 1/3 dari ancaman pidana sebagaimana dimaksud pada ayat (4) [Pasal 473 ayat (9)].\n*   **Jika dilakukan secara bersama-sama dan bersekutu, atau dalam keadaan bahaya, keadaan darurat, situasi konflik, bencana, atau perang**: Pidana dapat ditambah 1/3 [Pasal 473 ayat (10)].",
+    "contexts": [
+      "Pasal 156\n\nKekerasan adalah setiap perbuatan dengan atau tanpa menggunakan kekuatan fisik yang menimbulkan bahaya bagi badan atau nyawa, mengakibatkan penderitaan fisik, seksual, atau psikologis, dan merampas kemerdekaan, termasuk menjadikan orang pingsan atau tidak berdaya.",
+      "Pasal 451\nSetiap Orang yang menahan orang dengan Kekerasan atau Ancaman Kekerasan dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penyanderaan, dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 473\n\n(1) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang bersetubuh dengannya, dipidana karena melakukan perkosaan, dengan pidana penjara paling lama 12 (dua belas) tahun.\n\n(2) Termasuk Tindak Pidana perkosaan dan dipidana sebagaimana dimaksud pada ayat (1) meliputi perbuatan:\n a. persetubuhan dengan seseorang dengan persetujuannya, karena orang tersebut percaya bahwa orang itu merupakan suami/istrinya yang sah;\n b. persetubuhan dengan Anak;\n c. persetubuhan dengan seseorang, padahal diketahui bahwa orang lain tersebut dalam keadaan pingsan atau tidak berdaya; atau\n d. persetubuhan dengan penyandang disabilitas mental dan/atau disabilitas intelektual dengan memberi atau menjanjikan uang atau Barang, menyalahgunakan wibawa yang timbul dari hubungan keadaan, atau dengan penyesatan menggerakkannya untuk melakukan atau membiarkan dilakukan persetubuhan dengannya, padahal tentang keadaan disabilitas itu diketahui.\n\n(3) Dianggap juga melakukan Tindak Pidana perkosaan, jika dalam keadaan sebagaimana dimaksud pada ayat (1) dan ayat (2) dengan cara:\n a. memasukkan alat kelamin ke dalam anus atau mulut orang lain;\n b. memasukkan alat kelamin orang lain ke dalam anus atau mulutnya sendiri; atau\n c. memasukkan bagian tubuhnya yang bukan alat kelamin atau suatu benda ke dalam alat kelamin atau anus orang lain.\n\n(4) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1), ayat (2) huruf c, ayat (2) huruf d, dan ayat (3) dilakukan terhadap Anak, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VII.\n\n(5) Ketentuan sebagaimana dimaksud pada ayat (4) berlaku juga bagi Setiap Orang yang memaksa Anak untuk melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1), ayat (2) huruf c, ayat (2) huruf d, dan ayat (3) dengan orang lain.\n\n(6) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam ikatan perkawinan, tidak dilakukan penuntutan kecuali atas pengaduan Korban.\n\n(7) Jika salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(8) Jika salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) mengakibatkan matinya orang, pidananya dapat ditambah 1/3 (satu per tiga) dari ancaman pidana sebagaimana dimaksud pada ayat (1).\n\n(9) Jika Korban sebagaimana dimaksud pada ayat (4) adalah Anak kandung, Anak tiri, atau Anak dibawah perwaliannya, pidananya dapat ditambah 1/3 (satu per tiga) dari ancaman pidana sebagaimana dimaksud pada ayat (4).\n\n(10) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (9) dilakukan secara bersama-sama dan bersekutu, atau dilakukan terhadap seseorang dalam keadaan bahaya, keadaan darurat, situasi konflik, bencana, atau perang, pidananya dapat ditambah 1/3 (satu per tiga).\n\n(11) Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (10) merupakan Tindak Pidana kekerasan seksual.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 413\n\nSetiap Orang yang melakukan persetubuhan dengan seseorang yang diketahuinya bahwa orang tersebut merupakan anggota keluarga batihnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      473
+    ],
+    "gt_pasal": [
+      473
+    ]
+  },
+  {
+    "id": "g37",
+    "question": "Pengemudi ojek online lalai saat mengemudi sehingga menabrak pejalan kaki sampai luka dan tidak bisa bekerja beberapa minggu. Bisa dipidana?",
+    "answer": "Ya, pengemudi tersebut dapat dipidana.\n\nBerdasarkan pasal-pasal yang tersedia, berikut adalah penjelasannya:\n\n1.  **Pertanggungjawaban Pidana**: Seseorang dapat dimintai pertanggungjawaban atas tindak pidana yang dilakukan karena kealpaan (kelalaian), selama hal tersebut secara tegas ditentukan dalam peraturan perundang-undangan [Pasal 36 ayat (1)] [Pasal 36 ayat (2)].\n2.  **Kealpaan yang Mengakibatkan Luka**: Setiap orang yang karena kealpaannya mengakibatkan orang lain luka sehingga timbul penyakit atau halangan dalam menjalankan mata pencaharian atau profesi selama waktu tertentu, dapat dipidana [Pasal 474 ayat (1)].\n3.  **Ancaman Pidana**: Untuk perbuatan tersebut, pelaku dapat dijatuhi pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II [Pasal 474 ayat (1)].",
+    "contexts": [
+      "Pasal 55\n\nSetiap Orang yang melakukan Tindak Pidana tidak dibebaskan dari pertanggungjawaban pidana berdasarkan alasan peniadaan pidana jika orang tersebut telah dengan sengaja menyebabkan terjadinya keadaan yang dapat menjadi alasan peniadaan pidana tersebut.",
+      "Pasal 474\n\n(1) Setiap Orang yang karena kealpaannya mengakibatkan orang lain luka sehingga timbul penyakit atau halangan menjalankan jabatan, mata pencaharian, atau profesi selama waktu tertentu, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.\n\n(2) Setiap Orang yang karena kealpaannya mengakibatkan orang lain Luka Berat, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori III.\n\n(3) Setiap Orang yang karena kealpaannya mengakibatkan matinya orang lain, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 331\n\nSetiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 36\n\n(1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan.\n\n(2) Perbuatan yang dapat dipidana merupakan Tindak Pidana yang dilakukan dengan sengaja, sedangkan Tindak Pidana yang dilakukan karena kealpaan dapat dipidana jika secara tegas ditentukan dalam peraturan perundang-undangan.",
+      "Pasal 461\n\nSetiap Orang yang merampas nyawa orang lain atas permintaan orang itu sendiri yang jelas dinyatakan dengan kesungguhan hati, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      36,
+      474
+    ],
+    "gt_pasal": [
+      474
+    ]
+  },
+  {
+    "id": "g38",
+    "question": "Ngambil barang orang lain tanpa izin buat dimiliki sendiri, hukumannya berapa lama?",
+    "answer": "Tindakan mengambil barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk dimiliki secara melawan hukum dikategorikan sebagai pencurian [Pasal 476]. Pelaku pencurian dapat dijatuhi pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V [Pasal 476].",
+    "contexts": [
+      "Pasal 476\n\nSetiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, dipidana karena pencurian, dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 486\nSetiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana, dipidana karena penggelapan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 542\n\nSetiap Orang yang menggunakan Kapal untuk menahan atau melakukan Kekerasan atau Ancaman Kekerasan terhadap Kapal lain atau terhadap orang atau Barang yang berada di atas Kapal di laut lepas atau di suatu tempat di luar yurisdiksi negara manapun dengan maksud untuk menguasai orang atau menguasai atau memiliki Kapal atau Barang secara melawan hukum, dipidana karena pembajakan di laut dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 496\n\nSetiap Orang yang memperoleh secara curang suatu jasa untuk diri sendiri atau orang lain dari pihak ketiga tanpa membayar penuh penggunaan jasa tersebut dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      476
+    ],
+    "gt_pasal": [
+      476
+    ]
+  },
+  {
+    "id": "g39",
+    "question": "Apa saja bentuk pencurian yang diancam lebih berat, misalnya pencurian ternak atau pencurian pada waktu terjadi bencana?",
+    "answer": "Mohon maaf, berdasarkan pasal-pasal KUHP (UU No. 1 Tahun 2023) yang ditemukan, bukti belum cukup untuk menjawab pertanyaan ini secara meyakinkan.\n\nPasal yang ditemukan dan mungkin terkait (belum tentu menjawab pertanyaan):\n- Pasal 476: Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum,...\n- Pasal 450: Setiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau...\n- Pasal 486: Setiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya...\n- Pasal 479: (1) Setiap Orang yang melakukan pencurian yang didahului, disertai, atau diikuti dengan Kekerasan atau Ancaman Kekerasan terhadap orang,...\n- Pasal 331: Setiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan,...\n\nUntuk jawaban yang lebih tepat, disarankan berkonsultasi dengan praktisi hukum.",
+    "contexts": [
+      "Pasal 476\n\nSetiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, dipidana karena pencurian, dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 486\nSetiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana, dipidana karena penggelapan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 479\n\n(1) Setiap Orang yang melakukan pencurian yang didahului, disertai, atau diikuti dengan Kekerasan atau Ancaman Kekerasan terhadap orang, dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan, untuk memungkinkan dirinya sendiri atau orang lain untuk tetap menguasai Barang yang dicurinya, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.\n\n(2) Dipidana dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang melakukan perbuatan sebagaimana dimaksud pada ayat (1):\n\na. pada Malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya, di jalan umum, atau di dalam kendaraan angkutan umum yang sedang berjalan;\n\nb. pencurian dengan cara merusak, membongkar, memotong, memecah, Memanjat, memakai Anak Kunci Palsu, menggunakan perintah palsu, atau memakai pakaian jabatan palsu, untuk Masuk ke tempat melakukan Tindak Pidana atau sampai pada Barang yang diambil;\n\nc. yang mengakibatkan Luka Berat bagi orang; atau\n\nd. secara bersama-sama dan bersekutu.\n\n(3) Jika perbuatan sebagaimana dimaksud pada ayat (1) atau ayat (2) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(4) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat atau matinya orang yang dilakukan secara bersama-sama dan bersekutu disertai dengan salah satu hal sebagaimana dimaksud pada ayat (2) huruf a dan huruf b, dipidana dengan pidana mati atau penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "Pasal 331\n\nSetiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan, dipidana dengan pidana denda paling banyak kategori II."
+    ],
+    "status": "abstain",
+    "cited_pasal": [],
+    "gt_pasal": [
+      477
+    ]
+  },
+  {
+    "id": "g40",
+    "question": "Saya dijambret di jalan, pelakunya menodongkan pisau dan mengambil tas saya. Itu pencurian biasa atau ada pasal yang lebih berat?",
+    "answer": "Berdasarkan fakta yang Anda sampaikan, tindakan tersebut dapat dikategorikan sebagai pencurian dengan ancaman kekerasan, yang memiliki ancaman pidana lebih berat daripada pencurian biasa:\n\n1. **Pencurian Biasa**: Mengambil barang milik orang lain, baik sebagian maupun seluruhnya, dengan maksud untuk dimiliki secara melawan hukum [Pasal 476].\n2. **Pencurian dengan Kekerasan atau Ancaman Kekerasan**: Karena pelaku menodongkan pisau (ancaman kekerasan) untuk mempermudah pengambilan tas tersebut, maka pelaku dapat dikenakan pasal pencurian yang didahului, disertai, atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang [Pasal 479 ayat (1)].\n3. **Pemberatan Pidana**: Ancaman pidana dapat meningkat menjadi paling lama 12 tahun jika pencurian tersebut dilakukan di jalan umum [Pasal 479 ayat (2) huruf a].",
+    "contexts": [
+      "Pasal 476\n\nSetiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, dipidana karena pencurian, dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 156\n\nKekerasan adalah setiap perbuatan dengan atau tanpa menggunakan kekuatan fisik yang menimbulkan bahaya bagi badan atau nyawa, mengakibatkan penderitaan fisik, seksual, atau psikologis, dan merampas kemerdekaan, termasuk menjadikan orang pingsan atau tidak berdaya.",
+      "Pasal 486\nSetiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana, dipidana karena penggelapan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 479\n\n(1) Setiap Orang yang melakukan pencurian yang didahului, disertai, atau diikuti dengan Kekerasan atau Ancaman Kekerasan terhadap orang, dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan, untuk memungkinkan dirinya sendiri atau orang lain untuk tetap menguasai Barang yang dicurinya, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.\n\n(2) Dipidana dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang melakukan perbuatan sebagaimana dimaksud pada ayat (1):\n\na. pada Malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya, di jalan umum, atau di dalam kendaraan angkutan umum yang sedang berjalan;\n\nb. pencurian dengan cara merusak, membongkar, memotong, memecah, Memanjat, memakai Anak Kunci Palsu, menggunakan perintah palsu, atau memakai pakaian jabatan palsu, untuk Masuk ke tempat melakukan Tindak Pidana atau sampai pada Barang yang diambil;\n\nc. yang mengakibatkan Luka Berat bagi orang; atau\n\nd. secara bersama-sama dan bersekutu.\n\n(3) Jika perbuatan sebagaimana dimaksud pada ayat (1) atau ayat (2) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n\n(4) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat atau matinya orang yang dilakukan secara bersama-sama dan bersekutu disertai dengan salah satu hal sebagaimana dimaksud pada ayat (2) huruf a dan huruf b, dipidana dengan pidana mati atau penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      476,
+      479
+    ],
+    "gt_pasal": [
+      479
+    ]
+  },
+  {
+    "id": "g41",
+    "question": "Kalau yang mencuri uang itu suami atau istri sendiri, masih bisa dituntut nggak?",
+    "answer": "Mohon maaf, berdasarkan pasal-pasal KUHP (UU No. 1 Tahun 2023) yang ditemukan, bukti belum cukup untuk menjawab pertanyaan ini secara meyakinkan.\n\nPasal yang ditemukan dan mungkin terkait (belum tentu menjawab pertanyaan):\n- Pasal 481: (1) Penuntutan pidana tidak dilakukan jika yang melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 476 sampai dengan Pasal...\n- Pasal 412: (1) Setiap Orang yang melakukan hidup bersama sebagai suami istri di luar perkawinan dipidana dengan pidana penjara paling lama 6 (enam)...\n- Pasal 27: Dalam hal Korban Tindak Pidana aduan meninggal dunia, pengaduan dapat dilakukan oleh Orang Tua, anak, suami, atau istri Korban, kecuali...\n- Pasal 440: Tindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada...\n- Pasal 135: Jika putusan sebagaimana dimaksud dalam Pasal 134 berasal dari pengadilan luar negeri, terhadap Setiap Orang yang melakukan Tindak Pidana...\n\nUntuk jawaban yang lebih tepat, disarankan berkonsultasi dengan praktisi hukum.",
+    "contexts": [
+      "Pasal 481\n(1) Penuntutan pidana tidak dilakukan jika yang melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 476 sampai dengan Pasal 479 merupakan suami atau istri Korban Tindak Pidana yang tidak terpisah meja dan tempat tidur atau tidak terpisah Harta Kekayaan.\n\n(2) Penuntutan pidana hanya dapat dilakukan atas pengaduan Korban jika pelaku sebagaimana dimaksud pada ayat (1) merupakan suami atau istri Korban Tindak Pidana yang terpisah meja dan tempat tidur atau terpisah Harta Kekayaan, atau merupakan keluarga sedarah atau semenda baik dalam garis lurus maupun dalam garis menyamping sampai derajat kedua.\n\n(3) Dalam masyarakat yang menggunakan sistem matriarkat, pengaduan dapat juga dilakukan oleh orang lain yang menjalankan Kekuasaan Ayah.",
+      "Pasal 412\n\n(1) Setiap Orang yang melakukan hidup bersama sebagai suami istri di luar perkawinan dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n\n(2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan:\na. suami atau istri bagi orang yang terikat perkawinan; atau\nb. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan.\n\n(3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan Pasal 25, Pasal 26, dan Pasal 30.\n\n(4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.",
+      "Pasal 27\n\nDalam hal Korban Tindak Pidana aduan meninggal dunia, pengaduan dapat dilakukan oleh Orang Tua, anak, suami, atau istri Korban, kecuali jika Korban sebelumnya secara tegas tidak menghendaki adanya penuntut.",
+      "Pasal 440\n\nTindak Pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak dituntut, jika tidak ada pengaduan dari Korban Tindak Pidana.",
+      "Pasal 135\nJika putusan sebagaimana dimaksud dalam Pasal 134 berasal dari pengadilan luar negeri, terhadap Setiap Orang yang melakukan Tindak Pidana yang sama tidak boleh diadakan penuntut dan hal:\na. putusan bebas dari tuduhan atau lepas dari segala tuntutan hukum; atau\nb. putusan berupa pemidanaan dan pidananya telah dijalani seluruhnya, telah diberi ampun, atau pelaksanaan pidana tersebut kedaluwarsa."
+    ],
+    "status": "abstain",
+    "cited_pasal": [],
+    "gt_pasal": [
+      481
+    ]
+  },
+  {
+    "id": "g42",
+    "question": "Preman di pasar memaksa pedagang menyerahkan uang keamanan setiap hari sambil mengancam akan memukul. Itu pidananya apa?",
+    "answer": "Perbuatan tersebut merupakan pemerasan [Pasal 482 ayat (1)]. Setiap orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang dengan Kekerasan atau Ancaman Kekerasan untuk memberikan suatu Barang, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun [Pasal 482 ayat (1)] [Pasal 482 ayat (1) huruf a].",
+    "contexts": [
+      "Pasal 482\n\n(1) Dipidana karena pemerasan dengan pidana penjara paling lama 9 (sembilan) tahun, Setiap Orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang dengan Kekerasan atau Ancaman Kekerasan untuk:\n\na. memberikan suatu Barang, yang sebagian atau seluruhnya milik orang tersebut atau milik orang lain; atau\n\nb. memberi utang, membuat pengakuan utang, atau menghapuskan piutang.\n\n(2) Ketentuan sebagaimana dimaksud dalam Pasal 479 ayat (2) sampai dengan ayat (4) berlaku juga bagi pemerasan sebagaimana dimaksud pada ayat (1).",
+      "Pasal 156\n\nKekerasan adalah setiap perbuatan dengan atau tanpa menggunakan kekuatan fisik yang menimbulkan bahaya bagi badan atau nyawa, mengakibatkan penderitaan fisik, seksual, atau psikologis, dan merampas kemerdekaan, termasuk menjadikan orang pingsan atau tidak berdaya.",
+      "Pasal 451\nSetiap Orang yang menahan orang dengan Kekerasan atau Ancaman Kekerasan dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penyanderaan, dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "Pasal 209\n\nSetiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208 dengan mempergunakan cara curang atau dilakukan dengan cara memberi atau menerima, menimbulkan harapan, atau menjanjikan hadiah, keuntungan, atau upah dalam bentuk apa pun juga atau dilakukan dengan Kekerasan atau Ancaman Kekerasan, dipidana 2 (dua) kali lipat dari pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208.",
+      "Pasal 450\nSetiap Orang yang membawa seseorang dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penculikan dengan pidana penjara paling lama 12 (dua belas) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      482
+    ],
+    "gt_pasal": [
+      482
+    ]
+  },
+  {
+    "id": "g43",
+    "question": "Tetangga saya sedang dicari polisi karena kasus penipuan, lalu minta disembunyikan di rumah saya beberapa hari dan saya mengiyakan. Apakah saya bisa ikut dipidana?",
+    "answer": "Anda dapat dipidana jika tindakan menyembunyikan tetangga tersebut termasuk dalam kategori melepaskan atau memberi pertolongan kepada seseorang yang meloloskan diri dari penahanan yang dilakukan atas perintah Pejabat yang berwenang [Pasal 284]. Pelaku dapat dijatuhi pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV [Pasal 284].",
+    "contexts": [
+      "Pasal 284\n\nSetiap Orang yang melepaskan atau memberi pertolongan ketika seseorang meloloskan diri dari penahanan yang dilakukan atas perintah Pejabat yang berwenang atau meloloskan diri dari pidana penjara atau pidana tutupan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 109\nTindakan penyerahan terdakwa kepada pemerintah atau seseorang dikenakan demi kepentingan terdakwa dan masyarakat.",
+      "Pasal 309\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 308 dipidana.",
+      "Pasal 43\nSetiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana.",
+      "Pasal 223\n\nSetiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 221 dan Pasal 222 dipidana."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      284
+    ],
+    "gt_pasal": [
+      282
+    ]
+  },
+  {
+    "id": "g44",
+    "question": "Saya sudah transfer uang ke penjual online yang janji mengirim barang, tapi barangnya tidak pernah datang dan akun saya diblokir. Bisa dipidana apa?",
+    "answer": "Tindakan tersebut dapat dikategorikan sebagai penipuan berdasarkan [Pasal 492] apabila pelaku:\n*   Memiliki maksud menguntungkan diri sendiri atau orang lain secara melawan hukum [Pasal 492].\n*   Menggunakan nama palsu atau kedudukan palsu, menggunakan tipu muslihat, atau rangkaian kata bohong [Pasal 492].\n*   Menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat pengakuan utang, atau menghapus piutang [Pasal 492].\n\nPelaku dapat dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V [Pasal 492].",
+    "contexts": [
+      "Pasal 492\nSetiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat pengakuan utang, atau menghapus piutang, dipidana karena penipuan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 507\n\nSetiap Orang yang dalam menjualkan atau menolong menjualkan Surat utang suatu negara atau bagian dari negara tersebut, saham atau Surat utang dari suatu perkumpulan, yayasan, atau perseroan, memengaruhi supaya membeli atau ikut mengambil bagian, menyembunyikan atau menutupi keadaan atau hal yang sebenarnya, atau memberikan harapan palsu, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 506\n\nSetiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, menyiarkan kabar bohong yang mengakibatkan naik atau turunnya harga Barang dagangan, dana, transaksi keuangan, atau Surat berharga dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 391\n(1) Setiap Orang yang membuat secara tidak benar atau memalsu Surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana karena pemalsuan Surat, dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI.\n\n(2) Setiap Orang yang menggunakan Surat yang isinya tidak benar atau yang dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian dipidana dengan pidana yang sama dengan ayat (1).",
+      "Pasal 209\n\nSetiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208 dengan mempergunakan cara curang atau dilakukan dengan cara memberi atau menerima, menimbulkan harapan, atau menjanjikan hadiah, keuntungan, atau upah dalam bentuk apa pun juga atau dilakukan dengan Kekerasan atau Ancaman Kekerasan, dipidana 2 (dua) kali lipat dari pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      492
+    ],
+    "gt_pasal": [
+      492
+    ]
+  },
+  {
+    "id": "g45",
+    "question": "Merusak barang milik orang lain dengan sengaja, misalnya menggores mobil tetangga, bisa dipidana apa?",
+    "answer": "Mohon maaf, berdasarkan pasal-pasal KUHP (UU No. 1 Tahun 2023) yang ditemukan, bukti belum cukup untuk menjawab pertanyaan ini secara meyakinkan.\n\nPasal yang ditemukan dan mungkin terkait (belum tentu menjawab pertanyaan):\n- Pasal 331: Setiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan,...\n- Pasal 314: Setiap Orang yang tanpa izin Pejabat yang berwenang membakar benda milik sendiri yang dapat mengakibatkan bahaya umum, dipidana dengan...\n- Pasal 360: Setiap Orang yang secara melawan hukum merobek, membuat tidak dapat dibaca, atau merusak maklumat yang diumumkan atas nama Pejabat yang...\n- Pasal 570: Setiap Orang yang secara melawan hukum menghancurkan atau merusak Barang muatan, perbekalan, atau Barang keperluan yang ada di Kapal,...\n- Pasal 486: Setiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya...\n\nUntuk jawaban yang lebih tepat, disarankan berkonsultasi dengan praktisi hukum.",
+    "contexts": [
+      "Pasal 331\n\nSetiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 314\n\nSetiap Orang yang tanpa izin Pejabat yang berwenang membakar benda milik sendiri yang dapat mengakibatkan bahaya umum, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 360\nSetiap Orang yang secara melawan hukum merobek, membuat tidak dapat dibaca, atau merusak maklumat yang diumumkan atas nama Pejabat yang berwenang atau berdasarkan ketentuan peraturan perundang-undangan dengan maksud untuk mencegah atau menyulitkan orang mengetahui isi maklumat tersebut, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 570\nSetiap Orang yang secara melawan hukum menghancurkan atau merusak Barang muatan, perbekalan, atau Barang keperluan yang ada di Kapal, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 486\nSetiap Orang yang secara melawan hukum memiliki suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana, dipidana karena penggelapan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV."
+    ],
+    "status": "abstain",
+    "cited_pasal": [],
+    "gt_pasal": [
+      521
+    ]
+  },
+  {
+    "id": "g46",
+    "question": "Apakah pejabat yang memaksa seseorang untuk mengaku atau memberi keterangan dalam pemeriksaan perkara pidana dapat dipidana?",
+    "answer": "Mohon maaf, berdasarkan pasal-pasal KUHP (UU No. 1 Tahun 2023) yang ditemukan, bukti belum cukup untuk menjawab pertanyaan ini secara meyakinkan.\n\nPasal yang ditemukan dan mungkin terkait (belum tentu menjawab pertanyaan):\n- Pasal 32: Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan...\n- Pasal 31: Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan...\n- Pasal 44: Perintah jabatan yang diberikan tanpa wewenang tidak mengakibatkan hapusnya pidana, kecuali jika orang yang diperintahkan dengan iktikad...\n- Pasal 33: Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.\n- Pasal 34: Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap...\n\nUntuk jawaban yang lebih tepat, disarankan berkonsultasi dengan praktisi hukum.",
+    "contexts": [
+      "Pasal 32\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.",
+      "Pasal 31\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "Pasal 44\nPerintah jabatan yang diberikan tanpa wewenang tidak mengakibatkan hapusnya pidana, kecuali jika orang yang diperintahkan dengan iktikad baik mengira bahwa perintah tersebut diberikan dengan wewenang dan pelaksanaannya, termasuk dalam lingkup pekerjaannya.",
+      "Pasal 33\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "Pasal 34\n\nSetiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain."
+    ],
+    "status": "abstain",
+    "cited_pasal": [],
+    "gt_pasal": [
+      529
+    ]
+  },
+  {
+    "id": "g47",
+    "question": "Menikah lagi padahal belum bercerai dari istri pertama, bisa dipidana nggak?",
+    "answer": "Seseorang dapat dipidana jika menikah lagi tanpa bercerai dengan ketentuan sebagai berikut:\n\n1. Jika orang tersebut melangsungkan perkawinan dan tidak memberitahukan kepada pihak lain bahwa terdapat penghalang yang sah (seperti status pernikahan sebelumnya), dan berdasarkan penghalang tersebut perkawinan kemudian dinyatakan tidak sah, maka dapat dipidana dengan pidana penjara paling lama 6 tahun atau pidana denda paling banyak kategori IV [Pasal 403].\n2. Jika perbuatan tersebut merupakan perbuatan yang menurut hukum yang hidup dalam masyarakat dinyatakan dilarang, maka dapat diancam dengan pidana berupa pemenuhan kewajiban adat [Pasal 597 ayat (1)] [Pasal 597 ayat (2)].",
+    "contexts": [
+      "Pasal 403\n\nSetiap Orang yang melangsungkan perkawinan dan tidak memberitahukan kepada pihak lain bahwa baginya ada penghalang yang sah, dan berdasarkan penghalang tersebut perkawinan kemudian dinyatakan tidak sah, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 31\n\nSetiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "Pasal 597\n(1) Setiap Orang yang melakukan perbuatan yang menurut hukum yang hidup dalam masyarakat dinyatakan sebagai perbuatan yang dilarang, diancam dengan pidana.\n\n(2) Pidana sebagaimana dimaksud pada ayat (1) berupa pemenuhan kewajiban adat sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf f.",
+      "Pasal 55\n\nSetiap Orang yang melakukan Tindak Pidana tidak dibebaskan dari pertanggungjawaban pidana berdasarkan alasan peniadaan pidana jika orang tersebut telah dengan sengaja menyebabkan terjadinya keadaan yang dapat menjadi alasan peniadaan pidana tersebut.",
+      "Pasal 404\n\nSetiap Orang yang tidak memenuhi kewajiban sesuai dengan ketentuan peraturan perundang-undangan untuk melaporkan kepada Pejabat yang berwenang tentangkelahiran, perkawinan, perceraian, atau kematian, dipidana dengan pidana denda paling banyak kategori II."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      403,
+      597
+    ],
+    "gt_pasal": [
+      402
+    ]
+  },
+  {
+    "id": "g48",
+    "question": "Apa ancaman pidana bagi setiap orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara?",
+    "answer": "Ancaman pidana bagi setiap orang yang secara melawan hukum memperkaya diri sendiri, orang lain, atau korporasi yang merugikan keuangan negara atau perekonomian negara adalah:\n\n* Pidana penjara seumur hidup atau pidana penjara dengan jangka waktu paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun [Pasal 603].\n* Pidana denda paling sedikit kategori II dan paling banyak kategori VI [Pasal 603].",
+    "contexts": [
+      "Pasal 603\n\nSetiap Orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri, orang lain, atau Korporasi yang merugikan keuangan negara atau perekonomian negara, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI.",
+      "Pasal 604\n\nSetiap Orang yang dengan tujuan menguntungkan diri sendiri, orang lain, atau Korporasi menyalahgunakan kewenangan, kesempatan, atau sarana yang ada padanya karena jabatan atau kedudukan yang merugikan keuangan negara atau perekonomian negara, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI.",
+      "Pasal 492\nSetiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat pengakuan utang, atau menghapus piutang, dipidana karena penipuan, dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V.",
+      "Pasal 506\n\nSetiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, menyiarkan kabar bohong yang mengakibatkan naik atau turunnya harga Barang dagangan, dana, transaksi keuangan, atau Surat berharga dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 360\nSetiap Orang yang secara melawan hukum merobek, membuat tidak dapat dibaca, atau merusak maklumat yang diumumkan atas nama Pejabat yang berwenang atau berdasarkan ketentuan peraturan perundang-undangan dengan maksud untuk mencegah atau menyulitkan orang mengetahui isi maklumat tersebut, dipidana dengan pidana denda paling banyak kategori II."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      603
+    ],
+    "gt_pasal": [
+      603
+    ]
+  },
+  {
+    "id": "g49",
+    "question": "Seorang pengusaha memberi uang ke pegawai dinas supaya izin usahanya cepat keluar. Apakah pemberi dan penerimanya bisa dipidana?",
+    "answer": "Ya, baik pemberi maupun penerima dapat dipidana dengan ketentuan sebagai berikut:\n\n**1. Pemberi (Pengusaha)**\nDapat dipidana jika:\n* Memberi atau menjanjikan sesuatu kepada pegawai negeri atau penyelenggara negara dengan maksud agar pegawai tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya yang bertentangan dengan kewajibannya [Pasal 605 ayat (1) huruf a].\n* Memberi sesuatu kepada pegawai negeri atau penyelenggara negara karena atau berhubungan dengan sesuatu yang bertentangan dengan kewajiban yang dilakukan atau tidak dilakukan dalam jabatannya [Pasal 605 ayat (1) huruf b].\n* Memberikan hadiah atau janji kepada pegawai negeri atau penyelenggara negara dengan mengingat kekuasaan atau wewenang yang melekat pada jabatan atau kedudukannya [Pasal 606 ayat (1)].\n\n**2. Penerima (Pegawai Dinas)**\nDapat dipidana jika:\n* Menerima pemberian atau janji sebagaimana dimaksud dalam Pasal 605 ayat (1) [Pasal 605 ayat (2)].\n* Menerima hadiah atau janji sebagaimana dimaksud dalam Pasal 606 ayat (1) [Pasal 606 ayat (2)].\n\nPegawai dinas tersebut dapat dikategorikan sebagai pejabat jika memenuhi kriteria seperti aparatur sipil negara, pejabat negara, pejabat publik, pejabat daerah, atau orang yang menerima gaji atau upah dari keuangan negara, daerah, atau korporasi yang seluruh atau sebagian besar modalnya milik negara atau daerah [Pasal 154].",
+    "contexts": [
+      "Pasal 605\n\n(1) Dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V, Setiap Orang yang:\n\na. memberi atau menjanjikan sesuatu kepada pegawai negeri atau penyelenggara negara dengan maksud supaya pegawai negeri atau penyelenggara negara tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya, yang bertentangan dengan kewajibannya; atau\n\nb. memberi sesuatu kepada pegawai negeri atau penyelenggara negara karena atau berhubungan dengan sesuatu yang bertentangan dengan kewajiban, yang dilakukan atau tidak dilakukan dalam jabatannya.\n\n(2) Pegawai negeri atau penyelenggara negara yang menerima pemberian atau janji sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 6 (enam) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V.",
+      "Pasal 154\n\nPejabat adalah setiap warga negara Indonesia yang telah memenuhi syarat yang ditentukan, diangkat oleh pejabat yang berwenang dan diserahi tugas negara, atau diserahi tugas lain oleh negara, dan digaji berdasarkan ketentuan peraturan perundang-undangan, yaitu:\n\na. aparatur sipil negara, anggota Kepolisian Negara Republik Indonesia, dan anggota Tentara Nasional Indonesia;\nb. pejabat negara;\nc. pejabat publik;\nd. pejabat daerah;\ne. orang yang menerima gaji atau upah dari keuangan negara atau daerah;\nf. orang yang menerima gaji atau upah dari Korporasi yang seluruh atau sebagian besar modalnya milik negara atau daerah; atau\ng. pejabat lain yang ditentukan berdasarkan peraturan perundang-undangan.",
+      "Pasal 606\n\n(1) Setiap Orang yang memberikan hadiah atau janji kepada pegawai negeri atau penyelenggara negara dengan mengingat kekuasaan atau wewenang yang melekat pada jabatan atau kedudukannya, atau oleh pemberi hadiah atau janji dianggap melekat pada jabatan atau kedudukan tersebut, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan pidana denda paling banyak kategori IV.\n\n(2) Pegawai negeri atau penyelenggara negara yang menerima hadiah atau janji sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 4 (empat) tahun dan pidana denda paling banyak kategori IV.",
+      "Pasal 347\nSetiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seorang Pejabat untuk melakukan atau tidak melakukan perbuatan dalam jabatannya yang sah, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "Pasal 417\nSetiap Orang yang memberi atau berjanji akan memberi hadiah menyalahgunakan wibawa yang timbul dari hubungan keadaan atau dengan penyesatan menggerakkan orang yang diketahui atau patut diduga Anak, untuk melakukan perbuatan cabul atau membiarkan terhadap dirinya dilakukan perbuatan cabul, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      154,
+      605,
+      606
+    ],
+    "gt_pasal": [
+      605,
+      606
+    ]
+  },
+  {
+    "id": "g50",
+    "question": "Kalau kedapatan menyimpan narkotika golongan I tanpa izin, ancamannya berapa tahun?",
+    "answer": "Apakah narkotika golongan I yang disimpan tersebut merupakan jenis tanaman atau bukan tanaman, dan berapakah beratnya?\n\nBerdasarkan konteks pasal yang tersedia, ancaman pidana bagi orang yang tanpa hak menyimpan narkotika golongan I adalah sebagai berikut:\n\n1.  **Narkotika Golongan I bukan tanaman**:\n    *   Pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun [Pasal 609 ayat (1) huruf a].\n    *   Jika beratnya melebihi 5 (lima) gram, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun [Pasal 609 ayat (2) huruf a].\n\n2.  **Narkotika Golongan I dalam bentuk tanaman**:\n    *   Konteks tidak menyebutkan secara spesifik ancaman pidana untuk tindakan \"menyimpan\" narkotika golongan I dalam bentuk tanaman, hanya menyebutkan ancaman untuk tindakan \"memproduksi, mengimpor, mengekspor, atau menyalurkan\" [Pasal 610 ayat (2) huruf a].",
+    "contexts": [
+      "Pasal 609\n\n(1) Setiap Orang yang tanpa hak memiliki, menyimpan, mengusai, atau menyediakan:\n\na. Narkotika Golongan I bukan tanaman, dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VI;\n\nb. Narkotika Golongan II, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VI; dan\n\nc. Narkotika Golongan III, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VI.\n\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap:\n\na. Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI;\n\nb. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan\n\nc. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.\n\n(1) Setiap Orang yang tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan:\n\na. Narkotika Golongan I dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V;\n\nb. Narkotika Golongan II dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; dan\n\nc. Narkotika Golongan III dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V.\n\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap:\n\na. Narkotika Golongan I dalam bentuk tanaman yang beratnya melebihi 1 (satu) kilogram atau melebihi 5 (lima) batang pohon, atau Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI;\n\nb. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan\n\nc. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.",
+      "Pasal 610\n\n(1) Setiap Orang yang tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan:\n\na. Narkotika Golongan I dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V;\n\nb. Narkotika Golongan II dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; dan\n\nc. Narkotika Golongan III dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V.\n\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap:\n\na. Narkotika Golongan I dalam bentuk tanaman yang beratnya melebihi 1 (satu) kilogram atau melebihi 5 (lima) batang pohon, atau Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan\n\nb. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan\n\nc. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.",
+      "Pasal 318\nSetiap Orang yang tanpa izin Pejabat yang berwenang membuat obat untuk bahan peledak, penggalak, atau mata peluru untuk senjata api, dipidana dengan pidana denda paling banyak kategori II.",
+      "Pasal 276\n\nSetiap Orang yang tanpa izin memberi kepada atau menerima dari narapidana suatu Barang, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "Pasal 42\nSetiap Orang yang melakukan Tindak Pidana tidak dipidana karena:\na. dipaksa oleh kekuatan yang tidak dapat ditahan; atau\nb. dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari."
+    ],
+    "status": "klarifikasi",
+    "cited_pasal": [],
+    "gt_pasal": [
+      609
+    ]
+  },
+  {
+    "id": "g09",
+    "question": "Jenis hukuman pokok di KUHP baru itu apa saja sih? Selain penjara dan denda ada yang lain?",
+    "answer": "Ya, selain pidana penjara dan pidana denda, terdapat jenis pidana pokok lainnya sebagaimana diatur dalam pasal-pasal berikut:\n\n**Berdasarkan Pasal 65 ayat (1), pidana pokok lainnya adalah:**\n* pidana tutupan [Pasal 65 ayat (1) huruf b]\n* pidana pengawasan [Pasal 65 ayat (1) huruf c]\n* pidana kerja sosial [Pasal 65 ayat (1) huruf e]\n\n**Berdasarkan Pasal 115, pidana pokok lainnya adalah:**\n* pidana peringatan [Pasal 115 huruf a]\n* pidana dengan syarat, yang meliputi: [Pasal 115 huruf b]\n    1. pembinaan di luar lembaga [Pasal 115 huruf b angka 1]\n    2. pelayanan masyarakat [Pasal 115 huruf b angka 2]\n    3. pengawasan [Pasal 115 huruf b angka 3]\n* pelatihan kerja [Pasal 115 huruf c]\n* pembinaan dalam lembaga [Pasal 115 huruf d]",
+    "contexts": [
+      "Pasal 65\n\n(1) Pidana pokok sebagaimana dimaksud dalam Pasal 64 huruf a terdiri atas:\n a. pidana penjara;\n b. pidana tutupan;\n c. pidana pengawasan;\n d. pidana denda; dan\n e. pidana kerja sosial.\n\n(2) Urutan pidana sebagaimana dimaksud pada ayat (1) menentukan berat atau ringannya pidana.",
+      "Pasal 64\n\nPidana terdiri atas:\na. pidana pokok;\nb. pidana tambahan; dan\nc. pidana yang bersifat khusus untuk Tindak Pidana tertentu yang ditentukan dalam Undang-Undang.",
+      "Pasal 115\nPidana pokok sebagaimana dimaksud dalam Pasal 114 huruf a terdiri atas:\na. pidana peringatan;\nb. pidana dengan syarat:\n 1. pembinaan di luar lembaga;\n 2. pelayanan masyarakat; atau\n 3. pengawasan.\nc. pelatihan kerja;\nd. pembinaan dalam lembaga; dan\ne. pidana penjara.",
+      "Pasal 125\n\n(1) Suatu perbuatan yang memenuhi lebih dari 1 (satu) ketentuan pidana yang diancam dengan ancaman pidana yang sama hanya dijatuhi 1 (satu) pidana, sedangkan jika ancaman pidananya berbeda dijatuhi pidana pokok yang paling berat.\n\n(2) Suatu perbuatan yang diatur dalam aturan pidana umum dan aturan pidana khusus hanya dijatuhi aturan pidana khusus, kecuali Undang-Undang menentukan lain.",
+      "Pasal 126\n\n(1) Jika terjadi perbarengan beberapa Tindak Pidana yang saling berhubungan sehingga dipandang sebagai perbuatan berlanjut dan diancam dengan ancaman pidana yang sama, hanya dijatuhi 1 (satu) pidana.\n\n(2) Jika perbarengan Tindak Pidana sebagaimana dimaksud pada ayat (1) diancam dengan pidana yang berbeda, hanya dijatuhi pidana pokok yang terberat."
+    ],
+    "status": "jawab",
+    "cited_pasal": [
+      65,
+      115
+    ],
+    "gt_pasal": [
+      65
+    ]
+  }
+]

@@ -6,6 +6,9 @@
     "kandidat_pasal": [
       1
     ],
+    "pasal": [
+      1
+    ],
     "bab": "BAB I - RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA",
     "catatan": "Asas legalitas; ayat (2) melarang analogi.",
     "status": "belum ditinjau"
@@ -18,6 +21,11 @@
       34,
       43
     ],
+    "pasal": [
+      34,
+      43
+    ],
+    "mode": "all",
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
     "catatan": "34 pembelaan terpaksa; 43 pembelaan terpaksa melampaui batas karena keguncangan jiwa.",
     "status": "belum ditinjau"
@@ -30,6 +38,11 @@
       40,
       41
     ],
+    "pasal": [
+      40,
+      41
+    ],
+    "mode": "all",
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
     "catatan": "40 anak di bawah 12 tahun tidak dapat dimintai pertanggungjawaban; 41 tindak lanjut oleh penyidik/pembimbing kemasyarakatan.",
     "status": "belum ditinjau"
@@ -39,6 +52,9 @@
     "pertanyaan": "Bagaimana pertanggungjawaban pidana bagi pelaku tindak pidana yang pada saat melakukan perbuatannya menyandang disabilitas mental atau intelektual?",
     "gaya": "formal",
     "kandidat_pasal": [
+      38
+    ],
+    "pasal": [
       38
     ],
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
@@ -52,6 +68,9 @@
     "kandidat_pasal": [
       42
     ],
+    "pasal": [
+      42
+    ],
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
     "catatan": "Dipaksa oleh kekuatan/ancaman yang tidak dapat ditahan sebagai alasan penghapus pidana.",
     "status": "belum ditinjau"
@@ -63,6 +82,9 @@
     "kandidat_pasal": [
       17
     ],
+    "pasal": [
+      17
+    ],
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
     "catatan": "Pengertian percobaan dan syaratnya (permulaan pelaksanaan, tidak selesai bukan karena kehendak sendiri).",
     "status": "belum ditinjau"
@@ -72,6 +94,9 @@
     "pertanyaan": "Teman saya merampok toko, dan saya cuma meminjamkan motor serta memberi tahu jam toko itu sepi. Apakah saya ikut dihukum, dan apakah hukumannya lebih ringan?",
     "gaya": "cerita",
     "kandidat_pasal": [
+      21
+    ],
+    "pasal": [
       21
     ],
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
@@ -86,6 +111,11 @@
       45,
       46
     ],
+    "pasal": [
+      45,
+      46
+    ],
+    "mode": "all",
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
     "catatan": "45 korporasi sebagai subjek tindak pidana; 46 tindak pidana oleh korporasi (pengurus/pihak berhubungan kerja).",
     "status": "belum ditinjau"
@@ -95,6 +125,9 @@
     "pertanyaan": "Jenis hukuman pokok di KUHP baru itu apa saja sih? Selain penjara dan denda ada yang lain?",
     "gaya": "santai",
     "kandidat_pasal": [
+      65
+    ],
+    "pasal": [
       65
     ],
     "bab": "BAB III - PEMIDANAAN, PIDANA, DAN TINDAKAN",
@@ -108,6 +141,9 @@
     "kandidat_pasal": [
       85
     ],
+    "pasal": [
+      85
+    ],
     "bab": "BAB III - PEMIDANAAN, PIDANA, DAN TINDAKAN",
     "catatan": "Syarat pidana kerja sosial.",
     "status": "belum ditinjau"
@@ -117,6 +153,9 @@
     "pertanyaan": "Berapa lama jangka waktu kedaluwarsa penuntutan untuk tindak pidana yang diancam pidana penjara di atas tiga tahun dan paling lama tujuh tahun?",
     "gaya": "formal",
     "kandidat_pasal": [
+      136
+    ],
+    "pasal": [
       136
     ],
     "bab": "BAB IV - GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA",
@@ -130,6 +169,9 @@
     "kandidat_pasal": [
       29
     ],
+    "pasal": [
+      29
+    ],
     "bab": "BAB II - TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA",
     "catatan": "Tenggang waktu pengaduan 6/9 bulan.",
     "status": "belum ditinjau"
@@ -139,6 +181,9 @@
     "pertanyaan": "Kalau ngatain atau menghina presiden di depan umum, masih bisa dipidana nggak di KUHP yang baru?",
     "gaya": "santai",
     "kandidat_pasal": [
+      218
+    ],
+    "pasal": [
       218
     ],
     "bab": "BAB II - TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN",
@@ -152,6 +197,9 @@
     "kandidat_pasal": [
       242
     ],
+    "pasal": [
+      242
+    ],
     "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
     "catatan": "Pernyataan kebencian terhadap golongan penduduk.",
     "status": "belum ditinjau"
@@ -161,6 +209,9 @@
     "pertanyaan": "Mau demo tapi belum kasih tahu polisi, bisa kena pidana nggak kalau sampai bikin macet dan ricuh?",
     "gaya": "santai",
     "kandidat_pasal": [
+      256
+    ],
+    "pasal": [
       256
     ],
     "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
@@ -174,6 +225,9 @@
     "kandidat_pasal": [
       263
     ],
+    "pasal": [
+      263
+    ],
     "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
     "catatan": "Penyebaran berita bohong yang mengakibatkan kerusuhan; ayat (2) untuk yang patut diduga bohong.",
     "status": "belum ditinjau"
@@ -183,6 +237,9 @@
     "pertanyaan": "Merekam atau menyadap percakapan orang lain tanpa izin lewat telepon atau chat itu bisa dipidana nggak?",
     "gaya": "santai",
     "kandidat_pasal": [
+      258
+    ],
+    "pasal": [
       258
     ],
     "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
@@ -196,6 +253,9 @@
     "kandidat_pasal": [
       272
     ],
+    "pasal": [
+      272
+    ],
     "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
     "catatan": "Ayat (2) penggunaan ijazah/gelar palsu.",
     "status": "belum ditinjau"
@@ -205,6 +265,9 @@
     "pertanyaan": "Tetangga saya membakar sampah di pekarangan sampai apinya merambat dan membakar beberapa rumah di sekitar. Itu bisa dipidana apa?",
     "gaya": "cerita",
     "kandidat_pasal": [
+      308
+    ],
+    "pasal": [
       308
     ],
     "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
@@ -218,6 +281,9 @@
     "kandidat_pasal": [
       332
     ],
+    "pasal": [
+      332
+    ],
     "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
     "catatan": "Akses ilegal ke komputer/sistem elektronik.",
     "status": "belum ditinjau"
@@ -227,6 +293,9 @@
     "pertanyaan": "Menyiksa kucing atau anjing peliharaan sampai mati bisa dipenjara nggak?",
     "gaya": "santai",
     "kandidat_pasal": [
+      337
+    ],
+    "pasal": [
       337
     ],
     "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
@@ -240,6 +309,9 @@
     "kandidat_pasal": [
       373
     ],
+    "pasal": [
+      373
+    ],
     "bab": "BAB X - TINDAK PIDANA KETERANGAN PALSU DI ATAS SUMPAH",
     "catatan": "Keterangan palsu di atas sumpah.",
     "status": "belum ditinjau"
@@ -249,6 +321,9 @@
     "pertanyaan": "Apa hukumannya kalau memalsukan surat perjanjian atau surat utang supaya terlihat asli?",
     "gaya": "santai",
     "kandidat_pasal": [
+      391
+    ],
+    "pasal": [
       391
     ],
     "bab": "BAB XIII - TINDAK PIDANA PEMALSUAN SURAT",
@@ -262,6 +337,9 @@
     "kandidat_pasal": [
       407
     ],
+    "pasal": [
+      407
+    ],
     "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
     "catatan": "Produksi/penyebaran/perdagangan pornografi; ayat (2) pengecualian seni, budaya, kesehatan, ilmu pengetahuan.",
     "status": "belum ditinjau"
@@ -271,6 +349,9 @@
     "pertanyaan": "Kalau orang yang sudah menikah selingkuh dan berhubungan badan dengan orang lain, bisa dipidana nggak, dan siapa yang berhak melapor?",
     "gaya": "santai",
     "kandidat_pasal": [
+      411
+    ],
+    "pasal": [
       411
     ],
     "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
@@ -284,6 +365,9 @@
     "kandidat_pasal": [
       412
     ],
+    "pasal": [
+      412
+    ],
     "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
     "catatan": "Kohabitasi; delik aduan.",
     "status": "belum ditinjau"
@@ -295,6 +379,9 @@
     "kandidat_pasal": [
       428
     ],
+    "pasal": [
+      428
+    ],
     "bab": "BAB XVI - TINDAK PIDANA PENELANTARAN ORANG",
     "catatan": "Penelantaran orang yang wajib dinafkahi/dirawat.",
     "status": "belum ditinjau"
@@ -304,6 +391,9 @@
     "pertanyaan": "Ada orang tenggelam di sungai, saya cuma melihat dan tidak menolong karena malas basah, lalu dia meninggal. Apakah saya bisa dipidana?",
     "gaya": "cerita",
     "kandidat_pasal": [
+      432
+    ],
+    "pasal": [
       432
     ],
     "bab": "BAB XVI - TINDAK PIDANA PENELANTARAN ORANG",
@@ -318,6 +408,11 @@
       433,
       434
     ],
+    "pasal": [
+      433,
+      434
+    ],
+    "mode": "any",
     "bab": "BAB XVII - TINDAK PIDANA PENGHINAAN",
     "catatan": "433 pencemaran lisan/tertulis; 434 jika tidak dapat membuktikan tuduhan (fitnah).",
     "status": "belum ditinjau"
@@ -327,6 +422,9 @@
     "pertanyaan": "Apakah dokter atau pengacara yang membocorkan rahasia yang wajib dijaganya karena profesi dapat dipidana?",
     "gaya": "formal",
     "kandidat_pasal": [
+      443
+    ],
+    "pasal": [
       443
     ],
     "bab": "BAB XVIII - TINDAK PIDANA PEMBUKAAN RAHASIA",
@@ -340,6 +438,9 @@
     "kandidat_pasal": [
       455
     ],
+    "pasal": [
+      455
+    ],
     "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
     "catatan": "Perdagangan orang: perekrutan/pengiriman dengan penipuan/jeratan utang untuk tujuan eksploitasi.",
     "status": "belum ditinjau"
@@ -349,6 +450,9 @@
     "pertanyaan": "Hukuman buat orang yang membunuh orang lain itu maksimal berapa tahun?",
     "gaya": "santai",
     "kandidat_pasal": [
+      458
+    ],
+    "pasal": [
       458
     ],
     "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
@@ -363,6 +467,11 @@
       458,
       459
     ],
+    "pasal": [
+      458,
+      459
+    ],
+    "mode": "all",
     "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
     "catatan": "458 pembunuhan; 459 pembunuhan berencana (pasangan yang mudah tertukar).",
     "status": "belum ditinjau"
@@ -372,6 +481,9 @@
     "pertanyaan": "Seorang perempuan korban perkosaan menggugurkan kandungannya saat hamil 10 minggu. Apakah dia tetap dipidana?",
     "gaya": "cerita",
     "kandidat_pasal": [
+      463
+    ],
+    "pasal": [
       463
     ],
     "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
@@ -386,6 +498,11 @@
       466,
       468
     ],
+    "pasal": [
+      466,
+      468
+    ],
+    "mode": "any",
     "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
     "catatan": "466 ayat (2) penganiayaan yang mengakibatkan luka berat; 468 penganiayaan berat. Definisi Luka Berat di Pasal 155.",
     "status": "belum ditinjau"
@@ -395,6 +512,9 @@
     "pertanyaan": "Perkosaan itu ancaman hukumannya maksimal berapa tahun?",
     "gaya": "santai",
     "kandidat_pasal": [
+      473
+    ],
+    "pasal": [
       473
     ],
     "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
@@ -408,6 +528,9 @@
     "kandidat_pasal": [
       474
     ],
+    "pasal": [
+      474
+    ],
     "bab": "BAB XXIII - TINDAK PIDANA YANG MENGAKIBATKAN MATI ATAU LUKA KARENA KEALPAAN",
     "catatan": "Kealpaan yang mengakibatkan orang lain luka; bisa beririsan dengan UU lalu lintas.",
     "status": "belum ditinjau"
@@ -417,6 +540,9 @@
     "pertanyaan": "Ngambil barang orang lain tanpa izin buat dimiliki sendiri, hukumannya berapa lama?",
     "gaya": "santai",
     "kandidat_pasal": [
+      476
+    ],
+    "pasal": [
       476
     ],
     "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
@@ -430,6 +556,9 @@
     "kandidat_pasal": [
       477
     ],
+    "pasal": [
+      477
+    ],
     "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
     "catatan": "Pencurian dengan pemberatan (daftar huruf a dst.).",
     "status": "belum ditinjau"
@@ -439,6 +568,9 @@
     "pertanyaan": "Saya dijambret di jalan, pelakunya menodongkan pisau dan mengambil tas saya. Itu pencurian biasa atau ada pasal yang lebih berat?",
     "gaya": "cerita",
     "kandidat_pasal": [
+      479
+    ],
+    "pasal": [
       479
     ],
     "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
@@ -452,6 +584,9 @@
     "kandidat_pasal": [
       481
     ],
+    "pasal": [
+      481
+    ],
     "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
     "catatan": "Pencurian dalam lingkungan keluarga: tidak dituntut atau hanya atas pengaduan.",
     "status": "belum ditinjau"
@@ -463,19 +598,25 @@
     "kandidat_pasal": [
       482
     ],
+    "pasal": [
+      482
+    ],
     "bab": "BAB XXV - TINDAK PIDANA PEMERASAN DAN PENGANCAMAN",
     "catatan": "Pemerasan dengan kekerasan atau ancaman kekerasan.",
     "status": "belum ditinjau"
   },
   {
     "id": "g43",
-    "pertanyaan": "Barang titipan teman malah saya jual dan uangnya saya pakai sendiri, itu pidananya apa?",
-    "gaya": "santai",
+    "pertanyaan": "Tetangga saya sedang dicari polisi karena kasus penipuan, lalu minta disembunyikan di rumah saya beberapa hari dan saya mengiyakan. Apakah saya bisa ikut dipidana?",
+    "gaya": "cerita",
     "kandidat_pasal": [
-      486
+      282
     ],
-    "bab": "BAB XXVI - TINDAK PIDANA PENGGELAPAN",
-    "catatan": "Penggelapan (barang dalam kekuasaan bukan karena tindak pidana).",
+    "pasal": [
+      282
+    ],
+    "bab": "BAB VI - TINDAK PIDANA TERHADAP PROSES PERADILAN",
+    "catatan": "Menyembunyikan pelaku tindak pidana atau membantunya lolos dari proses peradilan; ayat (3) pengecualian untuk keluarga sedarah/semenda tertentu.",
     "status": "belum ditinjau"
   },
   {
@@ -483,6 +624,9 @@
     "pertanyaan": "Saya sudah transfer uang ke penjual online yang janji mengirim barang, tapi barangnya tidak pernah datang dan akun saya diblokir. Bisa dipidana apa?",
     "gaya": "cerita",
     "kandidat_pasal": [
+      492
+    ],
+    "pasal": [
       492
     ],
     "bab": "BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
@@ -496,6 +640,9 @@
     "kandidat_pasal": [
       521
     ],
+    "pasal": [
+      521
+    ],
     "bab": "BAB XXIX - TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG",
     "catatan": "Perusakan barang; ayat (2) kerugian tidak lebih dari Rp500.000.",
     "status": "belum ditinjau"
@@ -507,19 +654,25 @@
     "kandidat_pasal": [
       529
     ],
+    "pasal": [
+      529
+    ],
     "bab": "BAB XXX - TINDAK PIDANA JABATAN",
     "catatan": "Pejabat yang memaksa pengakuan/keterangan dalam perkara pidana.",
     "status": "belum ditinjau"
   },
   {
     "id": "g47",
-    "pertanyaan": "Beli HP murah yang ternyata barang curian, padahal sudah curiga, kena pidana juga nggak?",
+    "pertanyaan": "Menikah lagi padahal belum bercerai dari istri pertama, bisa dipidana nggak?",
     "gaya": "santai",
     "kandidat_pasal": [
-      591
+      402
     ],
-    "bab": "BAB XXXIII - TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",
-    "catatan": "Penadahan: diketahui atau patut diduga berasal dari tindak pidana.",
+    "pasal": [
+      402
+    ],
+    "bab": "BAB XIV - TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN",
+    "catatan": "Perkawinan padahal diketahui ada perkawinan yang menjadi penghalang sah (bigami); ayat (2) lebih berat jika penghalang itu disembunyikan dari pihak lain.",
     "status": "belum ditinjau"
   },
   {
@@ -527,6 +680,9 @@
     "pertanyaan": "Apa ancaman pidana bagi setiap orang yang secara melawan hukum memperkaya diri sendiri atau orang lain sehingga merugikan keuangan negara?",
     "gaya": "formal",
     "kandidat_pasal": [
+      603
+    ],
+    "pasal": [
       603
     ],
     "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
@@ -541,6 +697,11 @@
       605,
       606
     ],
+    "pasal": [
+      605,
+      606
+    ],
+    "mode": "any",
     "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
     "catatan": "605 pemberian untuk berbuat/tidak berbuat bertentangan dengan kewajiban; 606 hadiah/janji karena jabatan, pemberi dan penerima.",
     "status": "belum ditinjau"
@@ -550,6 +711,9 @@
     "pertanyaan": "Kalau kedapatan menyimpan narkotika golongan I tanpa izin, ancamannya berapa tahun?",
     "gaya": "santai",
     "kandidat_pasal": [
+      609
+    ],
+    "pasal": [
       609
     ],
     "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",

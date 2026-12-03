@@ -1,0 +1,13 @@
+varian,pre,metode,reranker,hit@1,hit@3,hit@5,hit@10,recall@1,recall@3,recall@5,recall@10,mrr
+-,tanpa,bm25,tanpa,0.38,0.46,0.5,0.56,0.37,0.45,0.49,0.55,0.4378
+-,tanpa,semantic,tanpa,0.6,0.82,0.86,0.88,0.59,0.81,0.86,0.88,0.7215
+-,tanpa,hybrid,tanpa,0.54,0.58,0.64,0.7,0.52,0.57,0.63,0.7,0.5772
+v1_fewshot,rewrite,bm25,tanpa,0.66,0.7,0.74,0.86,0.62,0.66,0.7,0.82,0.7056
+v1_fewshot,rewrite,semantic,tanpa,0.6,0.76,0.8,0.86,0.57,0.72,0.78,0.86,0.6917
+v1_fewshot,rewrite,hybrid,tanpa,0.72,0.78,0.82,0.94,0.68,0.74,0.79,0.91,0.7662
+v1_fewshot,expand,bm25,tanpa,0.62,0.76,0.86,0.88,0.59,0.75,0.84,0.86,0.7119
+v1_fewshot,expand,semantic,tanpa,0.76,0.92,0.94,0.98,0.73,0.89,0.92,0.98,0.8435
+v1_fewshot,expand,hybrid,tanpa,0.74,0.84,0.92,0.98,0.71,0.82,0.9,0.97,0.8117
+v1_fewshot,rewrite+expand,bm25,tanpa,0.72,0.78,0.84,0.9,0.68,0.75,0.82,0.88,0.7688
+v1_fewshot,rewrite+expand,semantic,tanpa,0.68,0.84,0.86,0.92,0.64,0.8,0.84,0.92,0.767
+v1_fewshot,rewrite+expand,hybrid,tanpa,0.78,0.86,0.92,0.96,0.74,0.83,0.9,0.95,0.8354

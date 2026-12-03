@@ -1,0 +1,4 @@
+id,faithfulness,answer_relevancy,llm_context_precision_with_reference,context_recall
+g01,1.0,0.6014511182339274,0.9999999999,1.0
+g02,1.0,0.48816536200186,0.99999999995,1.0
+g03,1.0,0.7492123753398442,0.9999999999,0.5
