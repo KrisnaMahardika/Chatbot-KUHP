@@ -1,0 +1,5 @@
+﻿;BM25;Semantic;Hybrid
+Faithfulness;0,922;0,860;0,889
+Answer relevancy;0,728;0,748;0,725
+Context precision;0,853;0,870;0,870
+Context recall;0,953;0,942;0,942

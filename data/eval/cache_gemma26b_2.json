@@ -1,0 +1,308 @@
+{
+  "model": "gemma4:26b",
+  "varian": {
+    "v1_fewshot": {
+      "k01": {
+        "pertanyaan": "Seorang pria mengambil dompet milik orang lain secara diam-diam di dalam angkutan umum",
+        "rewrite": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk memiliki Barang tersebut secara melawan hukum",
+        "expand": "Seorang pria mengambil dompet milik orang lain secara diam-diam di dalam angkutan umum pencurian, mengambil barang milik orang lain, sebagian atau seluruhnya milik orang lain",
+        "rewrite_expand": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk memiliki Barang tersebut secara melawan hukum pencurian"
+      },
+      "k02": {
+        "pertanyaan": "Seseorang dengan sengaja memukul orang lain hingga mengalami luka-luka menggunakan benda tumpul",
+        "rewrite": "Setiap Orang yang dengan sengaja melakukan penganiayaan yang mengakibatkan luka-luka dengan menggunakan benda tumpul",
+        "expand": "Seseorang dengan sengaja memukul orang lain hingga mengalami luka-luka menggunakan benda tumpul penganiayaan, menyebabkan luka-luka, menggunakan kekerasan",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja melakukan penganiayaan yang mengakibatkan luka-luka dengan menggunakan benda tumpul"
+      },
+      "k03": {
+        "pertanyaan": "Seorang pegawai negeri menerima sejumlah uang dari kontraktor sebagai imbalan untuk memenangkan proyek pengadaan barang",
+        "rewrite": "Setiap Orang yang merupakan Pegawai Negeri yang menerima hadiah atau janji karena melakukan atau tidak melakukan sesuatu dalam jabatannya yang bertentangan dengan kewajibannya",
+        "expand": "Seorang pegawai negeri menerima sejumlah uang dari kontraktor sebagai imbalan untuk memenangkan proyek pengadaan barang suap, janji atau pemberian, penyelenggara negara",
+        "rewrite_expand": "Setiap Orang yang merupakan Pegawai Negeri yang menerima hadiah atau janji karena melakukan atau tidak melakukan sesuatu dalam jabatannya yang bertentangan dengan kewajibannya suap"
+      },
+      "k04": {
+        "pertanyaan": "Seorang pria merampas tas seorang wanita di jalan sambil mengancam dengan senjata tajam",
+        "rewrite": "Setiap Orang yang dengan maksud untuk memiliki suatu Barang secara melawan hukum, mengambil sesuatu Barang yang sebagian atau seluruhnya milik orang lain, yang dilakukan dengan penggunaan Kekerasan atau ancaman Kekerasan.",
+        "expand": "Seorang pria merampas tas seorang wanita di jalan sambil mengancam dengan senjata tajam pencurian dengan kekerasan, menggunakan kekerasan, mengambil barang milik orang lain",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk memiliki suatu Barang secara melawan hukum, mengambil sesuatu Barang yang sebagian atau seluruhnya milik orang lain, yang dilakukan dengan penggunaan Kekerasan atau ancaman Kekerasan. pencurian dengan kekerasan, menggunakan kekerasan"
+      },
+      "k05": {
+        "pertanyaan": "Dua orang pria bersama-sama menggiring seekor sapi milik peternak keluar dari kandangnya lalu menjualnya tanpa sepengetahuan pemiliknya",
+        "rewrite": "Setiap Orang yang secara bersama-sama mengambil seekor ternak milik orang lain dengan maksud untuk memiliki secara melawan hukum",
+        "expand": "Dua orang pria bersama-sama menggiring seekor sapi milik peternak keluar dari kandangnya lalu menjualnya tanpa sepengetahuan pemiliknya pencurian, mengambil barang, secara bersekutu",
+        "rewrite_expand": "Setiap Orang yang secara bersama-sama mengambil seekor ternak milik orang lain dengan maksud untuk memiliki secara melawan hukum pencurian, mengambil hewan ternak"
+      },
+      "k06": {
+        "pertanyaan": "Pada tengah malam seorang pria mencongkel jendela sebuah rumah, masuk tanpa diketahui penghuninya, lalu membawa kabur televisi dan perhiasan",
+        "rewrite": "Setiap Orang yang dengan maksud untuk memiliki secara melawan hukum suatu Barang yang sebagian atau seluruhnya milik orang lain, masuk ke dalam rumah dengan cara merusak atau mencongkel jendela pada malam hari",
+        "expand": "Pada tengah malam seorang pria mencongkel jendela sebuah rumah, masuk tanpa diketahui penghuninya, lalu membawa kabur televisi dan perhiasan pencurian dengan pemberatan, masuk ke dalam rumah, pada waktu malam hari",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk memiliki secara melawan hukum suatu Barang yang sebagian atau seluruhnya milik orang lain, masuk ke dalam rumah dengan cara merusak atau mencongkel jendela pada malam hari pencurian"
+      },
+      "k07": {
+        "pertanyaan": "Seorang pemuda memetik setandan pisang seharga delapan puluh ribu rupiah dari kebun terbuka milik warga dan membawanya pulang untuk dimiliki",
+        "rewrite": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana",
+        "expand": "Seorang pemuda memetik setandan pisang seharga delapan puluh ribu rupiah dari kebun terbuka milik warga dan membawanya pulang untuk dimiliki pencurian, mengambil suatu barang, secara melawan hukum",
+        "rewrite_expand": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana penggelapan, memiliki secara melawan hukum"
+      },
+      "k08": {
+        "pertanyaan": "Seorang anak yang sudah dewasa mengambil uang simpanan ibunya dari lemari tanpa izin untuk membeli telepon genggam baru",
+        "rewrite": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana",
+        "expand": "Seorang anak yang sudah dewasa mengambil uang simpanan ibunya dari lemari tanpa izin untuk membeli telepon genggam baru pencurian, dalam keluarga, barang milik orang lain",
+        "rewrite_expand": "Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan karena Tindak Pidana penggelapan, memiliki secara melawan hukum"
+      },
+      "k09": {
+        "pertanyaan": "Sekelompok pria mendatangi pemilik warung dan mengancam akan memukulinya jika ia tidak menyerahkan sejumlah uang setiap minggu",
+        "rewrite": "Setiap Orang yang secara bersama-sama dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan ancaman kekerasan, memaksa orang supaya memberikan sesuatu",
+        "expand": "Sekelompok pria mendatangi pemilik warung dan mengancam akan memukulinya jika ia tidak menyerahkan sejumlah uang setiap minggu pemerasan, dengan kekerasan, secara melawan hukum",
+        "rewrite_expand": "Setiap Orang yang secara bersama-sama dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan ancaman kekerasan, memaksa orang supaya memberikan sesuatu pemerasan"
+      },
+      "k10": {
+        "pertanyaan": "Seorang kasir toko memakai uang hasil penjualan yang dipegangnya karena pekerjaannya untuk melunasi keperluan pribadi",
+        "rewrite": "Setiap Orang yang dengan sengaja memiliki barang yang seluruhnya atau sebagian milik orang lain yang ada dalam kekuasaannya bukan karena kejahatan, yang dilakukan oleh pegawai atau karena jabatan",
+        "expand": "Seorang kasir toko memakai uang hasil penjualan yang dipegangnya karena pekerjaannya untuk melunasi keperluan pribadi penggelapan, karena jabatan, memiliki barang milik orang lain",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja memiliki barang yang seluruhnya atau sebagian milik orang lain yang ada dalam kekuasaannya bukan karena kejahatan, yang dilakukan oleh pegawai atau karena jabatan penggelapan dalam jabatan"
+      },
+      "k11": {
+        "pertanyaan": "Seorang wanita mengaku sebagai agen resmi dan membujuk beberapa orang menyetorkan uang untuk investasi yang sebenarnya tidak pernah ada",
+        "rewrite": "Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan menggunakan martabat palsu atau tipu muslihat, menggerakkan orang lain untuk menyerahkan suatu Barang",
+        "expand": "Seorang wanita mengaku sebagai agen resmi dan membujuk beberapa orang menyetorkan uang untuk investasi yang sebenarnya tidak pernah ada penipuan, tipu muslihat, rangkaian kebohongan",
+        "rewrite_expand": "Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan menggunakan martabat palsu atau tipu muslihat, menggerakkan orang lain untuk menyerahkan suatu Barang penipuan"
+      },
+      "k12": {
+        "pertanyaan": "Seorang pedagang mengirimkan beras berkualitas rendah dengan timbangan kurang, padahal pembeli telah memesan dan membayar beras premium",
+        "rewrite": "Setiap Orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, dalam kegiatan perdagangan, menyerahkan barang yang tidak sesuai dengan jenis, kualitas, kuantitas, atau ukuran yang telah diperjanjikan",
+        "expand": "Seorang pedagang mengirimkan beras berkualitas rendah dengan timbangan kurang, padahal pembeli telah memesan dan membayar beras premium penipuan, tipu muslihat, rangkaian kebohongan",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, dalam kegiatan perdagangan, menyerahkan barang yang tidak sesuai dengan jenis, kualitas, kuantitas, atau ukuran yang telah diperjanjikan penipuan"
+      },
+      "k13": {
+        "pertanyaan": "Seorang pemilik bengkel berulang kali membeli sepeda motor hasil curian dengan harga sangat murah lalu menyimpannya di gudang",
+        "rewrite": "Setiap Orang yang membeli atau menguasai Barang yang diketahui atau patut diduga diperoleh dari Tindak Pidana",
+        "expand": "Seorang pemilik bengkel berulang kali membeli sepeda motor hasil curian dengan harga sangat murah lalu menyimpannya di gudang penadahan, diketahui atau patut diduga, menguasai barang kejahatan",
+        "rewrite_expand": "Setiap Orang yang membeli atau menguasai Barang yang diketahui atau patut diduga diperoleh dari Tindak Pidana penadahan"
+      },
+      "k14": {
+        "pertanyaan": "Karena kesal setelah ditegur, seorang pria melempar batu hingga kaca depan mobil tetangganya pecah",
+        "rewrite": "Setiap Orang yang dengan sengaja merusak barang milik orang lain",
+        "expand": "Karena kesal setelah ditegur, seorang pria melempar batu hingga kaca depan mobil tetangganya pecah perusakan barang, menghancurkan atau merusak, milik orang lain",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja merusak barang milik orang lain perusakan barang, tanpa hak, menghancurkan"
+      },
+      "k15": {
+        "pertanyaan": "Setelah beberapa hari menyusun rencana dan menunggu di sebuah gang, seorang pria menghajar rekan kerjanya hingga memar dan lecet",
+        "rewrite": "Setiap Orang yang dengan rencana terlebih dahulu melakukan penganiayaan terhadap orang lain",
+        "expand": "Setelah beberapa hari menyusun rencana dan menunggu di sebuah gang, seorang pria menghajar rekan kerjanya hingga memar dan lecet penganiayaan, menyebabkan rasa sakit, luka ringan",
+        "rewrite_expand": "Setiap Orang yang dengan rencana terlebih dahulu melakukan penganiayaan terhadap orang lain penganiayaan berencana, niat jahat, menyakiti tubuh"
+      },
+      "k16": {
+        "pertanyaan": "Seorang pria menyiramkan air keras ke wajah mantan kekasihnya dengan maksud membuatnya cacat, hingga korban kehilangan penglihatan pada satu mata",
+        "rewrite": "Setiap Orang yang melakukan penganiayaan yang mengakibatkan luka berat pada orang lain",
+        "expand": "Seorang pria menyiramkan air keras ke wajah mantan kekasihnya dengan maksud membuatnya cacat, hingga korban kehilangan penglihatan pada satu mata penganiayaan berat, melukai berat, menyebabkan cacat berat",
+        "rewrite_expand": "Setiap Orang yang melakukan penganiayaan yang mengakibatkan luka berat pada orang lain"
+      },
+      "k17": {
+        "pertanyaan": "Saat cekcok di pasar, seorang pria menampar pedagang lain, tetapi korban tidak sakit dan tetap bisa berjualan seperti biasa",
+        "rewrite": "Setiap Orang yang melakukan penganiayaan yang tidak menimbulkan penyakit atau halangan untuk menjalankan pekerjaan atau jabatan",
+        "expand": "Saat cekcok di pasar, seorang pria menampar pedagang lain, tetapi korban tidak sakit dan tetap bisa berjualan seperti biasa penganiayaan ringan, gangguan kesehatan, menghalangi pelaksanaan pekerjaan",
+        "rewrite_expand": "Setiap Orang yang melakukan penganiayaan yang tidak menimbulkan penyakit atau halangan untuk menjalankan pekerjaan atau jabatan penganiayaan ringan, tidak menghalangi pekerjaan"
+      },
+      "k18": {
+        "pertanyaan": "Dua kelompok pemuda terlibat perkelahian massal di jalan hingga salah satu orang yang terlibat meninggal dunia",
+        "rewrite": "Setiap Orang yang melakukan perkelahian massal yang mengakibatkan kematian orang lain",
+        "expand": "Dua kelompok pemuda terlibat perkelahian massal di jalan hingga salah satu orang yang terlibat meninggal dunia pengeroyokan, menyebabkan kematian, bersama-sama melakukan kekerasan",
+        "rewrite_expand": "Setiap Orang yang melakukan perkelahian massal yang mengakibatkan kematian orang lain"
+      },
+      "k19": {
+        "pertanyaan": "Lima orang secara terang-terangan mengeroyok seorang pria di depan keramaian terminal hingga korban terluka",
+        "rewrite": "Setiap Orang yang secara bersama-sama melakukan penganiayaan yang mengakibatkan luka pada tubuh",
+        "expand": "Lima orang secara terang-terangan mengeroyok seorang pria di depan keramaian terminal hingga korban terluka penganiayaan, secara bersama-sama",
+        "rewrite_expand": "Setiap Orang yang secara bersama-sama melakukan penganiayaan yang mengakibatkan luka pada tubuh"
+      },
+      "k20": {
+        "pertanyaan": "Seorang pria yang tersulut emosi saat bertengkar langsung menikam lawannya hingga tewas di tempat",
+        "rewrite": "Setiap Orang yang dengan sengaja merampas nyawa Orang lain",
+        "expand": "Seorang pria yang tersulut emosi saat bertengkar langsung menikam lawannya hingga tewas di tempat pembunuhan, merampas nyawa orang lain, dengan sengaja",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja merampas nyawa Orang lain pembunuhan"
+      },
+      "k21": {
+        "pertanyaan": "Seorang istri membeli racun seminggu sebelumnya, lalu mencampurkannya ke dalam kopi suaminya hingga suaminya meninggal",
+        "rewrite": "Setiap Orang yang dengan rencana terlebih dahulu merampas nyawa orang lain",
+        "expand": "Seorang istri membeli racun seminggu sebelumnya, lalu mencampurkannya ke dalam kopi suaminya hingga suaminya meninggal pembunuhan berencana, dengan rencana terlebih dahulu, merampas nyawa orang lain",
+        "rewrite_expand": "Setiap Orang yang dengan rencana terlebih dahulu merampas nyawa orang lain pembunuhan berencana"
+      },
+      "k22": {
+        "pertanyaan": "Seorang mandor lalai memasang pengaman di lokasi proyek sehingga material bangunan jatuh dan menewaskan seorang pejalan kaki",
+        "rewrite": "Setiap Orang yang karena kealpaannya menyebabkan orang lain mati",
+        "expand": "Seorang mandor lalai memasang pengaman di lokasi proyek sehingga material bangunan jatuh dan menewaskan seorang pejalan kaki kealpaan, karena kealpaannya, menyebabkan kematian",
+        "rewrite_expand": "Setiap Orang yang karena kealpaannya menyebabkan orang lain mati kealpaan menyebabkan kematian, karena kelalaiannya"
+      },
+      "k23": {
+        "pertanyaan": "Seorang penagih utang mengurung seorang debitur di dalam gudang selama tiga hari sampai keluarganya datang membayar",
+        "rewrite": "Setiap Orang yang dengan maksud untuk merampas kemerdekaan seseorang, menempatkan seseorang dalam keadaan tidak bebas atau mengurung orang tersebut",
+        "expand": "Seorang penagih utang mengurung seorang debitur di dalam gudang selama tiga hari sampai keluarganya datang membayar perampasan kemerdekaan, merampas kemerdekaan seseorang, menempatkan di bawah kekuasaan",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk merampas kemerdekaan seseorang, menempatkan seseorang dalam keadaan tidak bebas atau mengurung orang tersebut perampasan kemerdekaan"
+      },
+      "k24": {
+        "pertanyaan": "Seorang pria memaksa tetangganya menandatangani surat pernyataan pencabutan keberatan dengan mengancam akan memukulnya",
+        "rewrite": "Setiap Orang yang dengan ancaman kekerasan memaksa orang lain untuk menandatangani suatu surat pernyataan pencabutan keberatan",
+        "expand": "Seorang pria memaksa tetangganya menandatangani surat pernyataan pencabutan keberatan dengan mengancam akan memukulnya pemerasan, ancaman kekerasan, memaksa orang lain",
+        "rewrite_expand": "Setiap Orang yang dengan ancaman kekerasan memaksa orang lain untuk menandatangani suatu surat pernyataan pencabutan keberatan pemerasan, menguntungkan diri sendiri, melawan hukum"
+      },
+      "k25": {
+        "pertanyaan": "Seorang pria mengirim pesan tertulis kepada mantan atasannya berisi ancaman akan membunuhnya",
+        "rewrite": "Setiap Orang yang mengirimkan pesan tertulis yang berisi ancaman akan membunuh",
+        "expand": "Seorang pria mengirim pesan tertulis kepada mantan atasannya berisi ancaman akan membunuhnya pengancaman, ancaman kekerasan, menimbulkan rasa takut",
+        "rewrite_expand": "Setiap Orang yang mengirimkan pesan tertulis yang berisi ancaman akan membunuh pengancaman, sarana elektronik, kekerasan"
+      },
+      "k26": {
+        "pertanyaan": "Seorang pria dewasa membawa pergi seorang siswi SMA tanpa kemauan orang tuanya, meskipun siswi itu setuju ikut, dengan maksud menguasainya",
+        "rewrite": "Setiap Orang yang membawa lari atau membawa pergi seorang anak tanpa kemauan orang tua atau wali dengan maksud untuk menempatkan anak tersebut di bawah kekuasaannya atau kekuasaan orang lain secara melawan hukum",
+        "expand": "Seorang pria dewasa membawa pergi seorang siswi SMA tanpa kemauan orang tuanya, meskipun siswi itu setuju ikut, dengan maksud menguasainya penculikan, menempatkan seseorang, secara melawan hukum",
+        "rewrite_expand": "Setiap Orang yang membawa lari atau membawa pergi seorang anak tanpa kemauan orang tua atau wali dengan maksud untuk menempatkan anak tersebut di bawah kekuasaannya atau kekuasaan orang lain secara melawan hukum penculikan"
+      },
+      "k27": {
+        "pertanyaan": "Seorang perantara merekrut gadis desa dengan janji bekerja di restoran, lalu menampung dan mengirim mereka untuk dieksploitasi di tempat hiburan",
+        "rewrite": "Setiap Orang yang merekrut, menampung, atau mengirimkan seseorang dengan maksud untuk dieksploitasi melalui janji pekerjaan",
+        "expand": "Seorang perantara merekrut gadis desa dengan janji bekerja di restoran, lalu menampung dan mengirim mereka untuk dieksploitasi di tempat hiburan perdagangan orang, merekrut atau menampung, eksploitasi seksual",
+        "rewrite_expand": "Setiap Orang yang merekrut, menampung, atau mengirimkan seseorang dengan maksud untuk dieksploitasi melalui janji pekerjaan perdagangan orang, eksploitasi"
+      },
+      "k28": {
+        "pertanyaan": "Seorang pria dengan sengaja memperlihatkan alat kelaminnya kepada para penumpang yang sedang menunggu di halte",
+        "rewrite": "Setiap Orang yang dengan sengaja memperlihatkan alat kelaminnya di muka umum",
+        "expand": "Seorang pria dengan sengaja memperlihatkan alat kelaminnya kepada para penumpang yang sedang menunggu di halte perbuatan cabul, di muka umum, melanggar kesusilaan",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja memperlihatkan alat kelaminnya di muka umum perbuatan cabul, melanggar kesusilaan, norma kesusilaan"
+      },
+      "k29": {
+        "pertanyaan": "Di dalam bus, seorang penumpang secara paksa meraba bagian tubuh sensitif penumpang lain sambil mengancamnya agar diam",
+        "rewrite": "Setiap Orang yang dengan kekerasan atau ancaman kekerasan melakukan perbuatan cabul terhadap orang lain",
+        "expand": "Di dalam bus, seorang penumpang secara paksa meraba bagian tubuh sensitif penumpang lain sambil mengancamnya agar diam pelecehan seksual, perbuatan cabul, tanpa persetujuan",
+        "rewrite_expand": "Setiap Orang yang dengan kekerasan atau ancaman kekerasan melakukan perbuatan cabul terhadap orang lain pemerkosaan"
+      },
+      "k30": {
+        "pertanyaan": "Seorang pria memaksa seorang perempuan dewasa bersetubuh dengannya disertai kekerasan dan ancaman",
+        "rewrite": "Setiap Orang yang dengan kekerasan atau ancaman kekerasan melakukan persetubuhan dengan perempuan",
+        "expand": "Seorang pria memaksa seorang perempuan dewasa bersetubuh dengannya disertai kekerasan dan ancaman pemerkosaan, kekerasan atau ancaman kekerasan, persetubuhan dengan perempuan",
+        "rewrite_expand": "Setiap Orang yang dengan kekerasan atau ancaman kekerasan melakukan persetubuhan dengan perempuan pemerkosaan"
+      },
+      "k31": {
+        "pertanyaan": "Seorang pria menjadikan rumahnya tempat bermain kartu taruhan yang terbuka untuk umum tanpa izin dan mengambil keuntungan setiap malam",
+        "rewrite": "Setiap Orang yang menjadikan suatu tempat sebagai tempat untuk melakukan perjudian yang terbuka untuk umum dengan maksud untuk memperoleh keuntungan",
+        "expand": "Seorang pria menjadikan rumahnya tempat bermain kartu taruhan yang terbuka untuk umum tanpa izin dan mengambil keuntungan setiap malam perjudian, mengadakan permainan judi, menyelenggarakan perjudian",
+        "rewrite_expand": "Setiap Orang yang menjadikan suatu tempat sebagai tempat untuk melakukan perjudian yang terbuka untuk umum dengan maksud untuk memperoleh keuntungan"
+      },
+      "k32": {
+        "pertanyaan": "Seorang wanita menempelkan selebaran di papan pengumuman pasar yang menuduh pedagang lain memakai bahan berbahaya agar diketahui umum",
+        "rewrite": "Setiap Orang yang dengan maksud untuk menyerang kehormatan atau nama baik seseorang, menyiarkan atau menempelkan tulisan yang berisi tuduhan agar diketahui umum",
+        "expand": "Seorang wanita menempelkan selebaran di papan pengumuman pasar yang menuduh pedagang lain memakai bahan berbahaya agar diketahui umum pencemaran, menyerang kehormatan, nama baik",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk menyerang kehormatan atau nama baik seseorang, menyiarkan atau menempelkan tulisan yang berisi tuduhan agar diketahui umum pencemaran"
+      },
+      "k33": {
+        "pertanyaan": "Seorang pengendara memaki petugas parkir dengan kata-kata kasar yang merendahkan di depan orang banyak tanpa menuduhkan perbuatan apa pun",
+        "rewrite": "Setiap Orang yang melakukan penghinaan di muka umum tanpa menuduhkan suatu perbuatan",
+        "expand": "Seorang pengendara memaki petugas parkir dengan kata-kata kasar yang merendahkan di depan orang banyak tanpa menuduhkan perbuatan apa pun penghinaan, di muka umum, menghina dengan kata-kata",
+        "rewrite_expand": "Setiap Orang yang melakukan penghinaan di muka umum tanpa menuduhkan suatu perbuatan lisan atau tulisan"
+      },
+      "k34": {
+        "pertanyaan": "Seorang pengusaha mengirim surat pengaduan kepada polisi berisi tuduhan karangan bahwa saingannya melakukan kejahatan, sehingga nama baik saingannya tercoreng",
+        "rewrite": "Setiap Orang yang dengan maksud untuk menyerang kehormatan atau nama baik seseorang, menyampaikan laporan atau pengaduan kepada pihak berwenang yang berisi tuduhan palsu",
+        "expand": "Seorang pengusaha mengirim surat pengaduan kepada polisi berisi tuduhan karangan bahwa saingannya melakukan kejahatan, sehingga nama baik saingannya tercoreng fitnah, laporan palsu",
+        "rewrite_expand": "Setiap Orang yang dengan maksud untuk menyerang kehormatan atau nama baik seseorang, menyampaikan laporan atau pengaduan kepada pihak berwenang yang berisi tuduhan palsu fitnah"
+      },
+      "k35": {
+        "pertanyaan": "Seorang karyawan diam-diam memasukkan barang milik kantor ke dalam tas rekannya supaya rekannya disangka sebagai pencuri",
+        "rewrite": "Setiap Orang yang menempatkan suatu Barang dalam kekuasaan orang lain dengan maksud agar orang tersebut dituduh melakukan Tindak Pidana",
+        "expand": "Seorang karyawan diam-diam memasukkan barang milik kantor ke dalam tas rekannya supaya rekannya disangka sebagai pencuri fitnah, menempatkan barang milik orang lain, maksud untuk menjatuhkan kehormatan",
+        "rewrite_expand": "Setiap Orang yang menempatkan suatu Barang dalam kekuasaan orang lain dengan maksud agar orang tersebut dituduh melakukan Tindak Pidana pengaduan palsu"
+      },
+      "k36": {
+        "pertanyaan": "Seorang pemuda melapor ke kantor polisi bahwa sepeda motornya dirampas begal, padahal kejadian itu tidak pernah ada",
+        "rewrite": "Setiap Orang yang mengadukan atau memberitahukan kepada pejabat yang berwenang bahwa telah terjadi suatu Tindak Pidana, padahal ia mengetahui bahwa Tindak Pidana tersebut tidak terjadi",
+        "expand": "Seorang pemuda melapor ke kantor polisi bahwa sepeda motornya dirampas begal, padahal kejadian itu tidak pernah ada laporan palsu, memberikan keterangan palsu, mengadukan bukan merupakan tindak pidana",
+        "rewrite_expand": "Setiap Orang yang mengadukan atau memberitahukan kepada pejabat yang berwenang bahwa telah terjadi suatu Tindak Pidana, padahal ia mengetahui bahwa Tindak Pidana tersebut tidak terjadi pengaduan palsu, laporan palsu"
+      },
+      "k37": {
+        "pertanyaan": "Seorang karyawan meniru tanda tangan atasannya pada surat kuasa untuk mencairkan dana perusahaan",
+        "rewrite": "Setiap Orang yang membuat surat palsu atau memalsukan surat yang dapat menimbulkan sesuatu hak, yang sebagian atau seluruhnya terdiri dari angka, huruf, atau tanda tangan, dengan maksud untuk menggunakan surat tersebut seolah-olah asli dan tidak dipalsu.",
+        "expand": "Seorang karyawan meniru tanda tangan atasannya pada surat kuasa untuk mencairkan dana perusahaan pemalsuan, memalsukan surat, tanda tangan palsu",
+        "rewrite_expand": "Setiap Orang yang membuat surat palsu atau memalsukan surat yang dapat menimbulkan sesuatu hak, yang sebagian atau seluruhnya terdiri dari angka, huruf, atau tanda tangan, dengan maksud untuk menggunakan surat tersebut seolah-olah asli dan tidak dipalsu. pemalsuan surat"
+      },
+      "k38": {
+        "pertanyaan": "Seorang pembeli membayar belanjaan di warung memakai beberapa lembar uang seratus ribuan yang ia tahu palsu",
+        "rewrite": "Setiap Orang yang menggunakan uang palsu",
+        "expand": "Seorang pembeli membayar belanjaan di warung memakai beberapa lembar uang seratus ribuan yang ia tahu palsu pemalsuan uang, menggunakan uang palsu, mengetahui uang palsu",
+        "rewrite_expand": "Setiap Orang yang menggunakan uang palsu pemalsuan uang, uang yang menyerupai mata uang"
+      },
+      "k39": {
+        "pertanyaan": "Seorang pria memanjat pagar dan masuk ke pekarangan tertutup rumah warga tanpa izin, lalu menolak pergi walaupun sudah diminta pemiliknya",
+        "rewrite": "Setiap Orang yang masuk ke dalam pekarangan tertutup milik orang lain tanpa hak dan tidak meninggalkan tempat tersebut setelah diminta oleh orang yang berhak",
+        "expand": "Seorang pria memanjat pagar dan masuk ke pekarangan tertutup rumah warga tanpa izin, lalu menolak pergi walaupun sudah diminta pemiliknya memasuki pekarangan",
+        "rewrite_expand": "Setiap Orang yang masuk ke dalam pekarangan tertutup milik orang lain tanpa hak dan tidak meninggalkan tempat tersebut setelah diminta oleh orang yang berhak memasuki pekarangan"
+      },
+      "k40": {
+        "pertanyaan": "Seorang warga menyebarkan kabar penjarahan yang ia tahu bohong di media sosial sehingga terjadi kerusuhan di lingkungannya",
+        "rewrite": "Setiap Orang yang menyebarkan berita bohong yang diketahui atau patut diduga bahwa berita tersebut bohong sehingga menimbulkan kerusuhan",
+        "expand": "Seorang warga menyebarkan kabar penjarahan yang ia tahu bohong di media sosial sehingga terjadi kerusuhan di lingkungannya penyebaran berita bohong, menimbulkan kerusuhan, mengganggu ketertiban umum",
+        "rewrite_expand": "Setiap Orang yang menyebarkan berita bohong yang diketahui atau patut diduga bahwa berita tersebut bohong sehingga menimbulkan kerusuhan penyebaran berita bohong"
+      },
+      "k41": {
+        "pertanyaan": "Seorang mahasiswa membobol sistem komputer kampus tanpa izin untuk melihat dan mengunduh data nilai",
+        "rewrite": "Setiap Orang yang tanpa hak mengakses Sistem Elektronik untuk memperoleh Informasi Elektronik",
+        "expand": "Seorang mahasiswa membobol sistem komputer kampus tanpa izin untuk melihat dan mengunduh data nilai akses ilegal, melawan hukum, memperoleh akses",
+        "rewrite_expand": "Setiap Orang yang tanpa hak mengakses Sistem Elektronik untuk memperoleh Informasi Elektronik akses ilegal"
+      },
+      "k42": {
+        "pertanyaan": "Seorang pekerja membuang puntung rokok sembarangan di dekat tumpukan kardus sehingga gudang terbakar dan membahayakan rumah di sekitarnya",
+        "rewrite": "Setiap Orang yang karena kealpaannya menyebabkan kebakaran yang membahayakan nyawa atau barang milik orang lain",
+        "expand": "Seorang pekerja membuang puntung rokok sembarangan di dekat tumpukan kardus sehingga gudang terbakar dan membahayakan rumah di sekitarnya kelalaian menyebabkan kebakaran, karena kesalahan, membahayakan nyawa atau harta benda",
+        "rewrite_expand": "Setiap Orang yang karena kealpaannya menyebabkan kebakaran yang membahayakan nyawa atau barang milik orang lain kelalaian"
+      },
+      "k43": {
+        "pertanyaan": "Seorang pria memukuli anjing tetangganya dengan balok kayu tanpa alasan yang patut hingga hewan itu cacat",
+        "rewrite": "Setiap Orang yang menyiksa hewan sehingga mengakibatkan hewan tersebut mengalami cacat",
+        "expand": "Seorang pria memukuli anjing tetangganya dengan balok kayu tanpa alasan yang patut hingga hewan itu cacat penganiayaan hewan, menyiksa hewan",
+        "rewrite_expand": "Setiap Orang yang menyiksa hewan sehingga mengakibatkan hewan tersebut mengalami cacat penganiayaan hewan, menyebabkan cacat"
+      },
+      "k44": {
+        "pertanyaan": "Dalam sebuah aksi, seorang peserta sengaja menginjak-injak dan membakar bendera Merah Putih untuk merendahkan kehormatannya",
+        "rewrite": "Setiap Orang yang dengan sengaja menginjak-injak dan membakar Bendera Negara dengan maksud untuk merendahkan kehormatannya",
+        "expand": "Dalam sebuah aksi, seorang peserta sengaja menginjak-injak dan membakar bendera Merah Putih untuk merendahkan kehormatannya penghinaan terhadap lambang negara, merusak lambang negara, menghina kehormatan negara",
+        "rewrite_expand": "Setiap Orang yang dengan sengaja menginjak-injak dan membakar Bendera Negara dengan maksud untuk merendahkan kehormatannya penghinaan terhadap bendera negara, merendahkan kehormatan bendera negara, menghina lambang negara"
+      },
+      "k45": {
+        "pertanyaan": "Seorang pria menyembunyikan temannya yang sedang dicari polisi karena kasus perampokan di rumah kontrakannya",
+        "rewrite": "Setiap Orang yang menyembunyikan pelaku Tindak Pidana dengan maksud agar orang tersebut terhindar dari penyidikan, penuntutan, atau pemeriksaan di sidang pengadilan",
+        "expand": "Seorang pria menyembunyikan temannya yang sedang dicari polisi karena kasus perampokan di rumah kontrakannya menyembunyikan pelaku, membantu melarikan diri",
+        "rewrite_expand": "Setiap Orang yang menyembunyikan pelaku Tindak Pidana dengan maksud agar orang tersebut terhindar dari penyidikan, penuntutan, atau pemeriksaan di sidang pengadilan penghalangan, menghindari penyidikan"
+      },
+      "k46": {
+        "pertanyaan": "Seorang ayah meninggalkan anaknya yang berusia tiga tahun di teras panti asuhan lalu pergi untuk melepaskan tanggung jawab",
+        "rewrite": "Setiap Orang yang menelantarkan anak yang belum berusia 18 (delapan belas) tahun, padahal ia mempunyai kewajiban menurut hukum untuk merawat, memelihara, mendidik, atau melindungi anak tersebut.",
+        "expand": "Seorang ayah meninggalkan anaknya yang berusia tiga tahun di teras panti asuhan lalu pergi untuk melepaskan tanggung jawab penelantaran, tidak memberikan perawatan, dalam keadaan tidak berdaya",
+        "rewrite_expand": "Setiap Orang yang menelantarkan anak yang belum berusia 18 (delapan belas) tahun, padahal ia mempunyai kewajiban menurut hukum untuk merawat, memelihara, mendidik, atau melindungi anak tersebut. penelantaran, dalam pengawasan, tidak berdaya"
+      },
+      "k47": {
+        "pertanyaan": "Saat hendak ditertibkan oleh petugas yang sedang menjalankan tugas sah, seorang pria mendorong dan mengancam akan memukul petugas tersebut",
+        "rewrite": "Setiap Orang yang melakukan kekerasan atau ancaman kekerasan terhadap pejabat yang sedang menjalankan tugas sah",
+        "expand": "Saat hendak ditertibkan oleh petugas yang sedang menjalankan tugas sah, seorang pria mendorong dan mengancam akan memukul petugas tersebut perlawanan terhadap pejabat, kekerasan terhadap pejabat, melakukan perlawanan",
+        "rewrite_expand": "Setiap Orang yang melakukan kekerasan atau ancaman kekerasan terhadap pejabat yang sedang menjalankan tugas sah perlawanan terhadap pejabat"
+      },
+      "k48": {
+        "pertanyaan": "Seorang kepala dinas menyalahgunakan kewenangannya dengan menunjuk perusahaan milik kerabatnya sebagai pelaksana proyek sehingga keuangan negara dirugikan",
+        "rewrite": "Setiap Orang yang menyalahgunakan kewenangan dengan menunjuk perusahaan milik kerabatnya sebagai pelaksana proyek sehingga merugikan keuangan negara",
+        "expand": "Seorang kepala dinas menyalahgunakan kewenangannya dengan menunjuk perusahaan milik kerabatnya sebagai pelaksana proyek sehingga keuangan negara dirugikan korupsi, menyalahgunakan kewenangan, merugikan keuangan negara",
+        "rewrite_expand": "Setiap Orang yang menyalahgunakan kewenangan dengan menunjuk perusahaan milik kerabatnya sebagai pelaksana proyek sehingga merugikan keuangan negara korupsi, menguntungkan diri sendiri, melawan hukum"
+      },
+      "k49": {
+        "pertanyaan": "Seorang pria menerima uang yang ia tahu hasil korupsi saudaranya, lalu memakainya untuk membeli rumah atas nama orang lain guna menyamarkan asal-usulnya",
+        "rewrite": "Setiap Orang yang menerima Harta Kekayaan yang diketahuinya merupakan hasil Tindak Pidana, kemudian menggunakan Harta Kekayaan tersebut untuk membeli suatu benda atas nama orang lain dengan maksud menyembunyikan atau menyamarkan asal-usul Harta Kekayaan tersebut.",
+        "expand": "Seorang pria menerima uang yang ia tahu hasil korupsi saudaranya, lalu memakainya untuk membeli rumah atas nama orang lain guna menyamarkan asal-usulnya pencucian uang, menyamarkan asal-usul, hasil tindak pidana",
+        "rewrite_expand": "Setiap Orang yang menerima Harta Kekayaan yang diketahuinya merupakan hasil Tindak Pidana, kemudian menggunakan Harta Kekayaan tersebut untuk membeli suatu benda atas nama orang lain dengan maksud menyembunyikan atau menyamarkan asal-usul Harta Kekayaan tersebut. pencucian uang"
+      },
+      "k50": {
+        "pertanyaan": "Saat digeledah, seorang pemuda kedapatan menyimpan beberapa paket kecil sabu di saku celananya tanpa hak",
+        "rewrite": "Setiap Orang yang tanpa hak menyimpan Narkotika",
+        "expand": "Saat digeledah, seorang pemuda kedapatan menyimpan beberapa paket kecil sabu di saku celananya tanpa hak kepemilikan narkotika, tanpa hak atau melawan hukum, menguasai narkotika",
+        "rewrite_expand": "Setiap Orang yang tanpa hak menyimpan Narkotika kepemilikan narkotika"
+      }
+    }
+  },
+  "diperbarui": "2026-12-04T20:00:03"
+}

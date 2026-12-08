@@ -1,0 +1,7 @@
+﻿Gaya (n);Metrik;BM25;Semantic;Hybrid
+Formal (12);Faithfulness;1,000;0,972;0,986
+Formal (12);Answer relevancy;0,856;0,864;0,841
+Cerita (14);Faithfulness;0,804;0,657;0,724
+Cerita (14);Answer relevancy;0,661;0,680;0,668
+Santai (20);Faithfulness;0,957;0,936;0,947
+Santai (20);Answer relevancy;0,698;0,727;0,696

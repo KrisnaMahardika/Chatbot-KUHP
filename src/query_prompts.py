@@ -312,7 +312,7 @@ _TOKEN = re.compile(r"[a-z0-9]+")
 _ISTILAH_UMUM = {"tindak pidana", "hukum pidana", "pidana", "pasal", "kuhp", "hukum"}
 _LABEL_AWAL = re.compile(r"^\s*(kalimat formal|kalimat|jawaban|hasil|istilah)\s*:\s*", re.IGNORECASE)
 _PRESIKS = re.compile(r"^\s*(?:[-*•]+|\d+[.)])\s*")
-_BATAS_REWRITE = 10000  # karakter; lebih panjang dari ini dianggap model mengoceh
+_BATAS_REWRITE = 1000  # karakter; lebih panjang dari ini dianggap model mengoceh
 _BATAS_KATA_ISTILAH = 8
 
 

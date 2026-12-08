@@ -1,0 +1,712 @@
+[
+  {
+    "id": "k01",
+    "pertanyaan": "Seorang pria mengambil dompet milik orang lain secara diam-diam di dalam angkutan umum",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      476
+    ],
+    "pasal": [
+      476
+    ],
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian; tidak ada kekerasan sehingga bukan 479.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k02",
+    "pertanyaan": "Seseorang dengan sengaja memukul orang lain hingga mengalami luka-luka menggunakan benda tumpul",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      466
+    ],
+    "pasal": [
+      466
+    ],
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Penganiayaan ayat (1). Jika lukanya tergolong Luka Berat: 466 ayat (2) atau 468. Penjelasan pasal ini disentuh UU 1/2026; cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k03",
+    "pertanyaan": "Seorang pegawai negeri menerima sejumlah uang dari kontraktor sebagai imbalan untuk memenangkan proyek pengadaan barang",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      605,
+      606
+    ],
+    "pasal": [
+      605,
+      606
+    ],
+    "mode": "any",
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "605 ayat (2) paling dekat (berbuat bertentangan dengan kewajiban); 606 ayat (2) penerimaan karena jabatan. Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k04",
+    "pertanyaan": "Seorang pria merampas tas seorang wanita di jalan sambil mengancam dengan senjata tajam",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      479
+    ],
+    "pasal": [
+      479
+    ],
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian dengan ancaman kekerasan; ayat (2) huruf a jika di jalan umum.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k05",
+    "pertanyaan": "Dua orang pria bersama-sama menggiring seekor sapi milik peternak keluar dari kandangnya lalu menjualnya tanpa sepengetahuan pemiliknya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      477
+    ],
+    "pasal": [
+      477
+    ],
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Ayat (1) huruf c (ternak) dan huruf g (bersama-sama dan bersekutu).",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k06",
+    "pertanyaan": "Pada tengah malam seorang pria mencongkel jendela sebuah rumah, masuk tanpa diketahui penghuninya, lalu membawa kabur televisi dan perhiasan",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      477
+    ],
+    "pasal": [
+      477
+    ],
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Ayat (1) huruf e dan f; ayat (2) gabungan keduanya.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k07",
+    "pertanyaan": "Seorang pemuda memetik setandan pisang seharga delapan puluh ribu rupiah dari kebun terbuka milik warga dan membawanya pulang untuk dimiliki",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      478
+    ],
+    "pasal": [
+      478
+    ],
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "Pencurian ringan: di luar rumah/pekarangan tertutup, nilai tidak lebih dari Rp500.000. 476 hanya pembanding.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k08",
+    "pertanyaan": "Seorang anak yang sudah dewasa mengambil uang simpanan ibunya dari lemari tanpa izin untuk membeli telepon genggam baru",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      476,
+      481
+    ],
+    "pasal": [
+      476,
+      481
+    ],
+    "mode": "all",
+    "bab": "BAB XXIV - TINDAK PIDANA PENCURIAN",
+    "catatan": "476 perbuatan pokok; 481 ayat (2) pencurian dalam keluarga hanya dituntut atas pengaduan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k09",
+    "pertanyaan": "Sekelompok pria mendatangi pemilik warung dan mengancam akan memukulinya jika ia tidak menyerahkan sejumlah uang setiap minggu",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      482
+    ],
+    "pasal": [
+      482
+    ],
+    "bab": "BAB XXV - TINDAK PIDANA PEMERASAN DAN PENGANCAMAN",
+    "catatan": "Pemerasan dengan ancaman kekerasan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k10",
+    "pertanyaan": "Seorang kasir toko memakai uang hasil penjualan yang dipegangnya karena pekerjaannya untuk melunasi keperluan pribadi",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      488
+    ],
+    "pasal": [
+      488
+    ],
+    "bab": "BAB XXVI - TINDAK PIDANA PENGGELAPAN",
+    "catatan": "Penggelapan dalam hubungan kerja. 486 (penggelapan pokok) sengaja tidak dimasukkan karena dipakai sebagai contoh few-shot.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k11",
+    "pertanyaan": "Seorang wanita mengaku sebagai agen resmi dan membujuk beberapa orang menyetorkan uang untuk investasi yang sebenarnya tidak pernah ada",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      492
+    ],
+    "pasal": [
+      492
+    ],
+    "bab": "BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
+    "catatan": "Penipuan: kedudukan palsu dan rangkaian kata bohong.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k12",
+    "pertanyaan": "Seorang pedagang mengirimkan beras berkualitas rendah dengan timbangan kurang, padahal pembeli telah memesan dan membayar beras premium",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      493
+    ],
+    "pasal": [
+      493
+    ],
+    "bab": "BAB XXVII - TINDAK PIDANA PERBUATAN CURANG",
+    "catatan": "Penjual menipu pembeli tentang jenis, keadaan, atau banyaknya barang. 492 mungkin diperdebatkan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k13",
+    "pertanyaan": "Seorang pemilik bengkel berulang kali membeli sepeda motor hasil curian dengan harga sangat murah lalu menyimpannya di gudang",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      592
+    ],
+    "pasal": [
+      592
+    ],
+    "bab": "BAB XXXIII - TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",
+    "catatan": "Penadahan yang dijadikan kebiasaan. 591 (penadahan pokok) sengaja tidak dimasukkan karena dipakai sebagai contoh few-shot.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k14",
+    "pertanyaan": "Karena kesal setelah ditegur, seorang pria melempar batu hingga kaca depan mobil tetangganya pecah",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      521
+    ],
+    "pasal": [
+      521
+    ],
+    "bab": "BAB XXIX - TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG",
+    "catatan": "Perusakan barang; ayat (2) jika kerugian tidak lebih dari Rp500.000. Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k15",
+    "pertanyaan": "Setelah beberapa hari menyusun rencana dan menunggu di sebuah gang, seorang pria menghajar rekan kerjanya hingga memar dan lecet",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      467
+    ],
+    "pasal": [
+      467
+    ],
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Penganiayaan dengan rencana lebih dahulu.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k16",
+    "pertanyaan": "Seorang pria menyiramkan air keras ke wajah mantan kekasihnya dengan maksud membuatnya cacat, hingga korban kehilangan penglihatan pada satu mata",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      468,
+      470
+    ],
+    "pasal": [
+      468
+    ],
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Penganiayaan berat. Ahli hukum menentukan apakah 470 huruf b (pemberatan karena bahan berbahaya) ikut dimasukkan; 469 tidak dipakai karena tidak ada unsur rencana di kasus.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k17",
+    "pertanyaan": "Saat cekcok di pasar, seorang pria menampar pedagang lain, tetapi korban tidak sakit dan tetap bisa berjualan seperti biasa",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      471
+    ],
+    "pasal": [
+      471
+    ],
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Penganiayaan ringan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k18",
+    "pertanyaan": "Dua kelompok pemuda terlibat perkelahian massal di jalan hingga salah satu orang yang terlibat meninggal dunia",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      472
+    ],
+    "pasal": [
+      472
+    ],
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Turut serta dalam perkelahian yang mengakibatkan mati. 262 dapat diperdebatkan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k19",
+    "pertanyaan": "Lima orang secara terang-terangan mengeroyok seorang pria di depan keramaian terminal hingga korban terluka",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      262
+    ],
+    "pasal": [
+      262
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Kekerasan di muka umum dengan tenaga bersama; ayat (2) jika mengakibatkan luka.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k20",
+    "pertanyaan": "Seorang pria yang tersulut emosi saat bertengkar langsung menikam lawannya hingga tewas di tempat",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      458
+    ],
+    "pasal": [
+      458
+    ],
+    "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
+    "catatan": "Pembunuhan tanpa rencana. Penjelasan pasal ini disentuh UU 1/2026; cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k21",
+    "pertanyaan": "Seorang istri membeli racun seminggu sebelumnya, lalu mencampurkannya ke dalam kopi suaminya hingga suaminya meninggal",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      459
+    ],
+    "pasal": [
+      459
+    ],
+    "bab": "BAB XXI - TINDAK PIDANA TERHADAP NYAWA DAN JANIN",
+    "catatan": "Pembunuhan berencana. 458 ayat (2) (korban suami) hanya pembanding.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k22",
+    "pertanyaan": "Seorang mandor lalai memasang pengaman di lokasi proyek sehingga material bangunan jatuh dan menewaskan seorang pejalan kaki",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      474,
+      475
+    ],
+    "pasal": [
+      474,
+      475
+    ],
+    "mode": "all",
+    "bab": "BAB XXIII - TINDAK PIDANA YANG MENGAKIBATKAN MATI ATAU LUKA KARENA KEALPAAN",
+    "catatan": "474 ayat (3) kealpaan mengakibatkan mati; 475 pemberatan karena dilakukan dalam menjalankan pekerjaan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k23",
+    "pertanyaan": "Seorang penagih utang mengurung seorang debitur di dalam gudang selama tiga hari sampai keluarganya datang membayar",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      446
+    ],
+    "pasal": [
+      446
+    ],
+    "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
+    "catatan": "Perampasan kemerdekaan secara melawan hukum. 451 dan 482 dapat diperdebatkan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k24",
+    "pertanyaan": "Seorang pria memaksa tetangganya menandatangani surat pernyataan pencabutan keberatan dengan mengancam akan memukulnya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      448
+    ],
+    "pasal": [
+      448
+    ],
+    "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
+    "catatan": "Pemaksaan dengan ancaman kekerasan, ayat (1) huruf a.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k25",
+    "pertanyaan": "Seorang pria mengirim pesan tertulis kepada mantan atasannya berisi ancaman akan membunuhnya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      449
+    ],
+    "pasal": [
+      449
+    ],
+    "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
+    "catatan": "Ancaman tindak pidana terhadap nyawa; ayat (2) tertulis dengan syarat tertentu.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k26",
+    "pertanyaan": "Seorang pria dewasa membawa pergi seorang siswi SMA tanpa kemauan orang tuanya, meskipun siswi itu setuju ikut, dengan maksud menguasainya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      454
+    ],
+    "pasal": [
+      454
+    ],
+    "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
+    "catatan": "Melarikan anak; delik aduan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k27",
+    "pertanyaan": "Seorang perantara merekrut gadis desa dengan janji bekerja di restoran, lalu menampung dan mengirim mereka untuk dieksploitasi di tempat hiburan",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      455
+    ],
+    "pasal": [
+      455
+    ],
+    "bab": "BAB XIX - TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG",
+    "catatan": "Perdagangan orang. Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k28",
+    "pertanyaan": "Seorang pria dengan sengaja memperlihatkan alat kelaminnya kepada para penumpang yang sedang menunggu di halte",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      406
+    ],
+    "pasal": [
+      406
+    ],
+    "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
+    "catatan": "Melanggar kesusilaan di muka umum.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k29",
+    "pertanyaan": "Di dalam bus, seorang penumpang secara paksa meraba bagian tubuh sensitif penumpang lain sambil mengancamnya agar diam",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      414
+    ],
+    "pasal": [
+      414
+    ],
+    "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
+    "catatan": "Perbuatan cabul secara paksa, ayat (1) huruf b.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k30",
+    "pertanyaan": "Seorang pria memaksa seorang perempuan dewasa bersetubuh dengannya disertai kekerasan dan ancaman",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      473
+    ],
+    "pasal": [
+      473
+    ],
+    "bab": "BAB XXII - TINDAK PIDANA TERHADAP TUBUH",
+    "catatan": "Perkosaan, ayat (1). Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k31",
+    "pertanyaan": "Seorang pria menjadikan rumahnya tempat bermain kartu taruhan yang terbuka untuk umum tanpa izin dan mengambil keuntungan setiap malam",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      426
+    ],
+    "pasal": [
+      426
+    ],
+    "bab": "BAB XV - TINDAK PIDANA KESUSILAAN",
+    "catatan": "Menawarkan atau memberi kesempatan main judi tanpa izin. 427 untuk pemainnya.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k32",
+    "pertanyaan": "Seorang wanita menempelkan selebaran di papan pengumuman pasar yang menuduh pedagang lain memakai bahan berbahaya agar diketahui umum",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      433
+    ],
+    "pasal": [
+      433
+    ],
+    "bab": "BAB XVII - TINDAK PIDANA PENGHINAAN",
+    "catatan": "Pencemaran tertulis, ayat (2). 434 relevan jika diberi kesempatan membuktikan dan gagal. Penjelasan pasal ini disentuh UU 1/2026; cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k33",
+    "pertanyaan": "Seorang pengendara memaki petugas parkir dengan kata-kata kasar yang merendahkan di depan orang banyak tanpa menuduhkan perbuatan apa pun",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      436
+    ],
+    "pasal": [
+      436
+    ],
+    "bab": "BAB XVII - TINDAK PIDANA PENGHINAAN",
+    "catatan": "Penghinaan ringan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k34",
+    "pertanyaan": "Seorang pengusaha mengirim surat pengaduan kepada polisi berisi tuduhan karangan bahwa saingannya melakukan kejahatan, sehingga nama baik saingannya tercoreng",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      437
+    ],
+    "pasal": [
+      437
+    ],
+    "bab": "BAB XVII - TINDAK PIDANA PENGHINAAN",
+    "catatan": "Pengaduan fitnah. 361 dapat diperdebatkan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k35",
+    "pertanyaan": "Seorang karyawan diam-diam memasukkan barang milik kantor ke dalam tas rekannya supaya rekannya disangka sebagai pencuri",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      438
+    ],
+    "pasal": [
+      438
+    ],
+    "bab": "BAB XVII - TINDAK PIDANA PENGHINAAN",
+    "catatan": "Menimbulkan persangkaan palsu melalui perbuatan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k36",
+    "pertanyaan": "Seorang pemuda melapor ke kantor polisi bahwa sepeda motornya dirampas begal, padahal kejadian itu tidak pernah ada",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      361
+    ],
+    "pasal": [
+      361
+    ],
+    "bab": "BAB IX - TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN",
+    "catatan": "Laporan tentang tindak pidana yang diketahui tidak terjadi.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k37",
+    "pertanyaan": "Seorang karyawan meniru tanda tangan atasannya pada surat kuasa untuk mencairkan dana perusahaan",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      391
+    ],
+    "pasal": [
+      391
+    ],
+    "bab": "BAB XIII - TINDAK PIDANA PEMALSUAN SURAT",
+    "catatan": "Pemalsuan surat; ayat (2) penggunaan surat palsu.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k38",
+    "pertanyaan": "Seorang pembeli membayar belanjaan di warung memakai beberapa lembar uang seratus ribuan yang ia tahu palsu",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      375
+    ],
+    "pasal": [
+      375
+    ],
+    "bab": "BAB XI - TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS",
+    "catatan": "Ayat (2) membelanjakan mata uang palsu. Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k39",
+    "pertanyaan": "Seorang pria memanjat pagar dan masuk ke pekarangan tertutup rumah warga tanpa izin, lalu menolak pergi walaupun sudah diminta pemiliknya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      257
+    ],
+    "pasal": [
+      257
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Memaksa masuk pekarangan; ayat (2) masuk dengan memanjat.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k40",
+    "pertanyaan": "Seorang warga menyebarkan kabar penjarahan yang ia tahu bohong di media sosial sehingga terjadi kerusuhan di lingkungannya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      263
+    ],
+    "pasal": [
+      263
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Berita bohong yang mengakibatkan kerusuhan, ayat (1). Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k41",
+    "pertanyaan": "Seorang mahasiswa membobol sistem komputer kampus tanpa izin untuk melihat dan mengunduh data nilai",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      332
+    ],
+    "pasal": [
+      332
+    ],
+    "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
+    "catatan": "Akses ilegal; ayat (2) tujuan memperoleh informasi, ayat (3) jika menembus pengamanan. Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k42",
+    "pertanyaan": "Seorang pekerja membuang puntung rokok sembarangan di dekat tumpukan kardus sehingga gudang terbakar dan membahayakan rumah di sekitarnya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      311
+    ],
+    "pasal": [
+      311
+    ],
+    "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
+    "catatan": "Kebakaran karena kealpaan. 308 untuk yang bukan kealpaan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k43",
+    "pertanyaan": "Seorang pria memukuli anjing tetangganya dengan balok kayu tanpa alasan yang patut hingga hewan itu cacat",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      337
+    ],
+    "pasal": [
+      337
+    ],
+    "bab": "BAB VIII - TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",
+    "catatan": "Penganiayaan hewan; ayat (2) jika cacat atau mati.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k44",
+    "pertanyaan": "Dalam sebuah aksi, seorang peserta sengaja menginjak-injak dan membakar bendera Merah Putih untuk merendahkan kehormatannya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      234
+    ],
+    "pasal": [
+      234
+    ],
+    "bab": "BAB V - TINDAK PIDANA TERHADAP KETERTIBAN UMUM",
+    "catatan": "Penodaan bendera negara.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k45",
+    "pertanyaan": "Seorang pria menyembunyikan temannya yang sedang dicari polisi karena kasus perampokan di rumah kontrakannya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      282
+    ],
+    "pasal": [
+      282
+    ],
+    "bab": "BAB VI - TINDAK PIDANA TERHADAP PROSES PERADILAN",
+    "catatan": "Menyembunyikan pelaku; ayat (2) jika tindak pidana asal diancam 5 tahun atau lebih.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k46",
+    "pertanyaan": "Seorang ayah meninggalkan anaknya yang berusia tiga tahun di teras panti asuhan lalu pergi untuk melepaskan tanggung jawab",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      429
+    ],
+    "pasal": [
+      429
+    ],
+    "bab": "BAB XVI - TINDAK PIDANA PENELANTARAN ORANG",
+    "catatan": "Meninggalkan anak di bawah 7 tahun; ayat (3) pemberatan jika pelaku ayah atau ibu. 428 dapat diperdebatkan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k47",
+    "pertanyaan": "Saat hendak ditertibkan oleh petugas yang sedang menjalankan tugas sah, seorang pria mendorong dan mengancam akan memukul petugas tersebut",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      348
+    ],
+    "pasal": [
+      348
+    ],
+    "bab": "BAB IX - TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN",
+    "catatan": "Perlawanan terhadap pejabat. 347 untuk memaksa pejabat berbuat atau tidak berbuat.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k48",
+    "pertanyaan": "Seorang kepala dinas menyalahgunakan kewenangannya dengan menunjuk perusahaan milik kerabatnya sebagai pelaksana proyek sehingga keuangan negara dirugikan",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      604
+    ],
+    "pasal": [
+      604
+    ],
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "Penyalahgunaan kewenangan yang merugikan keuangan negara. 603 dapat diperdebatkan.",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k49",
+    "pertanyaan": "Seorang pria menerima uang yang ia tahu hasil korupsi saudaranya, lalu memakainya untuk membeli rumah atas nama orang lain guna menyamarkan asal-usulnya",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      607
+    ],
+    "pasal": [
+      607
+    ],
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "Pencucian uang, ayat (1).",
+    "status": "belum ditinjau"
+  },
+  {
+    "id": "k50",
+    "pertanyaan": "Saat digeledah, seorang pemuda kedapatan menyimpan beberapa paket kecil sabu di saku celananya tanpa hak",
+    "gaya": "deskripsi_kasus",
+    "kandidat_pasal": [
+      609
+    ],
+    "pasal": [
+      609
+    ],
+    "bab": "BAB XXXV - TINDAK PIDANA KHUSUS",
+    "catatan": "Menyimpan narkotika tanpa hak; sabu = golongan I bukan tanaman. Pasal ini disentuh UU 1/2026 (Penyesuaian Pidana); cocokkan dengan teks terbaru.",
+    "status": "belum ditinjau"
+  }
+]
