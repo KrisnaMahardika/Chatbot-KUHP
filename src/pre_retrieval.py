@@ -101,7 +101,8 @@ def pesan_berhenti(query: str, pasal_index: dict | None = None) -> str:
 #   - Kalau `content` kosong atau terpotong (done_reason "length"), panggilan itu diulang SEKALI
 #     tanpa berpikir, supaya pipeline tidak menerima string kosong. Galat lain (mis. server mati)
 #     tidak diulang.
-BERPIKIR = True
+BERPIKIR = False
+# BERPIKIR = True
 NUM_PREDICT = 4096
 # Semua tahap memakai num_ctx yang sama: kalau berbeda, Ollama biasanya memuat ulang model setiap
 # berpindah tahap (lambat untuk model 26B). generation.py memakai nilai yang sama.
@@ -139,6 +140,7 @@ def buat_llm(model: str = LLM_MODEL, **opsi) -> Runnable:
         "num_predict": NUM_PREDICT,
         **opsi,
     }
+    # return _dengan_cadangan(ChatOllama(**dasar, reasoning=BERPIKIR), ChatOllama(**dasar, reasoning=False))
     return _dengan_cadangan(ChatOllama(**dasar, reasoning=BERPIKIR), ChatOllama(**dasar, reasoning=False))
 
 

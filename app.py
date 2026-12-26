@@ -15,12 +15,15 @@ Empat hasil yang ditampilkan berbeda (GenerationResult.status):
 """
 from __future__ import annotations
 
+import html
 import re
 import sys
 import time
 import traceback
 import uuid
+from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 _SRC = str(Path(__file__).resolve().parent / "src")
 if _SRC not in sys.path:
@@ -68,352 +71,360 @@ NAMA_STATUS = {
 
 
 # ============================================================
-# TEMA DESAIN: "Hukum" (Navy · Emas · Kertas Ivory)
+# TEMA DESAIN: sidebar navy gelap · area utama putih · aksen biru
 # ============================================================
+
+NAMA_APLIKASI = "Chatbot KUHP"
+
+# Kartu contoh di halaman awal: (judul, pertanyaan yang dikirim saat diklik)
+KARTU = [
+    ("Pencurian", "Apa hukuman untuk orang yang mencuri motor?"),
+    ("Isi Pasal", "Apa isi pasal 476?"),
+    ("Penganiayaan", "Apa ancaman pidana untuk penganiayaan yang menyebabkan luka berat?"),
+    ("Penipuan", "Kapan suatu perbuatan dianggap penipuan?"),
+]
+
+# Ikon garis (Lucide, lisensi ISC), dipasang lewat CSS mask supaya warnanya bisa diatur
+_IKON = {
+    "scale": '<path d="M12 3v18"/><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"/><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M7 21h10"/>',
+    "berkas": '<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+    "buku": '<path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/>',
+    "perisai": '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+    "info": '<circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/>',
+    "obrolan": '<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/>',
+    "kirim": '<path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/><path d="M20.7 3.3 9.34 14.66"/>',
+    "gerigi": '<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/>',
+    "menu": '<path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>',
+    "plus": '<path d="M5 12h14"/><path d="M12 5v14"/>',
+}
+
+
+def _url_ikon(isi: str) -> str:
+    svg = (
+        "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' "
+        f"stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>{isi}</svg>"
+    )
+    return f'url("data:image/svg+xml,{quote(svg)}")'
+
+
+_VARIABEL_IKON = "".join(f"--i-{nama}:{_url_ikon(isi)};" for nama, isi in _IKON.items())
 
 TEMA_CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
-
 :root{
-    --navy-950:#0B1626;
-    --navy-900:#12213D;
-    --navy-800:#1B2E52;
-    --gold:#B8964F;
-    --gold-light:#D9C08A;
-    --ivory:#F6F3EA;
-    --paper:#FDFBF5;
-    --burgundy:#6E2A33;
-    --ink:#242527;
-    --hairline:#E1D6B8;
+    __IKON__
+    --biru:#2C5CF2;
+    --biru-muda:#EFF6FF;
+    --navy:#10172A;
+    --navy-2:#1F283B;
+    --teks:#1E293B;
+    --teks-2:#475569;
+    --teks-3:#64748B;
+    --garis:#E2E8F0;
+    --abu:#F3F3F5;
+    --huruf:ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-/* ---------- Dasar ---------- */
-html, body, .stApp, [data-testid="stMarkdownContainer"]{
-    font-family:'Lora', serif;
+/* ---------- Dasar (dipaksa terang, juga saat sistem memakai mode gelap) ---------- */
+html, body, .stApp{ color-scheme:light; }
+.stApp{ background:#fff; color:var(--teks); }
+.stApp, .stApp :is(p, li, h1, h2, h3, h4, label, button, textarea, input, table, summary){
+    font-family:var(--huruf);
 }
-html, body{
-    color:var(--ink);
+.stApp :is(p, li, h1, h2, h3, h4, label){ color:var(--teks); }
+[data-testid="stElementContainer"]:has([data-testid="stMarkdownContainer"] > style:only-child),
+[data-testid="stElementContainer"]:has(.tanda){ display:none; }
+.stMainBlockContainer, [data-testid="stMainBlockContainer"]{
+    max-width:800px;
+    padding:78px 16px 2rem 16px;
 }
-.stApp{
-    background:var(--ivory);
+
+/* Ikon: satu elemen kosong yang dipotong sesuai bentuk SVG */
+.ikon{
+    display:inline-block;
+    background:currentColor;
+    -webkit-mask:var(--bentuk) center / contain no-repeat;
+    mask:var(--bentuk) center / contain no-repeat;
 }
-.stApp :is(p, li, h1, h2, h3, h4, label){
-    color:var(--ink);
+.ikon-scale{ --bentuk:var(--i-scale); }
+.ikon-info{ --bentuk:var(--i-info); }
+
+/* ---------- Bar atas ---------- */
+[data-testid="stHeader"]{ background:transparent; height:61px; }
+[data-testid="stDecoration"]{ display:none; }
+/* header bawaan tembus klik (supaya tombol menu di bawahnya bisa ditekan), kecuali tombol miliknya sendiri */
+[data-testid="stHeader"], [data-testid="stHeader"] div{ pointer-events:none; }
+[data-testid="stHeader"] :is(button, a, [data-testid="stStatusWidget"]), [data-testid="stHeader"] :is(button, a) *{ pointer-events:auto; }
+.st-key-bar_atas{
+    position:fixed;
+    top:0; right:0; left:256px;
+    height:61px;
+    z-index:999980;
+    display:flex;
+    flex-direction:row !important;
+    flex-wrap:nowrap;
+    align-items:center;
+    gap:12px;
+    padding:0 200px 0 16px;
+    background:#fff;
+    border-bottom:1px solid var(--garis);
 }
-[data-testid="stHeader"]{
-    background:transparent;
+.st-key-bar_atas > div{ width:auto !important; flex:0 0 auto; }
+.st-key-bar_atas > div:last-child{ flex:1 1 auto; min-width:0; }
+.st-key-tombol_menu button{
+    width:36px; height:36px; min-height:36px; padding:0;
+    border:none; background:transparent; border-radius:8px;
 }
-[data-testid="stBottom"] > div{
-    background:var(--ivory);
+.st-key-tombol_menu button:hover{ background:var(--abu); }
+.st-key-tombol_menu button > div{ display:none; }
+.st-key-tombol_menu button::before{
+    content:""; width:20px; height:20px; background:var(--teks);
+    -webkit-mask:var(--i-menu) center / contain no-repeat; mask:var(--i-menu) center / contain no-repeat;
 }
-/* Jangan timpa font ikon Material Symbols (mis. panah expander),
-   kalau tidak teksnya akan muncul mentah seperti "keyboard_double_arrow_left" */
-[data-testid="stIconMaterial"],
-span[class*="material-symbols"],
-span[class*="material-icons"]{
-    font-family:'Material Symbols Outlined', 'Material Symbols Rounded', 'Material Icons' !important;
+.st-key-bar_atas [data-testid="stMarkdownContainer"]{ margin:0; }
+.judul-halaman{
+    font-size:16px; font-weight:600; color:var(--teks);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
 }
 
 /* ---------- Sidebar ---------- */
-[data-testid="stSidebar"]{
-    background:linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
-    border-right:1px solid var(--gold);
-}
-[data-testid="stSidebar"] *{
-    color:var(--ivory) !important;
-    font-family:'Inter', sans-serif;
-}
-[data-testid="stSidebar"] [data-testid="stIconMaterial"],
-[data-testid="stSidebar"] span[class*="material-symbols"],
-[data-testid="stSidebar"] span[class*="material-icons"]{
-    font-family:'Material Symbols Outlined', 'Material Symbols Rounded', 'Material Icons' !important;
-    color:var(--gold-light) !important;
-}
-.sidebar-emblem{
-    text-align:center;
-    padding:1.1rem 0 0.6rem 0;
-}
-.sidebar-emblem .mark{
-    font-size:2.1rem;
-    display:block;
-    filter:drop-shadow(0 0 6px rgba(184,150,79,0.45));
-}
-.sidebar-emblem .title{
-    font-family:'Playfair Display', serif;
-    font-weight:700;
-    font-size:1.02rem;
-    letter-spacing:.03em;
-    margin-top:.25rem;
-    color:var(--gold-light) !important;
-}
-.sidebar-emblem .subtitle{
-    font-size:.68rem;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:#9DAAC4 !important;
-}
-.sidebar-divider{
+[data-testid="stSidebar"]{ background:var(--navy); border:none; }
+.stApp:not(:has([data-testid="stExpandSidebarButton"])) section[data-testid="stSidebar"]:not([aria-expanded="false"]){ width:256px !important; min-width:256px !important; max-width:256px !important; }
+[data-testid="stSidebarResizeHandle"]{ display:none; }
+[data-testid="stSidebarContent"]{ padding-left:0; padding-right:0; scrollbar-gutter:auto; }
+[data-testid="stSidebarUserContent"]{ width:100%; padding:16px 16px 100px 16px; }
+[data-testid="stSidebarUserContent"] > div{ width:100%; }
+[data-testid="stSidebar"] [data-testid="stElementContainer"]:has(.tanda){ display:none; }
+[data-testid="stSidebar"] :is(p, span, div, strong){ color:#fff; }
+[data-testid="stSidebar"] button{
+    width:100%;
     border:none;
-    border-top:1px solid rgba(184,150,79,0.35);
-    margin:.9rem 0 .7rem 0;
-}
-.sidebar-section-label{
-    font-size:.7rem;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:#9DAAC4 !important;
-    margin:0 0 .4rem .1rem;
-    font-family:'Inter', sans-serif;
-}
-[data-testid="stSidebar"] .stButton button{
+    border-radius:8px;
     background:transparent;
-    border:1px solid rgba(184,150,79,0.4);
-    border-radius:6px;
     justify-content:flex-start;
     text-align:left;
-    font-size:.82rem;
-    padding:.5rem .7rem;
-    width:100%;
-    transition:all .15s ease;
 }
-[data-testid="stSidebar"] .stButton button p{
-    color:var(--ivory) !important;
-    text-align:left;
-}
-[data-testid="stSidebar"] .stButton button:hover{
-    background:rgba(184,150,79,0.15);
-    border-color:var(--gold);
-}
-[data-testid="stSidebar"] .stButton button:hover p{
-    color:var(--gold-light) !important;
-}
-:is([data-testid="stElementContainer"], [data-testid="element-container"]):has(.tanda-baru) + :is([data-testid="stElementContainer"], [data-testid="element-container"]) button{
-    background:var(--gold) !important;
-    border:none !important;
-}
-:is([data-testid="stElementContainer"], [data-testid="element-container"]):has(.tanda-baru) + :is([data-testid="stElementContainer"], [data-testid="element-container"]) button p{
-    color:var(--navy-950) !important;
-    font-weight:600;
-}
-:is([data-testid="stElementContainer"], [data-testid="element-container"]):has(.tanda-baru) + :is([data-testid="stElementContainer"], [data-testid="element-container"]) button:hover{
-    background:var(--gold-light) !important;
-}
-.history-empty{
-    font-size:.78rem;
-    color:#7C89A6 !important;
-    font-style:italic;
-    padding:.3rem .1rem;
-}
+[data-testid="stSidebar"] button:hover{ background:var(--navy-2); }
+[data-testid="stSidebar"] [class*="st-key-"]{ width:100%; }
+[data-testid="stSidebar"] [data-testid="stButton"],
+[data-testid="stSidebar"] [data-testid="stButton"] > div{ width:100%; }
 
-/* ---------- Header ---------- */
-.legal-header{
-    text-align:center;
-    padding:1.4rem 0 .6rem 0;
+/* Tombol konsultasi baru + garis pemisah di bawahnya */
+.st-key-konsultasi_baru{
+    border-bottom:1px solid var(--navy-2);
+    margin:0 -16px;
+    padding:0 16px 16px 16px;
+    width:calc(100% + 32px) !important;
+    max-width:none !important;
 }
-.legal-header .mark{
-    font-size:2.4rem;
+.st-key-konsultasi_baru button{ background:var(--navy-2); min-height:36px; gap:12px; padding:0 16px; }
+.st-key-konsultasi_baru button:hover{ background:#2A354C; }
+.st-key-konsultasi_baru button::before{
+    content:""; flex:0 0 16px; height:16px; background:#fff;
+    -webkit-mask:var(--i-plus) center / contain no-repeat; mask:var(--i-plus) center / contain no-repeat;
 }
-.legal-header h1{
-    font-family:'Playfair Display', serif;
-    font-weight:800;
-    font-size:2.1rem;
-    color:var(--navy-900) !important;
-    margin:.2rem 0 .15rem 0;
-    padding:0;
+.st-key-konsultasi_baru button > div, .st-key-konsultasi_baru button > div > span{ flex:0 0 auto !important; justify-content:flex-start !important; }
+.st-key-konsultasi_baru p{ font-size:14px; font-weight:500; }
+
+/* Daftar riwayat: ikon obrolan, judul, tanggal */
+.st-key-daftar_riwayat{ gap:4px; margin:0 -4px; width:calc(100% + 8px) !important; max-width:none !important; }
+.st-key-daftar_riwayat button{ align-items:center; gap:12px; padding:8px 8px; min-height:56px; }
+.st-key-daftar_riwayat button::before{
+    content:""; flex:0 0 16px; height:16px; background:#94A3B8;
+    -webkit-mask:var(--i-obrolan) center / contain no-repeat; mask:var(--i-obrolan) center / contain no-repeat;
 }
-.legal-header p{
-    font-family:'Lora', serif;
-    font-style:italic;
-    color:#5B5F6A !important;
-    font-size:.95rem;
-    margin:0;
+.st-key-daftar_riwayat button > div{ min-width:0; flex:1; justify-content:flex-start; }
+.st-key-daftar_riwayat button > div > span{ min-width:0; justify-content:flex-start; }
+.st-key-daftar_riwayat button [data-testid="stMarkdownContainer"]{ min-width:0; width:100%; }
+.st-key-daftar_riwayat button p{ font-size:12px; line-height:18px; color:#94A3B8; text-align:left; white-space:nowrap; }
+.st-key-daftar_riwayat button strong{
+    display:block; font-size:14px; line-height:20px; font-weight:600;
+    overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
 }
-.gold-rule{
-    width:120px;
-    height:3px;
-    margin:.8rem auto 1.4rem auto;
-    background:linear-gradient(90deg, transparent, var(--gold), transparent);
+[class*="st-key-aktif_"] button{ background:var(--navy-2); }
+
+/* Kaki sidebar: identitas aplikasi + tombol info */
+.st-key-kaki_sidebar{
+    position:fixed;
+    left:0; bottom:0;
+    width:256px !important;
+    height:85px;
+    display:flex;
+    flex-direction:row !important;
+    flex-wrap:nowrap;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 16px 0 28px;
+    background:var(--navy);
+    border-top:1px solid var(--navy-2);
 }
-.empty-state{
-    text-align:center;
-    padding:2.2rem 1rem;
-    color:#8B8F98;
+.st-key-kaki_sidebar > div{ width:auto !important; flex:0 0 auto; }
+.merek{ display:flex; align-items:center; gap:12px; }
+.merek .bulat{ width:32px; height:32px; border-radius:50%; background:var(--biru); display:flex; align-items:center; justify-content:center; }
+.merek .bulat .ikon{ width:16px; height:16px; }
+.merek .nama{ font-size:14px; font-weight:600; line-height:18px; }
+.merek .peran{ font-size:12px; line-height:16px; color:#94A3B8 !important; }
+.st-key-kaki_sidebar [data-testid="stPopover"] button{ width:32px; height:32px; min-height:32px; padding:0; justify-content:center; }
+.st-key-kaki_sidebar [data-testid="stPopover"] button > div{ display:none; }
+.st-key-kaki_sidebar [data-testid="stPopover"] button::before{
+    content:""; width:16px; height:16px; background:#CBD5E1;
+    -webkit-mask:var(--i-gerigi) center / contain no-repeat; mask:var(--i-gerigi) center / contain no-repeat;
 }
-.empty-state .ikon{
-    font-size:1.8rem;
+[data-testid="stPopoverBody"]{ background:#fff !important; border:1px solid var(--garis); }
+[data-testid="stPopoverBody"] :is(p, strong, li){ color:var(--teks) !important; font-size:13px; }
+
+/* ---------- Halaman awal ---------- */
+.st-key-halaman_awal{ gap:16px; }
+.hero{ text-align:center; padding-bottom:32px; }
+.hero .logo{
+    width:64px; height:64px; margin:0 auto 16px auto; border-radius:12px;
+    background:var(--biru); color:#fff; display:flex; align-items:center; justify-content:center;
 }
-.empty-state .teks{
-    font-family:'Lora', serif;
-    font-style:italic;
-    margin-top:.4rem;
+.hero .logo .ikon{ width:32px; height:32px; }
+.hero .judul{ font-size:36px; line-height:40px; font-weight:700; color:var(--teks); margin-bottom:16px; }
+.hero .sub{ font-size:18px; line-height:28px; color:var(--teks-2); max-width:720px; margin:0 auto; }
+
+[class*="st-key-kartu_"], [class*="st-key-kartu_"] [data-testid="stButton"],
+[class*="st-key-kartu_"] [data-testid="stButton"] > div{ width:100%; }
+[class*="st-key-kartu_"] button{
+    width:100%; min-height:102px; height:100%;
+    line-height:20px;
+    display:flex; align-items:flex-start; justify-content:flex-start; gap:16px;
+    padding:16px; text-align:left;
+    background:#fff; border:1px solid var(--garis); border-radius:12px;
 }
+[class*="st-key-kartu_"] button:hover{ border-color:var(--biru); background:#fff; box-shadow:0 2px 10px rgba(44,92,242,.10); }
+[class*="st-key-kartu_"] button::before{
+    content:""; flex:0 0 40px; height:40px; border-radius:8px;
+    background:var(--bentuk) center / 20px 20px no-repeat, var(--biru-muda);
+}
+/* Ikon kartu berwarna biru: SVG diberi warna langsung */
+.st-key-kartu_0{ --bentuk:__K0__; }
+.st-key-kartu_1{ --bentuk:__K1__; }
+.st-key-kartu_2{ --bentuk:__K2__; }
+.st-key-kartu_3{ --bentuk:__K3__; }
+[class*="st-key-kartu_"] button > div{ flex:1; min-width:0; justify-content:flex-start; }
+[class*="st-key-kartu_"] button > div > span{ justify-content:flex-start; }
+[class*="st-key-kartu_"] button :is(div, span, p){ white-space:normal; overflow:visible; text-overflow:clip; }
+[class*="st-key-kartu_"] button :is(div, span, p){ line-height:20px; }
+[class*="st-key-kartu_"] button p{ margin:0; font-size:14px; color:var(--teks-2); text-align:left; }
+[class*="st-key-kartu_"] button strong{ display:block; font-size:16px; line-height:24px; font-weight:600; color:var(--teks); margin-bottom:4px; }
+
+.disclaimer{
+    display:flex; gap:12px; margin-top:16px; padding:16px 24px 16px 17px;
+    background:#FFFBEB; border:1px solid #FDE68A; border-radius:12px;
+    font-size:14px; line-height:20px; color:#92400E;
+}
+.disclaimer .ikon{ flex:0 0 20px; height:20px; margin-top:2px; color:#D97706; }
+.disclaimer b{ color:#92400E; }
 
 /* ---------- Gelembung chat ---------- */
-[data-testid="stChatMessage"]{
-    background:transparent !important;
-    padding:0 !important;
-    margin:.9rem 0;
-    gap:0 !important;
+[data-testid="stChatMessage"]{ background:transparent; padding:0; gap:12px; margin-bottom:8px; }
+[data-testid="stChatMessageAvatarAssistant"]{
+    width:32px; height:32px; border-radius:8px; background:var(--biru); position:relative;
 }
-:is([data-testid^="stChatMessageAvatar"], [data-testid^="chatAvatarIcon"]){
-    display:none !important;
+[data-testid="stChatMessageAvatarAssistant"] > *{ display:none; }
+[data-testid="stChatMessageAvatarAssistant"]::after{
+    content:""; position:absolute; inset:8px; background:#fff;
+    -webkit-mask:var(--i-scale) center / contain no-repeat; mask:var(--i-scale) center / contain no-repeat;
 }
-/* Jawaban (bawaan): kertas dengan garis emas di kiri dan segel § */
 [data-testid="stChatMessageContent"]{
-    position:relative;
-    padding:.85rem 1.1rem;
-    line-height:1.55;
-    font-size:.96rem;
-    color:var(--ink);
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    border-left:4px solid var(--gold);
-    border-radius:2px 10px 10px 10px;
+    background:#fff; border:1px solid var(--garis); border-radius:12px;
+    padding:14px 18px; font-size:15px; line-height:1.6;
 }
-[data-testid="stChatMessageContent"]::before{
-    content:"Jawaban";
-    display:block;
-    font-family:'Inter', sans-serif;
-    font-size:.66rem;
-    letter-spacing:.12em;
-    text-transform:uppercase;
-    opacity:.65;
-    margin-bottom:.35rem;
+[data-testid="stChatMessageAvatarUser"]{ display:none; }
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]){ flex-direction:row-reverse; }
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) [data-testid="stChatMessageContent"]{
+    flex:0 1 auto; width:auto; max-width:78%; background:var(--biru); border-color:var(--biru);
+    margin:0 0 0 auto;
 }
-[data-testid="stChatMessageContent"]::after{
-    content:"§";
-    position:absolute;
-    top:-12px;
-    right:-10px;
-    width:30px;
-    height:30px;
-    border-radius:50%;
-    background:var(--gold);
-    color:var(--navy-950);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-family:'Playfair Display', serif;
-    font-weight:800;
-    font-size:.95rem;
-    box-shadow:0 2px 5px rgba(0,0,0,0.25);
-}
-/* Pertanyaan pengguna: navy, rata kanan */
-[data-testid="stChatMessage"]:has(:is([data-testid="stChatMessageAvatarUser"], [data-testid="chatAvatarIcon-user"])){
-    flex-direction:row-reverse;
-}
-[data-testid="stChatMessage"]:has(:is([data-testid="stChatMessageAvatarUser"], [data-testid="chatAvatarIcon-user"])) [data-testid="stChatMessageContent"]{
-    flex:0 1 auto;
-    width:auto;
-    max-width:78%;
-    background:var(--navy-900);
-    border:none;
-    border-radius:10px 10px 2px 10px;
-    color:var(--ivory);
-}
-[data-testid="stChatMessage"]:has(:is([data-testid="stChatMessageAvatarUser"], [data-testid="chatAvatarIcon-user"])) [data-testid="stChatMessageContent"]::before{
-    content:"Pertanyaan";
-}
-[data-testid="stChatMessage"]:has(:is([data-testid="stChatMessageAvatarUser"], [data-testid="chatAvatarIcon-user"])) [data-testid="stChatMessageContent"]::after{
-    display:none;
-}
-[data-testid="stChatMessage"]:has(:is([data-testid="stChatMessageAvatarUser"], [data-testid="chatAvatarIcon-user"])) [data-testid="stChatMessageContent"] :is(p, li, [data-testid="stMarkdownContainer"]){
-    color:var(--ivory) !important;
-}
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) [data-testid="stChatMessageContent"] p{ color:#fff; }
 
 /* ---------- Kotak pesan (abstain, klarifikasi, berhenti, galat) ---------- */
-:is([data-testid="stElementContainer"], [data-testid="element-container"]):has(.tanda){
-    display:none;
+[data-testid="stAlert"] :is([data-testid="stAlertContainer"], [data-baseweb="notification"]){
+    background:#FFFBEB; border:1px solid #FDE68A; border-radius:12px;
 }
-[data-testid="stAlert"] [data-baseweb="notification"]{
-    background:var(--paper) !important;
-    border:1px solid var(--hairline) !important;
-    border-left:4px solid var(--gold) !important;
-    border-radius:2px 10px 10px 10px !important;
-    color:var(--ink) !important;
+[data-testid="stAlert"] :is(p, li, code){ color:#92400E; font-size:14px; }
+[data-testid="stElementContainer"]:has(.tanda-klarifikasi) + [data-testid="stElementContainer"] [data-testid="stAlert"] :is([data-testid="stAlertContainer"], [data-baseweb="notification"]){
+    background:var(--biru-muda); border-color:#BFDBFE;
 }
-[data-testid="stAlert"] p{
-    color:inherit !important;
-    font-size:.92rem;
+[data-testid="stElementContainer"]:has(.tanda-klarifikasi) + [data-testid="stElementContainer"] [data-testid="stAlert"] p{ color:#1E3A8A; }
+[data-testid="stElementContainer"]:has(.tanda-berhenti, .tanda-galat) + [data-testid="stElementContainer"] [data-testid="stAlert"] :is([data-testid="stAlertContainer"], [data-baseweb="notification"]){
+    background:#FEF2F2; border-color:#FECACA;
 }
-:is([data-testid="stElementContainer"], [data-testid="element-container"]):has(.tanda-klarifikasi) + :is([data-testid="stElementContainer"], [data-testid="element-container"]) [data-baseweb="notification"]{
-    border-left-color:var(--navy-800) !important;
-}
-:is([data-testid="stElementContainer"], [data-testid="element-container"]):has(.tanda-berhenti, .tanda-galat) + :is([data-testid="stElementContainer"], [data-testid="element-container"]) [data-baseweb="notification"]{
-    background:#FBEFE9 !important;
-    border-color:#E3B9A4 !important;
-    border-left-color:var(--burgundy) !important;
-    color:var(--burgundy) !important;
-}
+[data-testid="stElementContainer"]:has(.tanda-berhenti, .tanda-galat) + [data-testid="stElementContainer"] [data-testid="stAlert"] :is(p, code){ color:#991B1B; }
 
-/* ---------- Label bagian (Dasar hukum, Waktu per tahap, dst.) ---------- */
+/* ---------- Dasar hukum, Detail Proses, status, tabel, kode, tombol ---------- */
 .detail-label{
-    font-family:'Inter', sans-serif;
-    font-size:.72rem;
-    letter-spacing:.1em;
-    text-transform:uppercase;
-    color:var(--burgundy);
-    font-weight:600;
-    margin:.6rem 0 .25rem 0;
+    font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--biru); margin:.6rem 0 .25rem 0;
 }
-
-/* ---------- Expander (Dasar hukum, Detail Proses) dan kotak status ---------- */
 :is([data-testid="stExpander"], [data-testid="stStatus"]) details{
-    border:1px solid var(--hairline) !important;
-    border-radius:6px !important;
-    background:var(--ivory) !important;
+    background:#fff; border:1px solid var(--garis); border-radius:8px;
 }
-:is([data-testid="stExpander"], [data-testid="stStatus"]) summary{
-    font-family:'Inter', sans-serif;
-    font-size:.83rem;
-    color:var(--navy-900) !important;
-    font-weight:600;
-}
-:is([data-testid="stExpander"], [data-testid="stStatus"]) summary p{
-    color:var(--navy-900) !important;
-}
+:is([data-testid="stExpander"], [data-testid="stStatus"]) summary{ background:#fff; color:var(--teks); font-size:14px; }
+:is([data-testid="stExpander"], [data-testid="stStatus"]) summary:hover{ background:#F8FAFC; }
+[data-testid="stTable"] table{ font-size:13px; color:var(--teks); }
+[data-testid="stTable"] :is(th, td){ color:var(--teks); border-color:var(--garis); }
+[data-testid="stTable"] th{ background:#F8FAFC; }
+.stApp [data-testid="stCode"] :is(pre, code){ background:#F8FAFC; color:var(--teks); }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p{ color:var(--teks-3); opacity:1; }
+[data-testid="stExpander"] :is(summary, [data-testid="stExpanderDetails"]), [data-testid="stTable"] :is(div, table, tr, th, td){ border-color:var(--garis) !important; }
+[data-testid="stChatMessage"] .stButton button{ background:#fff; border:1px solid var(--garis); border-radius:8px; color:var(--teks); }
+[data-testid="stChatMessage"] .stButton button:hover{ border-color:var(--biru); }
 
-/* ---------- Tabel ---------- */
-[data-testid="stTable"] table{
-    font-family:'Inter', sans-serif;
-    font-size:.82rem;
+/* ---------- Kolom input ---------- */
+[data-testid="stBottom"]{ background:#fff; border-top:1px solid var(--garis); }
+[data-testid="stBottom"] > div{ background:#fff; }
+[data-testid="stBottomBlockContainer"]{ max-width:896px; padding:16px 16px 17px 16px; }
+[data-testid="stBottomBlockContainer"]::after{
+    content:"Ini asisten AI. Selalu verifikasi informasi hukum dengan advokat.";
+    display:block; margin-top:8px; font-family:var(--huruf); font-size:12px; line-height:16px; color:var(--teks-3);
 }
-[data-testid="stTable"] th{
-    color:var(--navy-900);
-    background:var(--ivory);
-}
-
-/* ---------- Caption dan tombol ---------- */
-[data-testid="stCaptionContainer"],
-[data-testid="stCaptionContainer"] p{
-    color:#5B5F6A !important;
-    font-family:'Inter', sans-serif;
-}
-.stButton button{
-    background:transparent;
-    border:1px solid var(--gold);
-    border-radius:6px;
-    font-family:'Inter', sans-serif;
-    font-size:.82rem;
-    transition:all .15s ease;
-}
-.stButton button p{
-    color:var(--navy-900) !important;
-}
-.stButton button:hover{
-    background:rgba(184,150,79,0.15);
-    border-color:var(--gold);
-}
-
-/* ---------- Kolom input chat ---------- */
+/* Kotak abu-abu setinggi 60px, tombol kirim berdiri sendiri di kanannya */
 [data-testid="stChatInput"]{
-    border:1px solid var(--gold) !important;
-    border-radius:10px !important;
-    background:var(--paper) !important;
+    position:relative; width:calc(100% - 72px); min-height:60px;
+    display:flex; align-items:center;
+    background:var(--abu); border-radius:8px;
+}
+[data-testid="stChatInput"]:focus-within{ box-shadow:0 0 0 2px rgba(44,92,242,.35); }
+[data-testid="stChatInput"] > div{ width:100%; background:transparent !important; border:none !important; box-shadow:none !important; }
+[data-testid="stChatInput"] :is(div, textarea){ background-color:transparent !important; }
+[data-testid="stChatInput"] div:has([data-testid="stChatInputSubmitButton"]){ position:static !important; overflow:visible !important; }
+[data-testid="stChatInput"] textarea{ color:var(--teks); -webkit-text-fill-color:var(--teks); caret-color:var(--teks); font-size:16px; }
+[data-testid="stChatInput"] textarea::placeholder{ color:#717182; -webkit-text-fill-color:#717182; }
+[data-testid="stChatInputSubmitButton"]{
+    position:absolute !important; right:-72px; bottom:0;
+    width:60px !important; height:60px !important; border-radius:8px !important;
+    background:var(--biru) !important; border:none;
+}
+[data-testid="stChatInputSubmitButton"]:disabled{ background:#818088 !important; }
+[data-testid="stChatInputSubmitButton"] > *{ display:none !important; }
+[data-testid="stChatInputSubmitButton"]::after{
+    content:""; display:block; margin:auto; width:20px; height:20px; background:#fff;
+    -webkit-mask:var(--i-kirim) center / contain no-repeat; mask:var(--i-kirim) center / contain no-repeat;
+}
+
+/* ---------- Layar sempit: sidebar memakai tombol bawaan Streamlit ---------- */
+@media (min-width:769px){
+    [data-testid="stSidebarHeader"]{ display:none; }
+    /* sidebar ditutup lewat tombol bawaan: beri tempat untuk tombol buka bawaan */
+    .stApp:has([data-testid="stExpandSidebarButton"], section[data-testid="stSidebar"][aria-expanded="false"]) .st-key-bar_atas{ left:0; padding-left:64px; }
+    .stApp:has([data-testid="stExpandSidebarButton"], section[data-testid="stSidebar"][aria-expanded="false"]) .st-key-tombol_menu{ display:none; }
+}
+@media (max-width:768px){
+    .st-key-bar_atas{ left:0; padding-left:64px; padding-right:110px; }
+    .st-key-tombol_menu{ display:none; }
+    .hero .judul{ font-size:28px; line-height:34px; }
+    .hero .sub{ font-size:16px; line-height:24px; }
 }
 </style>
 """
+
+# Ikon kartu dibuat terpisah karena warnanya ditanam di SVG
+for _i, _nama in enumerate(("berkas", "buku", "perisai", "info")):
+    TEMA_CSS = TEMA_CSS.replace(f"__K{_i}__", _url_ikon(_IKON[_nama]).replace("stroke%3D%27black%27", "stroke%3D%27%232C5CF2%27"))
+TEMA_CSS = TEMA_CSS.replace("__IKON__", _VARIABEL_IKON)
 
 
 # ============================================================
@@ -607,6 +618,7 @@ def buat_konsultasi() -> None:
         "judul": JUDUL_BARU,
         "riwayat": [],
         "klarifikasi_untuk": None,  # pertanyaan awal yang menunggu klarifikasi
+        "dibuat": date.today(),
     }
     st.session_state.id_konsultasi_aktif = id_baru
 
@@ -624,56 +636,30 @@ def konsultasi_aktif() -> dict:
 # HALAMAN
 # ============================================================
 
-st.set_page_config(page_title="Chatbot KUHP", page_icon="⚖️", layout="centered", initial_sidebar_state="expanded")
+BULAN = ("Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des")
+
+
+def label_tanggal(tanggal: date) -> str:
+    selisih = (date.today() - tanggal).days
+    if selisih <= 0:
+        return "Hari ini"
+    return "Kemarin" if selisih == 1 else f"{tanggal.day} {BULAN[tanggal.month - 1]}"
+
+
+def aman_markdown(teks: str) -> str:
+    """Judul dari pengguna dipakai sebagai label tombol: jangan dibaca sebagai markdown."""
+    return re.sub(r"([\\`*_{}\[\]()<>#+\-.!|~$:])", r"\\\1", " ".join(teks.split()))
+
+
+def ikon(nama: str) -> str:
+    return f'<span class="ikon ikon-{nama}"></span>'
+
+
+st.set_page_config(page_title=NAMA_APLIKASI, page_icon="⚖️", layout="centered", initial_sidebar_state="expanded")
 st.markdown(TEMA_CSS, unsafe_allow_html=True)
 
 konsultasi = konsultasi_aktif()
-
-with st.sidebar:
-    st.markdown(
-        """
-<div class="sidebar-emblem">
-    <span class="mark">⚖️</span>
-    <div class="title">Chatbot KUHP</div>
-    <div class="subtitle">Asisten Riset Hukum Pidana</div>
-</div>
-<hr class="sidebar-divider">
-""",
-        unsafe_allow_html=True,
-    )
-
-    tanda("baru")
-    if st.button("＋ Konsultasi Baru", use_container_width=True, key="konsultasi_baru"):
-        if konsultasi["riwayat"]:  # konsultasi yang masih kosong tidak perlu digandakan
-            buat_konsultasi()
-        st.rerun()
-
-    st.markdown(
-        '<hr class="sidebar-divider"><div class="sidebar-section-label">Riwayat Konsultasi</div>',
-        unsafe_allow_html=True,
-    )
-    # Terbaru lebih dulu
-    for id_k in reversed(list(st.session_state.semua_konsultasi.keys())):
-        ikon = "📖 " if id_k == st.session_state.id_konsultasi_aktif else "📄 "
-        if st.button(
-            f"{ikon}{st.session_state.semua_konsultasi[id_k]['judul']}",
-            use_container_width=True,
-            key=f"riwayat_{id_k}",
-        ):
-            st.session_state.id_konsultasi_aktif = id_k
-            st.rerun()
-
-st.markdown(
-    """
-<div class="legal-header">
-    <span class="mark">⚖️</span>
-    <h1>Chatbot KUHP</h1>
-    <p>Informasi hukum pidana berdasarkan teks KUHP (UU No. 1 Tahun 2023). Bukan nasihat hukum.</p>
-</div>
-<div class="gold-rule"></div>
-""",
-    unsafe_allow_html=True,
-)
+st.session_state.setdefault("sidebar_terbuka", True)
 
 try:
     res = muat_resources()
@@ -687,12 +673,86 @@ except Exception as e:  # noqa: BLE001
 
 riwayat: list[dict] = konsultasi["riwayat"]
 
-if not riwayat:
-    st.markdown(
-        '<div class="empty-state"><div class="ikon">📜</div>'
-        '<div class="teks">Contoh: apa hukuman untuk orang yang mencuri motor?  ·  apa isi pasal 476?</div></div>',
-        unsafe_allow_html=True,
+# Input dibaca lebih dulu supaya sidebar, judul, dan halaman awal langsung mengikuti pertanyaan baru
+teks = st.chat_input("Ajukan pertanyaan hukum...") or st.session_state.pop("pertanyaan_kartu", None)
+if teks:
+    awal = konsultasi["klarifikasi_untuk"]
+    diproses = f"{awal} {teks}" if awal else teks
+    if konsultasi["judul"] == JUDUL_BARU:  # judul riwayat diambil dari pertanyaan pertama
+        konsultasi["judul"] = (teks[:38] + "…") if len(teks) > 38 else teks
+    riwayat.append({"peran": "user", "teks": teks})
+
+with st.sidebar:
+    if st.button("Konsultasi Baru", key="konsultasi_baru"):
+        if konsultasi["riwayat"]:  # konsultasi yang masih kosong tidak perlu digandakan
+            buat_konsultasi()
+        st.rerun()
+
+    with st.container(key="daftar_riwayat"):
+        # Terbaru lebih dulu; konsultasi yang belum berisi pertanyaan tidak ditampilkan
+        for id_k, k in reversed(list(st.session_state.semua_konsultasi.items())):
+            if not k["riwayat"]:
+                continue
+            awalan = "aktif" if id_k == st.session_state.id_konsultasi_aktif else "riwayat"
+            label = f"**{aman_markdown(k['judul'])}** {label_tanggal(k.get('dibuat', date.today()))}"
+            if st.button(label, key=f"{awalan}_{id_k}"):
+                st.session_state.id_konsultasi_aktif = id_k
+                st.rerun()
+
+    with st.container(key="kaki_sidebar"):
+        st.markdown(
+            f'<div class="merek"><div class="bulat">{ikon("scale")}</div>'
+            f'<div><div class="nama">{NAMA_APLIKASI}</div><div class="peran">Asisten Hukum</div></div></div>',
+            unsafe_allow_html=True,
+        )
+        with st.popover("Info sistem"):
+            st.markdown(
+                f"**Model:** {LLM_MODEL}  \n"
+                f"**Retrieval:** {KONFIGURASI['method']}, top {KONFIGURASI['top_k']}  \n"
+                f"**Reranker:** {'aktif' if KONFIGURASI['use_reranker'] else 'nonaktif'}  \n"
+                f"**Verifikasi bukti:** {'aktif' if VERIFY else 'nonaktif'}"
+            )
+
+with st.container(key="bar_atas"):
+    st.button(
+        "Menu",
+        key="tombol_menu",
+        on_click=lambda: st.session_state.update(sidebar_terbuka=not st.session_state.sidebar_terbuka),
     )
+    judul = "Konsultasi Baru" if konsultasi["judul"] == JUDUL_BARU else konsultasi["judul"]
+    gaya = ""
+    if not st.session_state.sidebar_terbuka:
+        gaya = (
+            "<style>@media (min-width:769px){[data-testid='stSidebar']{display:none}"
+            ".st-key-bar_atas{left:0 !important}"
+            "[data-testid='stSidebarCollapsedControl']{display:none !important}}</style>"
+        )
+    st.markdown(f'<div class="judul-halaman">{html.escape(judul)}</div>{gaya}', unsafe_allow_html=True)
+
+halaman_awal = st.empty()  # satu tempat tetap, supaya kartu langsung hilang saat pertanyaan diproses
+if not riwayat:
+    with halaman_awal.container(key="halaman_awal"):
+        st.markdown(
+            f'<div class="hero"><div class="logo">{ikon("scale")}</div>'
+            f'<div class="judul">{NAMA_APLIKASI}</div>'
+            '<div class="sub">Teman riset hukum pidana berbasis AI. Ajukan pertanyaan, dapatkan jawaban '
+            "bersitasi pasal, dan telusuri KUHP (UU No. 1 Tahun 2023).</div></div>",
+            unsafe_allow_html=True,
+        )
+        for baris in (0, 2):
+            for i, kolom in zip((baris, baris + 1), st.columns(2)):
+                judul_kartu, tanya = KARTU[i]
+                kolom.button(
+                    f"**{judul_kartu}** {tanya}",
+                    key=f"kartu_{i}",
+                    on_click=lambda t=tanya: st.session_state.update(pertanyaan_kartu=t),
+                )
+        st.markdown(
+            f'<div class="disclaimer">{ikon("info")}<div><b>Disclaimer:</b> Asisten AI ini hanya memberikan '
+            "informasi hukum berdasarkan teks KUHP dan bukan nasihat hukum. Untuk kasus yang spesifik, "
+            "konsultasikan dengan advokat.</div></div>",
+            unsafe_allow_html=True,
+        )
 
 for i, pesan in enumerate(riwayat):
     with st.chat_message(pesan["peran"]):
@@ -701,15 +761,7 @@ for i, pesan in enumerate(riwayat):
         else:
             tampilkan_balasan(pesan, i, terakhir=(i == len(riwayat) - 1))
 
-teks = st.chat_input("Tulis pertanyaan tentang KUHP")
 if teks:
-    awal = konsultasi["klarifikasi_untuk"]
-    diproses = f"{awal} {teks}" if awal else teks
-    if konsultasi["judul"] == JUDUL_BARU:  # judul riwayat diambil dari pertanyaan pertama
-        konsultasi["judul"] = (teks[:38] + "…") if len(teks) > 38 else teks
-    riwayat.append({"peran": "user", "teks": teks})
-    with st.chat_message("user"):
-        st.markdown(teks)
     with st.chat_message("assistant"):
         balasan = proses(diproses, teks, res)
     riwayat.append(balasan)
